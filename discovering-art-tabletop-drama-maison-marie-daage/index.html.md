@@ -1,9 +1,9 @@
 ---
 title: "What Happens When Colors Speak at Dinner..."
-description: "Enchanting Contrasts: The Language of Color; The Limoges Legacy: Elegance in Every Stroke; A Symphony of Shapes: Redefining Table Culture; Craftsmanship with a Modern Twist; Bringing It Home: Your Unique Dining Story; More ..."
+description: "Enchanting Contrasts: The Language of Color; The Limoges Legacy: Elegance in Every Stroke; A Symphony of Shapes: Redefining Table Culture"
 url: "https://diy.allwomenstalk.com/discovering-art-tabletop-drama-maison-marie-daage/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # What Happens When Colors Speak at Dinner...

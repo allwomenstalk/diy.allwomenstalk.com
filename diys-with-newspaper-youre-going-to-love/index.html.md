@@ -1,9 +1,9 @@
 ---
 title: "7 DIYs with Newspaper You're Going to Love ..."
-description: "Wordy Lampshade; Newspaper Nails; Old Newspaper Stool; Newspaper Trivet; Newspaper Wall Art; More ..."
+description: "Wordy Lampshade; Newspaper Nails; Old Newspaper Stool; Newspaper Trivet; Newspaper Wall Art"
 url: "https://diy.allwomenstalk.com/diys-with-newspaper-youre-going-to-love/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 7 DIYs with Newspaper You're Going to Love ...

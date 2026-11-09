@@ -1,9 +1,9 @@
 ---
 title: "22 of Today's Epic Design Inspo for Dolls Who Are Taking Care of Their Home ..."
-description: "@studiomcgee; @elledecor; @serenaandlily; @beckiowens; @onekingslane; More ..."
+description: "@studiomcgee; @elledecor; @serenaandlily; @beckiowens; @onekingslane"
 url: "https://diy.allwomenstalk.com/of-todays-epic-design-inspo-for-dolls-who-are-taking-care-of-their-home/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 22 of Today's Epic Design Inspo for Dolls Who Are Taking Care of Their Home ...

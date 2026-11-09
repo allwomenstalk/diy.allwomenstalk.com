@@ -1,9 +1,9 @@
 ---
 title: "23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ..."
-description: "@wisteriahomedecor; @homedeconl; @jennykomenda; @1stdibs; @homepolish; More ..."
+description: "@wisteriahomedecor; @homedeconl; @jennykomenda; @1stdibs; @homepolish"
 url: "https://diy.allwomenstalk.com/of-todays-brilliant-design-inspo-for-dolls-that-are-obsessed-with-interior-design/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ...
@@ -60,15 +60,15 @@ Suggest your favorite home decor accounts!
 
 ## Related Posts
 
+- [nail inspos](https://nails.allwomenstalk.com/of-todays-provocative-nail-inspo-for-girls-who-live-for-instagram/)
 - [1rdvz_fb6hq -site:youtube.com](https://inspiration.allwomenstalk.com/of-todays-encouraging-daily-inspo-to-inspire-self-love/)
 - [hair inspo girl](https://hair.allwomenstalk.com/of-todays-exquisite-hair-inspo-for-women-who-want-their-hair-on-point/)
-- [swoon worthy](https://hair.allwomenstalk.com/of-todays-swoon-worthy-hair-inspo-for-girls-who-need-inspiration-today/)
-- [hair and makeup inspo](https://hair.allwomenstalk.com/of-todays-magical-hair-inspo-for-girls-who-want-to-look-chic-af/)
-- [dark purple nails inspo](https://nails.allwomenstalk.com/of-todays-awesome-nail-inspo-for-women-who-want-to-invest-in-their-look/)
-- [nail inspos](https://nails.allwomenstalk.com/of-todays-provocative-nail-inspo-for-girls-who-live-for-instagram/)
-- [todays ootd](https://fashion.allwomenstalk.com/of-todays-most-amazing-ootd-photos-for-girls-wanting-to-be-best-dressed/)
-- [inspo home](https://diy.allwomenstalk.com/of-todays-best-home-inspo-for-girls-who-want-to-look-beyond-stylish/)
 - [today's ootd](https://fashion.allwomenstalk.com/of-todays-beyond-gorgeous-ootd-inspo-for-girls-looking-to-crush-the-fashion-world/)
+- [inspo home](https://diy.allwomenstalk.com/of-todays-best-home-inspo-for-girls-who-want-to-look-beyond-stylish/)
+- [dark purple nails inspo](https://nails.allwomenstalk.com/of-todays-awesome-nail-inspo-for-women-who-want-to-invest-in-their-look/)
+- [swoon worthy](https://hair.allwomenstalk.com/of-todays-swoon-worthy-hair-inspo-for-girls-who-need-inspiration-today/)
+- [todays ootd](https://fashion.allwomenstalk.com/of-todays-most-amazing-ootd-photos-for-girls-wanting-to-be-best-dressed/)
+- [hair and makeup inspo](https://hair.allwomenstalk.com/of-todays-magical-hair-inspo-for-girls-who-want-to-look-chic-af/)
 - [todays nails](https://nails.allwomenstalk.com/of-todays-revolutionary-nail-inspo-for-girls-who-live-for-instagram/)
 - [7 Amazing Blogs on Miniature Dollhouses ...](https://allwomenstalk.com/amazing-blogs-on-miniature-dollhouses/)
 - [29 Stencil Projects to Inspire the Interior Design...](https://diy.allwomenstalk.com/stencil-projects-to-inspire-the-interior-designer-in-you/)

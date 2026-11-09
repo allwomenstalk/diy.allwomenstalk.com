@@ -1,9 +1,9 @@
 ---
 title: "7 Things to do with Candy Corn ..."
-description: "Gift It; Make a Cute Craft; Use It as a Fall Centerpiece; Decorate Cupcakes with It; Make a Fun Fall Garland; More ..."
+description: "Gift It; Make a Cute Craft; Use It as a Fall Centerpiece; Decorate Cupcakes with It; Make a Fun Fall Garland"
 url: "https://diy.allwomenstalk.com/things-to-do-with-candy-corn/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 7 Things to do with Candy Corn ...

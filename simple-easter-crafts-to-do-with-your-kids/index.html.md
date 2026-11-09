@@ -1,9 +1,9 @@
 ---
 title: "7 Simple Easter Crafts to do with Your Kids ..."
-description: "Marbleized Paper Eggs; Cotton Ball Lamb; Tissue and Clothespin Butterflies; Yarn Eggs; Bunny Ears; More ..."
+description: "Marbleized Paper Eggs; Cotton Ball Lamb; Tissue and Clothespin Butterflies; Yarn Eggs; Bunny Ears"
 url: "https://diy.allwomenstalk.com/simple-easter-crafts-to-do-with-your-kids/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 7 Simple Easter Crafts to do with Your Kids ...
@@ -57,13 +57,13 @@ Do have a favorite Easter craft from your childhood? I love doing crafts with my
 ## Related Posts
 
 - [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
-- [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
 - [7 DIY Easter Projects That Are Fun and Festive ...](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
-- [25 Decorative DIY Coasters You'll Be Proud to Show...](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
-- [39 Stylish Examples of DIY Wall Art ...](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
-- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
-- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
 - [how to tuft a headboard](https://diy.allwomenstalk.com/diy-tips-on-how-to-make-a-tufted-headboard/)
+- [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
+- [39 Stylish Examples of DIY Wall Art ...](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
+- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
+- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
+- [25 Decorative DIY Coasters You'll Be Proud to Show...](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
 - [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
 - [hand print crab](https://parenting.allwomenstalk.com/kids-crafts-to-keep-your-kids-entertained-for-hours/)
 - [7 Great Halloween Crafts for Kids ...](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)

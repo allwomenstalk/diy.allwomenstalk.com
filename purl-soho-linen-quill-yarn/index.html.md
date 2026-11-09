@@ -1,9 +1,9 @@
 ---
 title: "The Unexpected Joys of Linen Quill Yarn..."
-description: "A Burst of Color and Texture; Why Knitters Adore Linen Quill; Experience the Versatility; Start Your Journey with Linen Quill; More ..."
+description: "A Burst of Color and Texture; Why Knitters Adore Linen Quill; Experience the Versatility; Start Your Journey with Linen Quill"
 url: "https://diy.allwomenstalk.com/purl-soho-linen-quill-yarn/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # The Unexpected Joys of Linen Quill Yarn...

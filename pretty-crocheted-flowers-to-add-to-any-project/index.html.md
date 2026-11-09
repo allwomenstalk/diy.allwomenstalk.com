@@ -1,9 +1,9 @@
 ---
 title: "9 Pretty Crocheted Flowers to Add to Any Project ..."
-description: "Quickie Flowers; Same Pattern, Two Flowers; Okay, It’s a Leaf Not a Flower; Large Layered Flower; Hydrangea Flowers; More ..."
+description: "Quickie Flowers; Same Pattern, Two Flowers; Okay, It’s a Leaf Not a Flower; Large Layered Flower; Hydrangea Flowers"
 url: "https://diy.allwomenstalk.com/pretty-crocheted-flowers-to-add-to-any-project/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 9 Pretty Crocheted Flowers to Add to Any Project ...

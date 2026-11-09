@@ -1,9 +1,9 @@
 ---
 title: "9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas ..."
-description: "Cone Shaped Bags; Unsweetened Cocoa Powder; Dry Milk; Sweetener; Chocolate Chips; More ..."
+description: "Cone Shaped Bags; Unsweetened Cocoa Powder; Dry Milk; Sweetener; Chocolate Chips"
 url: "https://diy.allwomenstalk.com/diy-cocoa-mix-ingredients-to-keep-you-warm-this-christmas/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas ...

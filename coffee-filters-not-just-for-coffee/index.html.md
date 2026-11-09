@@ -1,9 +1,9 @@
 ---
 title: "Coffee Filters: Not Just for Coffee!"
-description: "Stay ahead, stay chic. Trusted guides on beauty, wellness, fashion, and everything that defines today's empowered woman."
+description: "This DIY is so adorable! The tutorial shows how to make coffee filter wreaths! The most you are going to spend is on the hot glue! Follow along! Searching…"
 url: "https://diy.allwomenstalk.com/coffee-filters-not-just-for-coffee/"
 category: "diy"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # Coffee Filters: Not Just for Coffee!

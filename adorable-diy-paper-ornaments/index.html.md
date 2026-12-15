@@ -3,7 +3,7 @@ title: "10 Adorable DIY Paper Ornaments ..."
 description: "Geometric; Paper Strips; Scalloped Ball; Striped Strips; Ball Strips"
 url: "https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 10 Adorable DIY Paper Ornaments ...
@@ -86,16 +86,16 @@ Got other fantastic **DIY paper ornament ideas**? We'd love for you to share the
 
 ## Related Posts
 
-- [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
 - [how to make monster sock puppets](https://diy.allwomenstalk.com/super-adorable-diy-puppets/)
-- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
 - [decorating with paper flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
+- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
-- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
 - [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
+- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
+- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
+- [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
 - [diy booths](https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/)
 - [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
-- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [7 Top Reasons to DIY Paper Christmas Ornaments ...](https://lifestyle.allwomenstalk.com/top-reasons-to-diy-paper-christmas-ornaments/)
 - [10 Cute Craft Gift Ideas ...](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
 

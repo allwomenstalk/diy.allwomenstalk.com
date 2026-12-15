@@ -3,7 +3,7 @@ title: "9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock ..."
 description: "Materials; Honeycomb; Base; Center; Washi"
 url: "https://diy.allwomenstalk.com/steps-to-making-your-own-diy-washi-tape-honeycomb-wall-clock/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock ...

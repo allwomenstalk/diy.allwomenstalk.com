@@ -3,7 +3,7 @@ title: "DIY Furniture: Making a Crate Bench on a Budget ..."
 description: "This bench would be perfect to have by a window, whether to daydream, read, etc. The little lady in this video shows you how, cheaply and easily. She reminds…"
 url: "https://diy.allwomenstalk.com/diy-furniture-making-a-crate-bench-on-a-budget/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # DIY Furniture: Making a Crate Bench on a Budget ...
@@ -20,16 +20,16 @@ Do you like?
 
 ## Related Posts
 
-- [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
-- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
-- [how to wrap wine bottle with tea towel](https://diy.allwomenstalk.com/how-to-gift-wrap-a-bottle-with-a-tea-towel/)
-- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
-- [jar of encouragement](https://diy.allwomenstalk.com/diy-encouragement-jars/)
-- [unique soup bowls](https://diy.allwomenstalk.com/a-souper-diy/)
+- [diy tree bookshelf](https://diy.allwomenstalk.com/perfect-diy-tutorial-for-a-bookshelf-using-dollar-store-kitchen-supplies/)
 - [garbage bag wreath instructions](https://diy.allwomenstalk.com/diy-seasonal-wreaths-made-from-trash-bags/)
 - [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
+- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
+- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
+- [how to wrap wine bottle with tea towel](https://diy.allwomenstalk.com/how-to-gift-wrap-a-bottle-with-a-tea-towel/)
+- [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
 - [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
-- [diy tree bookshelf](https://diy.allwomenstalk.com/perfect-diy-tutorial-for-a-bookshelf-using-dollar-store-kitchen-supplies/)
+- [jar of encouragement](https://diy.allwomenstalk.com/diy-encouragement-jars/)
+- [unique soup bowls](https://diy.allwomenstalk.com/a-souper-diy/)
 - [10 Beautiful DIY Benches ...](https://lifestyle.allwomenstalk.com/beautiful-diy-benches/)
 - [10 Beautiful DIY Baskets ...](https://diy.allwomenstalk.com/beautiful-diy-baskets/)
 

@@ -3,7 +3,7 @@ title: "11 More Beautiful DIY Table Runners to Make ..."
 description: "Hanky; Bias Tape; Rainbow Felt; Quilted Carrot; Painted Stripes"
 url: "https://diy.allwomenstalk.com/more-beautiful-diy-table-runners-to-make/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 11 More Beautiful DIY Table Runners to Make ...
@@ -102,16 +102,16 @@ Got other ideas on how to beautify a dinner or buffet table? Share, share!
 
 ## Related Posts
 
-- [use of old cd](https://diy.allwomenstalk.com/amazing-uses-for-old-cds/)
-- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
 - [diy outdoor fall garland](https://diy.allwomenstalk.com/stunning-diy-fall-garlands/)
-- [diy trophy case](https://diy.allwomenstalk.com/clever-ways-to-upcycle-trophies/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/cute-diy-cardigans/)
-- [centerpieces for fall](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
-- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
 - [easy halloween wreaths](https://diy.allwomenstalk.com/fabulously-creative-diy-halloween-wreaths/)
-- [diy frosted glass window](https://diy.allwomenstalk.com/gorgeous-diy-frosted-glass-projects/)
+- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
+- [centerpieces for fall](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
 - [diy sweatshirt ideas](https://diy.allwomenstalk.com/crafty-diy-hoodie-makeovers/)
+- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
+- [diy trophy case](https://diy.allwomenstalk.com/clever-ways-to-upcycle-trophies/)
+- [diy frosted glass window](https://diy.allwomenstalk.com/gorgeous-diy-frosted-glass-projects/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/cute-diy-cardigans/)
+- [use of old cd](https://diy.allwomenstalk.com/amazing-uses-for-old-cds/)
 - [7 Fabulous Ideas to Dress up Your Dinner Table ...](https://cooking.allwomenstalk.com/7-fabulous-ideas-to-dress-up-your-dinner-table/)
 - [10 Tips for Setting a Lovely Table ...](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 

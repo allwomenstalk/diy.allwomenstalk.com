@@ -3,7 +3,7 @@ title: "8 Charming DIY Felt Accessories ..."
 description: "Felt Beads; Poppy Bracelet; 3D Balls; Mod Triangles; Fuchsia Leaves"
 url: "https://diy.allwomenstalk.com/charming-diy-felt-accessories/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 8 Charming DIY Felt Accessories ...
@@ -65,15 +65,15 @@ Do you feel like crafting with fabulous felt now? I know I do! I think I shall b
 ## Related Posts
 
 - [diy bathroom organizers](https://diy.allwomenstalk.com/diy-bathroom-organizers/)
+- [decorate tape](https://lifestyle.allwomenstalk.com/creative-ways-to-decorate-with-washi-tape/)
+- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
+- [craft projects easy](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
+- [what to do with water bottles](https://diy.allwomenstalk.com/things-to-do-with-empty-water-bottles/)
 - [jean jacket with lace](https://diy.allwomenstalk.com/cute-lace-and-denim-diy-projects/)
 - [how to make a cupcake stand from dollar tree](https://diy.allwomenstalk.com/dollar-store-crafts/)
-- [wooden phone stand ideas](https://diy.allwomenstalk.com/diy-phone-stands-and-docks-that-are-amazingly-clever/)
-- [decorate tape](https://lifestyle.allwomenstalk.com/creative-ways-to-decorate-with-washi-tape/)
 - [wood ball floor lamp](https://diy.allwomenstalk.com/beautifully-unique-diy-floor-lamps/)
-- [craft projects easy](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
+- [wooden phone stand ideas](https://diy.allwomenstalk.com/diy-phone-stands-and-docks-that-are-amazingly-clever/)
 - [summer wreaths for front door diy](https://diy.allwomenstalk.com/delightfully-beautiful-diy-summer-wreaths/)
-- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
-- [what to do with water bottles](https://diy.allwomenstalk.com/things-to-do-with-empty-water-bottles/)
 - [8 Crochet Detail Accessories ...](https://allwomenstalk.com/8-crochet-detail-accessories/)
 - [7 Tutorials on Making Your Own, Super Stylish DIY ...](https://fashion.allwomenstalk.com/tutorials-on-making-your-own-super-stylish-diy-accessories/)
 

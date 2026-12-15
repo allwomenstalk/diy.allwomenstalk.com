@@ -3,7 +3,7 @@ title: "7 Ways to Decorate Pumpkins for a Creative Halloween ..."
 description: "Ribbons; Brass Accents; Melted Crayons; Drill; Mosaic"
 url: "https://diy.allwomenstalk.com/ways-to-decorate-pumpkins-for-a-creative-halloween/"
 category: "diy"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 7 Ways to Decorate Pumpkins for a Creative Halloween ...

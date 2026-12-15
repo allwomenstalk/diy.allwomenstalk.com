@@ -1,12 +1,12 @@
 ---
-title: "Origin of the Kindness Rocks 🤘 Project ..."
+title: "Origin of the Kindness Rocks Project ..."
 description: "Sometimes, a person may need a little token that says \"I care\". As a rock, stone, or pebble is free and a Sharpie is a buck or two, create that little token…"
 url: "https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Origin of the Kindness Rocks 🤘 Project ...
+# Origin of the Kindness Rocks Project ...
 
 Sometimes, a person may need a little token that says "I care". As a rock, stone, or pebble is free and a Sharpie is a buck or two, create that little token. You could make somebody's day.
 

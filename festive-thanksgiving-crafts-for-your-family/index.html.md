@@ -1,12 +1,12 @@
 ---
-title: "20 Festive 🦃Thanksgiving Crafts 🛠 for Your Family ..."
+title: "20 Festive Thanksgiving Crafts for Your Family ..."
 description: "Homemade Vase; Thankful Pumpkin; Fingerprint Leaves; Adorable Wreath; Candy Corn Turkey"
 url: "https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 20 Festive 🦃Thanksgiving Crafts 🛠 for Your Family ...
+# 20 Festive Thanksgiving Crafts for Your Family ...
 
 What better way to celebrate Turkey Day than with some fun Thanksgiving crafts? Kids especially will love putting together some fun projects that you can use to decorate your house. These Thanksgiving crafts are also a great way to keep a houseful of kids busy while the turkey cooks. Of course, they're also going to be loads of fun for you, so get ready for some memories and some laughs with your family.
 

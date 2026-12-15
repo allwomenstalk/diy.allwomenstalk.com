@@ -1,12 +1,12 @@
 ---
-title: "7️⃣ Things That Are Just Cluttering Your Dorm Room ..."
+title: "Things That Are Just Cluttering Your Dorm Room ..."
 description: "Last Semester's Books; Freebies; Flyers and Coupons; Clothes; Dishes"
 url: "https://diy.allwomenstalk.com/7-things-that-are-just-cluttering-your-dorm-room/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 7️⃣ Things That Are Just Cluttering Your Dorm Room ...
+# Things That Are Just Cluttering Your Dorm Room ...
 
 College is often your first chance to make a living space truly your own. That's a lot of fun, but also a lot of pressure. How do you make a room cute, fun, and homey and without making it cluttered and claustrophobic? It isn't easy, but I'll share with you a few simple mistakes that everyone seems to make that you can avoid.
 

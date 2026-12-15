@@ -1,12 +1,12 @@
 ---
-title: "18 of Today's Magical Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ..."
+title: "18 of Today's Magical Design Inspo for Dolls That Are Obsessed with Interior Design ..."
 description: "@homepolish; @scoutandnimble; @mydomaine; @elledecor; @caitlinwilsondesign"
 url: "https://diy.allwomenstalk.com/of-todays-magical-design-inspo-for-dolls-that-are-obsessed-with-interior-design/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 18 of Today's Magical Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ...
+# 18 of Today's Magical Design Inspo for Dolls That Are Obsessed with Interior Design ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

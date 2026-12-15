@@ -1,12 +1,12 @@
 ---
-title: "26 Stunning Thanksgiving Centerpieces for Your Dining Room Table 🥧 ..."
+title: "26 Stunning Thanksgiving Centerpieces for Your Dining Room Table ..."
 description: "Natural Centerpiece; Tiny Pumpkins; Use an Old Piece of Wood; In a Barrel; Table Runner"
 url: "https://diy.allwomenstalk.com/stunning-thanksgiving-centerpieces-for-your-dining-room-table/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 26 Stunning Thanksgiving Centerpieces for Your Dining Room Table 🥧 ...
+# 26 Stunning Thanksgiving Centerpieces for Your Dining Room Table ...
 
 Getting into the spirit of a holiday means decorating, which makes Thanksgiving centerpieces something to consider as the big day draws near. Whether you are hosting the event or just want to make your home feel festive, Thanksgiving centerpieces are an easy and affordable way to go. You can often find the materials you need at craft or dollar stores and can throw together a really stunning display in a very short amount of time. Get inspired with these awesome examples.
 

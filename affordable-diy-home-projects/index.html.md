@@ -1,12 +1,12 @@
 ---
-title: "4 Totally Affordable DIY Home Projects for a Cuter & Cozier 🤗 Space ..."
+title: "4 Totally Affordable DIY Home Projects for a Cuter & Cozier Space ..."
 description: "Light Switch Plates; Wall Mirror; Mason Jars; Ladder Shelf"
 url: "https://diy.allwomenstalk.com/affordable-diy-home-projects/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 4 Totally Affordable DIY Home Projects for a Cuter & Cozier 🤗 Space ...
+# 4 Totally Affordable DIY Home Projects for a Cuter & Cozier Space ...
 
 It’s summertime for all of us in the northern hemisphere, which means only one thing:
 

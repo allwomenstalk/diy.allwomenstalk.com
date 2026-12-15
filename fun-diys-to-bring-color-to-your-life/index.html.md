@@ -1,12 +1,12 @@
 ---
-title: "Fun 🤗 DIYs to Bring Color to Your Life ..."
+title: "Fun DIYs to Bring Color to Your Life ..."
 description: "DIY Floral Macarons; Fruit Necklaces; Confetti-Pattern Plates; Glam Camera Strap; Injectable Donut Holes"
 url: "https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Fun 🤗 DIYs to Bring Color to Your Life ...
+# Fun DIYs to Bring Color to Your Life ...
 
 Since September 2011, Houstonian Ashley Rose has been giving me major life envy, so I'm thrilled that she's shared exactly how she's made all of her ultra-gorgeous, bright and colorful DIY projects... so I can have a tiny bit of her style, and you can too! Here are a few of my all-time fave Sugar & Cloth DIY projects.
 

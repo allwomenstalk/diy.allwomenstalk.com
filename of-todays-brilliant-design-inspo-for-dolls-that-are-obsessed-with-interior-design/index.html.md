@@ -1,12 +1,12 @@
 ---
-title: "23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ..."
+title: "23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed with Interior Design ..."
 description: "@wisteriahomedecor; @homedeconl; @jennykomenda; @1stdibs; @homepolish"
 url: "https://diy.allwomenstalk.com/of-todays-brilliant-design-inspo-for-dolls-that-are-obsessed-with-interior-design/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed 🤤 with Interior Design ...
+# 23 of Today's Brilliant Design Inspo for Dolls That Are Obsessed with Interior Design ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

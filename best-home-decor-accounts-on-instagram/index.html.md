@@ -1,12 +1,12 @@
 ---
-title: "12 of Today's Irresistible Design Inspo for Girls Obsessed 🤤 with Art ..."
+title: "12 of Today's Irresistible Design Inspo for Girls Obsessed with Art ..."
 description: "@ladolcevitablog; @apartmenttherapy; @mydomaine; @decoristofficial; @luluandgeorgia"
 url: "https://diy.allwomenstalk.com/best-home-decor-accounts-on-instagram/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 12 of Today's Irresistible Design Inspo for Girls Obsessed 🤤 with Art ...
+# 12 of Today's Irresistible Design Inspo for Girls Obsessed with Art ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

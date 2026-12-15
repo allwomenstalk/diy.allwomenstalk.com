@@ -1,12 +1,12 @@
 ---
-title: "20 of Today's Dreamy Design Inspo for Women Who Want a Gorgeous House Right Now ⏱ ..."
+title: "20 of Today's Dreamy Design Inspo for Women Who Want a Gorgeous House Right Now ..."
 description: "@em_henderson; @jennykomenda; @luluandgeorgia; @caitlinwilsondesign; @ladolcevitablog"
 url: "https://diy.allwomenstalk.com/of-todays-dreamy-design-inspo-for-women-who-want-a-gorgeous-house-right-now/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 20 of Today's Dreamy Design Inspo for Women Who Want a Gorgeous House Right Now ⏱ ...
+# 20 of Today's Dreamy Design Inspo for Women Who Want a Gorgeous House Right Now ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

@@ -1,12 +1,12 @@
 ---
-title: "23 Fun 🤗 DIY Projects to Keep Photographers Busy for Days ..."
+title: "23 Fun DIY Projects to Keep Photographers Busy for Days ..."
 description: "Conversation Heart Prop; Bow Tie; St. Patrick's Day Photo Props; Holly Headband; Wreath"
 url: "https://diy.allwomenstalk.com/these-diy-projects-will-keep-photographers-busy-for-days/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 23 Fun 🤗 DIY Projects to Keep Photographers Busy for Days ...
+# 23 Fun DIY Projects to Keep Photographers Busy for Days ...
 
 It's winter, the slow(ish) season for photographers, and there's no better way to kill some time, flex your creative muscle, and end up with some cute new photo props than to DIY your February away. Til the clients start calling to book their next session, these DIY projects will keep you occupied and then some.
 

@@ -1,12 +1,12 @@
 ---
-title: "Video Guide to DIY 🥄Cookies in a Jar ..."
+title: "Video Guide to DIY Cookies in a Jar ..."
 description: "Chocolate Candy Cane Cookies; White Chocolate Cranberry Cookies; Chocolate Peanut Butter Pretzel Cookies; Cookies and Cream Cookies"
 url: "https://diy.allwomenstalk.com/cookies-in-a-jar-recipes/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Video Guide to DIY 🥄Cookies in a Jar ...
+# Video Guide to DIY Cookies in a Jar ...
 
 Want some **cookies in a jar recipes**? Do you want to give a little something sweet to a person in your life? Cookies are always yummy! Instead of simply buying a box of already made cookies, the recipient can bake the cookies themselves, filling up their homes with the sweet aroma!
 

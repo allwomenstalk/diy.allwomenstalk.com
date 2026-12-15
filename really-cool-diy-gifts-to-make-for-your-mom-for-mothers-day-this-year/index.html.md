@@ -1,12 +1,12 @@
 ---
-title: "22 Really Cool DIY Gifts to Make for Your Mom on Mother's Day ‍ ..."
+title: "22 Really Cool DIY Gifts to Make for Your Mom on Mother's Day ..."
 description: "DIY Photo Coasters; Fingerprints on a Necklace; Framed Photos; Chocolate Bouquet; Spa and Pampering in a Jar"
 url: "https://diy.allwomenstalk.com/really-cool-diy-gifts-to-make-for-your-mom-for-mothers-day-this-year/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 22 Really Cool DIY Gifts to Make for Your Mom on Mother's Day ‍ ...
+# 22 Really Cool DIY Gifts to Make for Your Mom on Mother's Day ...
 
 Mother's Day in the US is May 13th this year. Are you wracking your brain for a great gift to make your mom smile this year? Sometimes the best gifts are the ones you make yourself. I’ve got a great list of **DIY Mother's Day gifts** that you can have fun crafting and that your mom is going to really appreciate.
 

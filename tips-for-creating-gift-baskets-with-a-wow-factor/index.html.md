@@ -1,5 +1,5 @@
 ---
-title: "Make Your Presents Stand-out ⭐️ with Wow Factor ..."
+title: "Make Your Presents Stand-out with Wow Factor ..."
 description: "Coffee-lovers Basket; Pasta Night Basket; Feel Better Gift Basket Idea; Gardening Gift Basket Idea; School Gift Basket Idea"
 url: "https://diy.allwomenstalk.com/tips-for-creating-gift-baskets-with-a-wow-factor/"
 category: "diy"

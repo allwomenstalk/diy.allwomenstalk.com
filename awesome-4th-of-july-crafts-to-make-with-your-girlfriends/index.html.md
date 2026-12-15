@@ -1,12 +1,12 @@
 ---
-title: "37 Fun 🤗 4th of July Crafts to Make with Your Friends on Girls Night in ..."
+title: "37 Fun 4th of July Crafts to Make with Your Friends on Girls Night in ..."
 description: "Painted Mason Jar Flower Vases; 4th of July Rice Krispie Treats - an Edible CRAFT!; Patriotic Bandana Tablecloth; 4th of July Wreath; Custom Door Decor"
 url: "https://diy.allwomenstalk.com/awesome-4th-of-july-crafts-to-make-with-your-girlfriends/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 37 Fun 🤗 4th of July Crafts to Make with Your Friends on Girls Night in ...
+# 37 Fun 4th of July Crafts to Make with Your Friends on Girls Night in ...
 
 Any holiday is more fun with some DIY crafts. You can easily make décor for your parties or festive things to scatter throughout your house as the day approaches. Making these fun crafts with your friends create memories while you also et to spend some quality time together. You'll be so inspired you'll want to make them all. Have fun!
 

@@ -1,12 +1,12 @@
 ---
-title: "Thanksgiving 🦃 DIY Crafts ..."
+title: "Thanksgiving DIY Crafts ..."
 description: "With the pumpkin succulent centerpiece and harvest hash gift, your table is sure to be a sight for sore eyes this holiday season. I beg to differ with the…"
 url: "https://diy.allwomenstalk.com/thanksgiving-diy-crafts/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Thanksgiving 🦃 DIY Crafts ...
+# Thanksgiving DIY Crafts ...
 
 With the pumpkin succulent centerpiece and harvest hash gift, your table is sure to be a sight for sore eyes this holiday season.
 

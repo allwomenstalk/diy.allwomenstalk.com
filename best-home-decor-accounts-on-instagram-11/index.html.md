@@ -1,12 +1,12 @@
 ---
-title: "14 of Today's Drool Worthy 🤤 Design Inspo for Dolls Switching Things up ⏫ ..."
+title: "14 of Today's Drool Worthy Design Inspo for Dolls Switching Things up ..."
 description: "@elledecor; @decoristofficial; @luluandgeorgia; @homedeconl; @homepolish"
 url: "https://diy.allwomenstalk.com/best-home-decor-accounts-on-instagram-11/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 14 of Today's Drool Worthy 🤤 Design Inspo for Dolls Switching Things up ⏫ ...
+# 14 of Today's Drool Worthy Design Inspo for Dolls Switching Things up ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous **Instagram home decor inspos**!
 

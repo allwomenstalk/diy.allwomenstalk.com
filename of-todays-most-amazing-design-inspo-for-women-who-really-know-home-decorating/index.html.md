@@ -1,12 +1,12 @@
 ---
-title: "22 of Today's Most Amazing Design Inspo for Women Who Really Know 🤔 Home Decorating ..."
+title: "22 of Today's Most Amazing Design Inspo for Women Who Really Know Home Decorating ..."
 description: "@1stdibs; @luluandgeorgia; @frenchandfrenchinteriors; @leannefordinteriors; @scoutandnimble"
 url: "https://diy.allwomenstalk.com/of-todays-most-amazing-design-inspo-for-women-who-really-know-home-decorating/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 22 of Today's Most Amazing Design Inspo for Women Who Really Know 🤔 Home Decorating ...
+# 22 of Today's Most Amazing Design Inspo for Women Who Really Know Home Decorating ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

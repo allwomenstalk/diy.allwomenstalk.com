@@ -1,12 +1,12 @@
 ---
-title: "16 of Today's Swoon Worthy Home Inspo for Girls Low ⏬ on Decor Ideas ..."
+title: "16 of Today's Swoon Worthy Home Inspo for Girls Low on Decor Ideas ..."
 description: "@elledecor; @mydomaine; @apartmenttherapy; @brookewagnerdesign; @ladolcevitablog"
 url: "https://diy.allwomenstalk.com/of-todays-swoon-worthy-home-inspo-for-girls-low-on-decor-ideas/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 16 of Today's Swoon Worthy Home Inspo for Girls Low ⏬ on Decor Ideas ...
+# 16 of Today's Swoon Worthy Home Inspo for Girls Low on Decor Ideas ...
 
 Getting bored of your home? Let's re-decorate with these gorgeous decor inspos!
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Super 🤗 Ways to Turn Your Dorm Room into Your Own Whimsical World ..."
+title: "7 Super Ways to Turn Your Dorm Room into Your Own Whimsical World ..."
 description: "Loads of Photos; Old-Fashioned Gumball Machine; LEGO Art or DIY; Light It up; Make It Green"
 url: "https://diy.allwomenstalk.com/ways-to-make-your-dorm-room-whimsical/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 7 Super 🤗 Ways to Turn Your Dorm Room into Your Own Whimsical World ...
+# 7 Super Ways to Turn Your Dorm Room into Your Own Whimsical World ...
 
 You're going to be spending a lot of time in your dorm room, studying, sleeping, and such, so why not make the space your own with a few whimsical touches? Here are a few ideas.
 

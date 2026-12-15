@@ -1,12 +1,12 @@
 ---
-title: "17 Creative Home Decor Inspos Bookworms 🤓 Will Go Crazy for ..."
+title: "17 Creative Home Decor Inspos Bookworms Will Go Crazy for ..."
 description: "Book Page Flowers; Book Purse DIY; A Hollowed-out Hiding Place; Paper Book Ghosts; Vintage-Inspired \"Grape Vine\" Wreath"
 url: "https://diy.allwomenstalk.com/wonderful-home-decor-projects-for-bookworms/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# 17 Creative Home Decor Inspos Bookworms 🤓 Will Go Crazy for ...
+# 17 Creative Home Decor Inspos Bookworms Will Go Crazy for ...
 
 I love books. Reading is my favorite thing. It's an escape. Books are magical. They let you experience worlds and cultures and adventures you never even imagined. As much as I hate sacrificing books, even when they're old and dog-eared, I love them so much that I adore decorating with them, too. Being surrounded by books, by words and sentences and prose … it makes me feel peaceful, protected, and at ease. Maybe these projects will make you feel the same way.
 

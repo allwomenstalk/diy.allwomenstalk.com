@@ -1,12 +1,12 @@
 ---
-title: "How to 🤔 Make a Festive 🤗 Christmas Candy Jar ..."
+title: "How to Make a Festive Christmas Candy Jar ..."
 description: "Want to give sweets for Christmas? You cannot go wrong with this Christmas gift. Perfect for any kid or kid at heart! There is so much candy on the market…"
 url: "https://diy.allwomenstalk.com/how-to-make-a-festive-christmas-candy-jar/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# How to 🤔 Make a Festive 🤗 Christmas Candy Jar ...
+# How to Make a Festive Christmas Candy Jar ...
 
 Want to give sweets for Christmas? You cannot go wrong with this Christmas gift. Perfect for any kid or kid at heart!
 

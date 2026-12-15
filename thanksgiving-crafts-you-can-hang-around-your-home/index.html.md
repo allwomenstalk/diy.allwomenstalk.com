@@ -1,12 +1,12 @@
 ---
-title: "Thanksgiving 🦃 Decor Inspo for Girls Who Love Fall ..."
+title: "Thanksgiving Decor Inspo for Girls Who Love Fall ..."
 description: "Popcorn in a Candle Holder; Glitter Leaves; Thanksgiving Turkey Treats; Painted Acorns; Fall Candle Centerpiece"
 url: "https://diy.allwomenstalk.com/thanksgiving-crafts-you-can-hang-around-your-home/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Thanksgiving 🦃 Decor Inspo for Girls Who Love Fall ...
+# Thanksgiving Decor Inspo for Girls Who Love Fall ...
 
 It's almost here and you are probably wondering what fun crafts you can make for Thanksgiving this year. Whether this means keeping your kids entertained or giving yourself something to do on your days off, there is sure to be a craft here you can copy. Click the links for the tutorials. Have fun!
 

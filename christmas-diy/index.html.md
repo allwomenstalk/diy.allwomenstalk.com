@@ -1,12 +1,12 @@
 ---
-title: "Christmas DIYs Crafty Girls Still Have Time ⏱ to do ..."
+title: "Christmas DIYs Crafty Girls Still Have Time to do ..."
 description: "5 DIY Decorations; 20 Cheap and Awesome Christmas Gifts and DIYS; Christmas Table Napkins; Christmas Gnomes; Christmas Hacks"
 url: "https://diy.allwomenstalk.com/christmas-diy/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Christmas DIYs Crafty Girls Still Have Time ⏱ to do ...
+# Christmas DIYs Crafty Girls Still Have Time to do ...
 
 Are you one of those who every year starts out thinking they will really get into the festive spirit with some **Christmas DIY** and crafts, but then never seems to get around to it? You are far from being alone. So many have the same intentions and those intentions fall to the wayside. How about actually following through this year? I have found some video **tutorials for Christmas DIYs** you can still get done before the big day.
 

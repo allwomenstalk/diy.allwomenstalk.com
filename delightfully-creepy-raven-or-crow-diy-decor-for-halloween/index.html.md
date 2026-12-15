@@ -1,12 +1,12 @@
 ---
-title: "Delightfully Creepy Raven or Crow 🦅 DIY Décor for Halloween ..."
+title: "Delightfully Creepy Raven or Crow DIY Décor for Halloween ..."
 description: "Foam Crows; Nevermore Wreath; Garland Holder; Softie; Gathering Raven Wreath"
 url: "https://diy.allwomenstalk.com/delightfully-creepy-raven-or-crow-diy-decor-for-halloween/"
 category: "diy"
 last_updated: "2026-12-15"
 ---
 
-# Delightfully Creepy Raven or Crow 🦅 DIY Décor for Halloween ...
+# Delightfully Creepy Raven or Crow DIY Décor for Halloween ...
 
 Thinking of how to decorate your home for Halloween? If you want to stick to something dark yet classy, you cannot go wrong with ravens or crows. They are not particularly creepy but they will still give your home that eerie feel. In other words, DIY crow or raven Halloween décor are perfect if you don't like to go over the top.
 

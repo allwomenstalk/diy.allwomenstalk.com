@@ -3,7 +3,7 @@ title: "35 Ways to Recycle Old CDs ..."
 description: "CD Mosaic Mirror; Mosaic Tile Birdbath; CD Art; Mosaic Address Plaque; Votive"
 url: "https://diy.allwomenstalk.com/ways-to-recycle-old-cds/"
 category: "diy"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 35 Ways to Recycle Old CDs ...
@@ -260,15 +260,15 @@ I’m precious about my CDs and won’t be getting rid of them! I still have all
 ## Related Posts
 
 - [cat isn't using litter box](https://lifestyle.allwomenstalk.com/tips-to-try-if-your-cat-isnt-using-his-litter-box/)
-- [how to fix a zipper on a wallet](https://diy.allwomenstalk.com/things-that-will-unstick-a-stuck-zipper/)
-- [weekend cleaning service](https://diy.allwomenstalk.com/ways-to-not-spend-the-whole-weekend-cleaning-when-you-work-all-week/)
-- [drawer organization ideas](https://diy.allwomenstalk.com/easy-examples-of-drawer-organization-that-will-make-your-life-easier/)
-- [lazy life hacks](https://lifestyle.allwomenstalk.com/life-hacks-you-must-know-if-youre-lazy/)
-- [lint roller use](https://diy.allwomenstalk.com/great-ways-to-use-lint-rollers-around-the-house/)
-- [uses of kitchen scissors](https://food.allwomenstalk.com/great-uses-for-kitchen-shears/)
 - [the desk apprentice rotating desk organizer](https://lifestyle.allwomenstalk.com/desk-organizers-to-keep-your-stuff-in-order/)
-- [storage bins dollar general](https://diy.allwomenstalk.com/a-trip-to-the-dollar-store-and-you-can-get-your-whole-house-organized/)
+- [lint roller use](https://diy.allwomenstalk.com/great-ways-to-use-lint-rollers-around-the-house/)
 - [sea turtle soap dispenser](https://beauty.allwomenstalk.com/soap-dispensers-to-clean-up-your-act/)
+- [storage bins dollar general](https://diy.allwomenstalk.com/a-trip-to-the-dollar-store-and-you-can-get-your-whole-house-organized/)
+- [how to fix a zipper on a wallet](https://diy.allwomenstalk.com/things-that-will-unstick-a-stuck-zipper/)
+- [drawer organization ideas](https://diy.allwomenstalk.com/easy-examples-of-drawer-organization-that-will-make-your-life-easier/)
+- [weekend cleaning service](https://diy.allwomenstalk.com/ways-to-not-spend-the-whole-weekend-cleaning-when-you-work-all-week/)
+- [uses of kitchen scissors](https://food.allwomenstalk.com/great-uses-for-kitchen-shears/)
+- [lazy life hacks](https://lifestyle.allwomenstalk.com/life-hacks-you-must-know-if-youre-lazy/)
 - [7 Ways to Be Eco-friendly ...](https://lifestyle.allwomenstalk.com/ways-to-be-eco-friendly/)
 - [8 Ways to Pass on Old Books ...](https://allwomenstalk.com/8-ways-to-pass-on-old-books/)
 

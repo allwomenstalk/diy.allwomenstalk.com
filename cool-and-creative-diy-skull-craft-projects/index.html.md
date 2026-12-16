@@ -3,7 +3,7 @@ title: "10 Cool and Creative DIY Skull Craft Projects ..."
 description: "Garland; Papier-Mache; Doily Cushion; Balloon Papier-Mache; Clay Beads"
 url: "https://diy.allwomenstalk.com/cool-and-creative-diy-skull-craft-projects/"
 category: "diy"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 10 Cool and Creative DIY Skull Craft Projects ...
@@ -93,15 +93,15 @@ Top Photo Credit: [weheartit](https://weheartit.com/entry/16146632/via/aysu)
 ## Related Posts
 
 - [diy baskets for storage](https://diy.allwomenstalk.com/beautiful-diy-baskets/)
-- [+make a +notebook](https://lifestyle.allwomenstalk.com/more-diy-notebooks-to-make/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/cute-diy-cardigans/)
+- [easy halloween wreaths](https://diy.allwomenstalk.com/fabulously-creative-diy-halloween-wreaths/)
 - [how to make tights](https://fashion.allwomenstalk.com/terrific-diy-tights/)
+- [centerpieces for fall](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
 - [easy clothing to make](https://lifestyle.allwomenstalk.com/easy-dressmaking-projects-for-your-little-girl/)
 - [halloween owl decorations](https://diy.allwomenstalk.com/awesome-diy-halloween-owl-crafts/)
-- [bat silhouette easy](https://diy.allwomenstalk.com/brilliant-diy-bat-halloween-crafts/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/cute-diy-cardigans/)
+- [+make a +notebook](https://lifestyle.allwomenstalk.com/more-diy-notebooks-to-make/)
 - [homemade table runners](https://diy.allwomenstalk.com/more-beautiful-diy-table-runners-to-make/)
-- [centerpieces for fall](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
-- [easy halloween wreaths](https://diy.allwomenstalk.com/fabulously-creative-diy-halloween-wreaths/)
+- [bat silhouette easy](https://diy.allwomenstalk.com/brilliant-diy-bat-halloween-crafts/)
 - [10 Cute Craft Gift Ideas ...](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
 - [10 Amazing DIY Pallet Projects ...](https://lifestyle.allwomenstalk.com/amazing-diy-pallet-projects/)
 

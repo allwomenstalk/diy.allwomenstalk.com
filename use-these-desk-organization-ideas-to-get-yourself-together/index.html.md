@@ -3,7 +3,7 @@ title: "21 Desk Organization Ideas to Help You Pull Yourself Together at Work ..
 description: "Make a Universal Desk for Everyone to Use; DIY Idea to Decorate Your Desk; Carve out a Nook in an Unused Closet; Use Pretty Boxes or Store Papers"
 url: "https://diy.allwomenstalk.com/use-these-desk-organization-ideas-to-get-yourself-together/"
 category: "diy"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 21 Desk Organization Ideas to Help You Pull Yourself Together at Work ...
@@ -94,12 +94,12 @@ Which idea do you think you'll use the most? What other organization tips do you
 
 ## Related Posts
 
-- [work work work gif funny](https://funny.allwomenstalk.com/gifs-that-sum-up-your-day-at-work/)
+- [websites to pass time at work](https://lifestyle.allwomenstalk.com/sites-to-waste-time-on-at-work/)
 - [professional apologizer](https://money.allwomenstalk.com/the-most-bizarre-jobs-you-wont-believe-exist/)
+- [positive body language in the workplace](https://lifestyle.allwomenstalk.com/body-language-you-should-use-in-the-workplace/)
+- [work work work gif funny](https://funny.allwomenstalk.com/gifs-that-sum-up-your-day-at-work/)
 - [careers with best work life balance](https://money.allwomenstalk.com/jobs-with-the-best-work-life-balance/)
 - [work from bed gif](https://money.allwomenstalk.com/these-gifs-show-perfectly-what-its-really-like-to-work-from-home/)
-- [positive body language in the workplace](https://lifestyle.allwomenstalk.com/body-language-you-should-use-in-the-workplace/)
-- [websites to pass time at work](https://lifestyle.allwomenstalk.com/sites-to-waste-time-on-at-work/)
 - [productivity sites](https://lifestyle.allwomenstalk.com/get-more-work-done-with-these-websites/)
 - [the office side eye](https://movies.allwomenstalk.com/times-the-office-made-us-all-want-to-work-in-an-office/)
 - [cover letter for a dream job](https://money.allwomenstalk.com/how-to-write-the-cover-letter-thatll-land-you-your-dream-job/)

@@ -3,7 +3,7 @@ title: "7 Creative and Easy DIY Things to Make with Sea Shells"
 description: "Candles; Light; Pillows; Soap Dish; Jewelry"
 url: "https://diy.allwomenstalk.com/crafty-things-to-make-with-sea-shells/"
 category: "diy"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Creative and Easy DIY Things to Make with Sea Shells

@@ -60,16 +60,16 @@ There are a lot of things you can do to upgrade your office and turn it into a m
 
 ## Related Posts
 
-- [moving address labels](https://diy.allwomenstalk.com/ways-to-use-self-address-labels/)
 - [clean dorm](https://diy.allwomenstalk.com/ways-to-spring-clean-your-dorm-room/)
 - [why to clean makeup brushes](https://makeup.allwomenstalk.com/reasons-to-clean-your-makeup-brushes/)
 - [how to organize a swap party](https://fashion.allwomenstalk.com/tips-for-organising-a-clothes-swap-party/)
+- [used for wd40](https://diy.allwomenstalk.com/uses-for-wd40-that-proves-its-magic-in-a-can/)
 - [dish soap ice pack](https://diy.allwomenstalk.com/neat-uses-for-dishwashing-soap-you-never-knew/)
-- [things to have in your bathroom](https://beauty.allwomenstalk.com/bathroom-essentials-every-busy-woman-should-have/)
 - [rose petals in bathtub](https://diy.allwomenstalk.com/ways-to-use-rose-petals-in-the-kitchen-and-bathroom/)
+- [moving address labels](https://diy.allwomenstalk.com/ways-to-use-self-address-labels/)
+- [things to have in your bathroom](https://beauty.allwomenstalk.com/bathroom-essentials-every-busy-woman-should-have/)
 - [findology](https://lifestyle.allwomenstalk.com/very-effective-tips-for-finding-misplaced-objects/)
 - [smart bathroom storage ideas](https://diy.allwomenstalk.com/super-simple-bathroom-organization-ideas/)
-- [used for wd40](https://diy.allwomenstalk.com/uses-for-wd40-that-proves-its-magic-in-a-can/)
 - [8 Tips for a Clutter-Free Office ...](https://lifestyle.allwomenstalk.com/tips-for-a-clutter-free-office/)
 - [10 Ways to Achieve a Productive and Organized Home...](https://allwomenstalk.com/ways-to-achieve-a-productive-and-organized-home-office/)
 

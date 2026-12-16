@@ -42,16 +42,16 @@ If it seems like a big investment, keep in mind all of the wonderful things you 
 
 ## Related Posts
 
-- [enter into competition](https://lifestyle.allwomenstalk.com/great-reasons-to-enter-competitions/)
-- [why i need a car](https://lifestyle.allwomenstalk.com/advantages-of-not-owning-a-car/)
 - [take a walk in their shoes](https://inspiration.allwomenstalk.com/reasons-to-try-walking-in-someone-elses-shoes/)
-- [iodine in cranberry juice](https://food.allwomenstalk.com/reasons-to-get-excited-about-cranberry-season/)
 - [autumn is just around the corner](https://lifestyle.allwomenstalk.com/reasons-to-look-forward-to-autumn/)
-- [do you think it is better for children to grow up ...](https://parenting.allwomenstalk.com/advantages-of-raising-your-family-in-the-country/)
-- [reasons to be excited for high school](https://teen.allwomenstalk.com/reasons-to-be-excited-for-the-new-school-year/)
-- [my cousin my friend](https://lifestyle.allwomenstalk.com/reasons-to-be-friends-with-your-cousins/)
 - [grandmother time](https://teen.allwomenstalk.com/reasons-to-spend-more-time-with-your-grandmother/)
+- [my cousin my friend](https://lifestyle.allwomenstalk.com/reasons-to-be-friends-with-your-cousins/)
+- [iodine in cranberry juice](https://food.allwomenstalk.com/reasons-to-get-excited-about-cranberry-season/)
+- [enter into competition](https://lifestyle.allwomenstalk.com/great-reasons-to-enter-competitions/)
+- [do you think it is better for children to grow up ...](https://parenting.allwomenstalk.com/advantages-of-raising-your-family-in-the-country/)
 - [what is over the hill age](https://lifestyle.allwomenstalk.com/reasons-why-turning-40-is-awesome/)
+- [why i need a car](https://lifestyle.allwomenstalk.com/advantages-of-not-owning-a-car/)
+- [reasons to be excited for high school](https://teen.allwomenstalk.com/reasons-to-be-excited-for-the-new-school-year/)
 - [7 Persuasive Reasons to Cook from Scratch ...](https://cooking.allwomenstalk.com/persuasive-reasons-to-cook-from-scratch/)
 - [5 Reasons to Make a Bird Feeder ...](https://gardening.allwomenstalk.com/5-reasons-to-make-a-bird-feeder/)
 

@@ -68,16 +68,16 @@ If you have a decorating tip to share, don’t hide it from me! What’s your be
 
 ## Related Posts
 
-- [redecorate bathroom](https://diy.allwomenstalk.com/steps-to-redecorating-your-bathroom-for-under-100-total/)
-- [unique planters](https://gardening.allwomenstalk.com/unique-planters-to-perk-up-any-dreary-space/)
-- [what to do with a blank wall](https://lifestyle.allwomenstalk.com/charming-ways-to-decorate-a-blank-wall-in-your-home/)
-- [7 lamps atlanta](https://lifestyle.allwomenstalk.com/lavish-lamps-to-light-up-the-home/)
-- [dorm bed accessories](https://teen.allwomenstalk.com/inviting-accessories-for-your-dorm-room/)
+- [statement furniture pieces](https://lifestyle.allwomenstalk.com/best-statement-pieces-for-your-home/)
 - [diy coffee table with crates](https://diy.allwomenstalk.com/ways-to-create-your-own-coffee-table/)
-- [redecorating bedroom ideas](https://diy.allwomenstalk.com/helpful-tips-to-use-when-redecorating-your-bedroom/)
 - [clever house design ideas](https://diy.allwomenstalk.com/insanely-clever-remodeling-ideas-for-your-home/)
 - [furniture decoupage ideas](https://diy.allwomenstalk.com/cute-decoupage-ideas-that-will-brighten-your-home/)
-- [statement furniture pieces](https://lifestyle.allwomenstalk.com/best-statement-pieces-for-your-home/)
+- [redecorating bedroom ideas](https://diy.allwomenstalk.com/helpful-tips-to-use-when-redecorating-your-bedroom/)
+- [7 lamps atlanta](https://lifestyle.allwomenstalk.com/lavish-lamps-to-light-up-the-home/)
+- [what to do with a blank wall](https://lifestyle.allwomenstalk.com/charming-ways-to-decorate-a-blank-wall-in-your-home/)
+- [unique planters](https://gardening.allwomenstalk.com/unique-planters-to-perk-up-any-dreary-space/)
+- [redecorate bathroom](https://diy.allwomenstalk.com/steps-to-redecorating-your-bathroom-for-under-100-total/)
+- [dorm bed accessories](https://teen.allwomenstalk.com/inviting-accessories-for-your-dorm-room/)
 - [5 Tips on Decorating for the Holidays ...](https://gardening.allwomenstalk.com/5-tips-on-decorating-for-the-holidays/)
 - [10 Decorating Ideas for Your New Home ...](https://interior.allwomenstalk.com/decorating-ideas-for-your-new-home/)
 

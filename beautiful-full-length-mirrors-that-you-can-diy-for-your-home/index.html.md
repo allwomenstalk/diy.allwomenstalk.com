@@ -70,16 +70,16 @@ We have an ugly gold-framed floor mirror in our bedroom. I will be giving it a m
 
 ## Related Posts
 
-- [renovate yourself](https://diy.allwomenstalk.com/easy-updates-you-can-make-to-your-home/)
-- [girl bedroom desk ideas](https://diy.allwomenstalk.com/inspiring-work-tables-for-the-artistic-soul/)
 - [what to do with flowers](https://gardening.allwomenstalk.com/heres-how-to-enjoy-fresh-flowers-and-plants-on-all-your-windowsills/)
-- [how to make your dorm room feel like home](https://lifestyle.allwomenstalk.com/ways-to-make-your-dorm-room-feel-like-home/)
 - [bed risers kmart](https://teen.allwomenstalk.com/this-is-all-the-inspiration-you-need-for-a-fabulous-dorm-room/)
-- [files decorations ideas](https://diy.allwomenstalk.com/fabulous-ways-to-decorate-your-folders-for-class/)
 - [window planter indoor](https://diy.allwomenstalk.com/here-are-some-fabulous-planters-for-your-windowsills-or-balcony/)
+- [renovate yourself](https://diy.allwomenstalk.com/easy-updates-you-can-make-to-your-home/)
+- [flea market to fabulous](https://diy.allwomenstalk.com/reasons-why-you-should-be-shopping-at-the-flea-market/)
+- [files decorations ideas](https://diy.allwomenstalk.com/fabulous-ways-to-decorate-your-folders-for-class/)
+- [girl bedroom desk ideas](https://diy.allwomenstalk.com/inspiring-work-tables-for-the-artistic-soul/)
+- [how to make your dorm room feel like home](https://lifestyle.allwomenstalk.com/ways-to-make-your-dorm-room-feel-like-home/)
 - [ways to store towels](https://lifestyle.allwomenstalk.com/shabby-chic-ways-to-store-your-towels/)
 - [paris color riche le stylo smoky eye avant garde a...](https://makeup.allwomenstalk.com/perfect-pastels-eyepopping-ideas/)
-- [flea market to fabulous](https://diy.allwomenstalk.com/reasons-why-you-should-be-shopping-at-the-flea-market/)
 - [7 Vintage Style Decorations for Your Home ...](https://lifestyle.allwomenstalk.com/vintage-style-decorations-for-your-home/)
 - [8 Inspiring Decorations for Your Home ...](https://lifestyle.allwomenstalk.com/inspiring-decorations-for-your-home/)
 

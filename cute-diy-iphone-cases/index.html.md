@@ -93,14 +93,14 @@ Of course you could always go out and buy a case, but DIY cases are great for gi
 ## Related Posts
 
 - [ways to use magnets](https://diy.allwomenstalk.com/creative-ways-to-use-magnets/)
-- [arrow ideas](https://diy.allwomenstalk.com/super-adorable-arrow-diy-ideas/)
-- [plates diy](https://diy.allwomenstalk.com/lovely-diy-decorative-plates/)
 - [easy penny drawing](https://diy.allwomenstalk.com/amazingly-cool-penny-crafts/)
-- [craft with plastic spoons](https://diy.allwomenstalk.com/sensational-plastic-spoon-craft-projects/)
 - [diy wire spool holder](https://diy.allwomenstalk.com/cool-and-clever-cable-spool-diy-projects/)
+- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
 - [valentine animal crafts](https://parenting.allwomenstalk.com/valentine-themed-animal-crafts-for-kids/)
 - [diy bib necklace](https://jewelry.allwomenstalk.com/awesome-bib-necklace-tutorials/)
-- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
+- [arrow ideas](https://diy.allwomenstalk.com/super-adorable-arrow-diy-ideas/)
+- [craft with plastic spoons](https://diy.allwomenstalk.com/sensational-plastic-spoon-craft-projects/)
+- [plates diy](https://diy.allwomenstalk.com/lovely-diy-decorative-plates/)
 - [crafts with thread](https://diy.allwomenstalk.com/beautifully-creative-thread-spool-craft-projects/)
 - [13 Stunning DIY Room Dividers ...](https://lifestyle.allwomenstalk.com/stunning-diy-room-dividers/)
 - [15 Chic and Cool DIY Clocks ...](https://lifestyle.allwomenstalk.com/chic-and-cool-diy-clocks/)

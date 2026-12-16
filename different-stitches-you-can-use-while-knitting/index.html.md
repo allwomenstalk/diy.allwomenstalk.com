@@ -56,16 +56,16 @@ These are some easy stitches that you can work into your knitting if you are loo
 
 ## Related Posts
 
-- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
-- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
-- [loreal color le stylo eye unforgettable lilac](https://diy.allwomenstalk.com/cool-diy-projects-to-make-with-a-rope/)
-- [how to tuft a headboard](https://diy.allwomenstalk.com/diy-tips-on-how-to-make-a-tufted-headboard/)
-- [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
 - [7 Creative Ombre Craft Projects to Try ...](https://diy.allwomenstalk.com/creative-ombre-craft-projects-to-try/)
-- [7 DIY Easter Projects That Are Fun and Festive ...](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
+- [how to tuft a headboard](https://diy.allwomenstalk.com/diy-tips-on-how-to-make-a-tufted-headboard/)
+- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
 - [hand print crab](https://parenting.allwomenstalk.com/kids-crafts-to-keep-your-kids-entertained-for-hours/)
+- [7 DIY Easter Projects That Are Fun and Festive ...](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
 - [baby easter crafts](https://diy.allwomenstalk.com/simple-easter-crafts-to-do-with-your-kids/)
 - [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
+- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
+- [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
+- [loreal color le stylo eye unforgettable lilac](https://diy.allwomenstalk.com/cool-diy-projects-to-make-with-a-rope/)
 - [8 Ways to Wear Macramé ...](https://fashion.allwomenstalk.com/ways-to-wear-macrame/)
 - [8 Ways to Wear Crochet ...](https://allwomenstalk.com/8-ways-to-wear-crochet/)
 

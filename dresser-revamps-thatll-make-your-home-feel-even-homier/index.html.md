@@ -167,16 +167,16 @@ What's your favorite dresser revamp on this list? Let me know in the comments!
 
 ## Related Posts
 
-- [whirlpool mini kitchen](https://diy.allwomenstalk.com/amazing-small-kitchen-inspos-that-youll-love/)
-- [chic home decor](https://diy.allwomenstalk.com/shabby-chic-home-decor-ideas-you-should-steal/)
-- [diy assouline book](https://diy.allwomenstalk.com/wonderful-home-decor-projects-for-bookworms/)
 - [neutral living room with splash of colour](https://diy.allwomenstalk.com/how-to-add-a-splash-of-color-to-any-and-all-rooms/)
-- [fence decoration](https://gardening.allwomenstalk.com/fence-decor-thatll-make-your-yard-look-lovely/)
-- [repurpose tv stand into bench](https://diy.allwomenstalk.com/how-to-take-your-old-furnishing-from-flat-to-fab-in-a-weekend/)
-- [interior design furniture standard dimensions](https://lifestyle.allwomenstalk.com/these-decorating-infographics-will-help-you-create-your-dream-home/)
-- [picture wall without frames](https://diy.allwomenstalk.com/ways-to-display-your-picture-frames-without-using-photos/)
-- [makeovers for girls](https://diy.allwomenstalk.com/ways-to-makeover-your-room-for-girls-looking-for-a-change/)
+- [whirlpool mini kitchen](https://diy.allwomenstalk.com/amazing-small-kitchen-inspos-that-youll-love/)
 - [rainbow home decor ideas](https://diy.allwomenstalk.com/diy-ideas-to-decorate-your-home-with-rainbows/)
+- [repurpose tv stand into bench](https://diy.allwomenstalk.com/how-to-take-your-old-furnishing-from-flat-to-fab-in-a-weekend/)
+- [chic home decor](https://diy.allwomenstalk.com/shabby-chic-home-decor-ideas-you-should-steal/)
+- [picture wall without frames](https://diy.allwomenstalk.com/ways-to-display-your-picture-frames-without-using-photos/)
+- [fence decoration](https://gardening.allwomenstalk.com/fence-decor-thatll-make-your-yard-look-lovely/)
+- [interior design furniture standard dimensions](https://lifestyle.allwomenstalk.com/these-decorating-infographics-will-help-you-create-your-dream-home/)
+- [makeovers for girls](https://diy.allwomenstalk.com/ways-to-makeover-your-room-for-girls-looking-for-a-change/)
+- [diy assouline book](https://diy.allwomenstalk.com/wonderful-home-decor-projects-for-bookworms/)
 - [8 Ways to Revamp Old Furniture ...](https://allwomenstalk.com/8-ways-to-revamp-old-furniture/)
 - [9 Marvelous Ikea Malm Dresser Makeovers ...](https://lifestyle.allwomenstalk.com/marvelous-ikea-malm-dresser-makeovers/)
 

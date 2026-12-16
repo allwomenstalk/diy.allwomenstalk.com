@@ -250,15 +250,15 @@ I’ve never dressed up the outside my house but some of these berry themed deco
 ## Related Posts
 
 - [extended kitchen island](https://diy.allwomenstalk.com/kitchen-islands-that-must-be-part-of-your-remodel/)
-- [peacock themed](https://lifestyle.allwomenstalk.com/awesome-peacock-theme-items-to-inspire-your-life/)
-- [vintage retro kitchen](https://lifestyle.allwomenstalk.com/retro-kitchens-you-can-copy-in-your-home/)
-- [coffee table crates](https://diy.allwomenstalk.com/diy-coffee-tables-to-spruce-up-your-living-room/)
-- [decorating bird cages](https://lifestyle.allwomenstalk.com/alternative-uses-for-bird-cages-that-you-will-fall-in-love-with/)
-- [window sun catchers](https://lifestyle.allwomenstalk.com/suncatchers-to-add-color-to-your-windows/)
-- [3 way mirror in store](https://diy.allwomenstalk.com/diy-mirrors-that-deserve-more-than-a-second-look/)
 - [mantle candles](https://diy.allwomenstalk.com/lovely-candle-arrangements-for-your-house/)
-- [drift wood design](https://diy.allwomenstalk.com/driftwood-crafts-to-give-a-beachy-feel-to-your-home/)
 - [best storage for playroom](https://parenting.allwomenstalk.com/perfect-playroom-storage-ideas/)
+- [vintage retro kitchen](https://lifestyle.allwomenstalk.com/retro-kitchens-you-can-copy-in-your-home/)
+- [window sun catchers](https://lifestyle.allwomenstalk.com/suncatchers-to-add-color-to-your-windows/)
+- [coffee table crates](https://diy.allwomenstalk.com/diy-coffee-tables-to-spruce-up-your-living-room/)
+- [peacock themed](https://lifestyle.allwomenstalk.com/awesome-peacock-theme-items-to-inspire-your-life/)
+- [3 way mirror in store](https://diy.allwomenstalk.com/diy-mirrors-that-deserve-more-than-a-second-look/)
+- [decorating bird cages](https://lifestyle.allwomenstalk.com/alternative-uses-for-bird-cages-that-you-will-fall-in-love-with/)
+- [drift wood design](https://diy.allwomenstalk.com/driftwood-crafts-to-give-a-beachy-feel-to-your-home/)
 - [8 Garden Decorating Ideas for the Holidays ...](https://gardening.allwomenstalk.com/garden-decorating-ideas-for-the-holidays/)
 - [7 Vintage Style Decorations for Your Home ...](https://lifestyle.allwomenstalk.com/vintage-style-decorations-for-your-home/)
 

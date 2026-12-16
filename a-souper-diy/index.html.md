@@ -22,16 +22,16 @@ I hope you like the video!
 
 ## Related Posts
 
+- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
 - [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
-- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
+- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
+- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
+- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
 - [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
 - [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
-- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
-- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
-- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
 - [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
-- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
-- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
+- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
+- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
 - [9 Amazing DIY Centerpieces for Thanksgiving ...](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
 - [10 Delightful DIY Gift Boxes ...](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
 

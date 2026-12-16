@@ -68,16 +68,16 @@ I'm itching to make the yardstick stool idea. I might even do a table version, t
 
 ## Related Posts
 
-- [modeled with love movie](https://movies.allwomenstalk.com/model-your-house-after-these-famous-movie-homes/)
-- [fabulous kitchens](https://diy.allwomenstalk.com/these-kitchens-will-inspire-you-to-renovate-your-own/)
-- [lovely inspiration](https://diy.allwomenstalk.com/get-decor-inspiration-from-these-lovely-living-rooms/)
 - [diy fixer upper](https://diy.allwomenstalk.com/how-to-decorate-your-house-like-fixer-upper/)
-- [gold accents in bedroom](https://diy.allwomenstalk.com/gold-accents-thatll-add-a-chic-touch-to-your-house/)
+- [modeled with love movie](https://movies.allwomenstalk.com/model-your-house-after-these-famous-movie-homes/)
 - [dcor e gift](https://diy.allwomenstalk.com/how-can-you-get-chic-home-decor-for-a-fraction-of-the-price/)
-- [how to make a room romantic](https://love.allwomenstalk.com/ways-to-make-your-room-more-romantic/)
-- [thankgiving colors](https://diy.allwomenstalk.com/thanksgiving-tablescapes-thatll-have-your-guests-gasping/)
-- [how to decorate a house for thanksgiving](https://diy.allwomenstalk.com/how-to-decorate-the-house-for-a-dapper-thanksgiving/)
 - [bungalow exteriors](https://diy.allwomenstalk.com/check-out-these-house-exteriors-thatll-give-you-major-envy/)
+- [lovely inspiration](https://diy.allwomenstalk.com/get-decor-inspiration-from-these-lovely-living-rooms/)
+- [how to decorate a house for thanksgiving](https://diy.allwomenstalk.com/how-to-decorate-the-house-for-a-dapper-thanksgiving/)
+- [thankgiving colors](https://diy.allwomenstalk.com/thanksgiving-tablescapes-thatll-have-your-guests-gasping/)
+- [how to make a room romantic](https://love.allwomenstalk.com/ways-to-make-your-room-more-romantic/)
+- [gold accents in bedroom](https://diy.allwomenstalk.com/gold-accents-thatll-add-a-chic-touch-to-your-house/)
+- [fabulous kitchens](https://diy.allwomenstalk.com/these-kitchens-will-inspire-you-to-renovate-your-own/)
 - [10 IKEA Items to Furnish Your Home ...](https://allwomenstalk.com/10-ikea-items-to-furnish-your-home/)
 - [10 Pretty and Affordable Small Storage Items for Y...](https://allwomenstalk.com/10-pretty-and-affordable-small-storage-items-for-your-home/)
 

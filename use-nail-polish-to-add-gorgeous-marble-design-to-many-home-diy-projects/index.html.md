@@ -70,16 +70,16 @@ Aren't these the prettiest marbling home DIYs? Not only will nail polish marblin
 
 ## Related Posts
 
-- [paris color stylo glistening](https://nails.allwomenstalk.com/iridescent-nail-inspiration-to-make-yourself-shimmer/)
 - [stained glass nail designs](https://nails.allwomenstalk.com/see-why-shattered-glass-nails-are-the-next-big-trend/)
 - [falls nail color](https://nails.allwomenstalk.com/berry-beautiful-nail-colors-for-fall/)
-- [dog with acrylic nails meme](https://nails.allwomenstalk.com/you-wont-believe-these-nails-inspired-by-popular-memes/)
+- [paris color stylo glistening](https://nails.allwomenstalk.com/iridescent-nail-inspiration-to-make-yourself-shimmer/)
 - [short coffin halloween nail designs](https://nails.allwomenstalk.com/coffin-nail-art-to-keep-it-spooky-on-halloween/)
 - [neutral colour nails](https://nails.allwomenstalk.com/nifty-neutral-nail-colors-for-fall/)
+- [dior 209 mirror](https://nails.allwomenstalk.com/metallic-polishes-thatll-draw-attention-to-your-nails/)
 - [nars steven klein](https://nails.allwomenstalk.com/dark-nail-polish-colors-for-fall/)
 - [pedicure halloween](https://nails.allwomenstalk.com/halloween-nail-art-to-pull-your-costume-together/)
 - [sushi nail art](https://nails.allwomenstalk.com/celebrity-nail-art-you-should-try-to-copy/)
-- [dior 209 mirror](https://nails.allwomenstalk.com/metallic-polishes-thatll-draw-attention-to-your-nails/)
+- [dog with acrylic nails meme](https://nails.allwomenstalk.com/you-wont-believe-these-nails-inspired-by-popular-memes/)
 - [10 Fun Nail Polish Combinations to Try This Spring...](https://nails.allwomenstalk.com/fun-nail-polish-combinations-to-try-this-spring/)
 - [9 Pretty Pink Nail Designs You Will Fawn over ...](https://nails.allwomenstalk.com/pretty-pink-nail-designs-you-will-fawn-over/)
 

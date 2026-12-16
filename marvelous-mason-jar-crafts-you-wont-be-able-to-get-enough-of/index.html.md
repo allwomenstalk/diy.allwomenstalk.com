@@ -256,16 +256,16 @@ Now you’ve seen some pretty interesting Mason jar crafts. They can be used for
 
 ## Related Posts
 
-- [wedding diy invitations](https://wedding.allwomenstalk.com/amazing-diy-wedding-invitations/)
-- [home dcor](https://diy.allwomenstalk.com/diy-videos-about-home-decor-on-a-budget/)
-- [essential oil reed diffuser diy](https://diy.allwomenstalk.com/tips-for-making-your-own-reed-diffuser/)
-- [flamingo origami step by step](https://diy.allwomenstalk.com/origami-tutorials-to-pass-the-time-or-start-a-new-hobby/)
-- [journal structure ideas](https://diy.allwomenstalk.com/ideas-for-diy-journals-diaries-smash-books-and-all-the-extras/)
-- [teapot birdhouse ideas](https://gardening.allwomenstalk.com/absolutely-fantastic-birdhouses-to-make-your-garden-a-birds-haven/)
-- [schtroumpf crochet](https://diy.allwomenstalk.com/amazing-amigurumi-creations-that-youll-fall-in-love-with/)
 - [good bridesmaid gift ideas](https://wedding.allwomenstalk.com/awesome-diy-bridal-party-gift-ideas/)
+- [wedding diy invitations](https://wedding.allwomenstalk.com/amazing-diy-wedding-invitations/)
+- [journal structure ideas](https://diy.allwomenstalk.com/ideas-for-diy-journals-diaries-smash-books-and-all-the-extras/)
+- [schtroumpf crochet](https://diy.allwomenstalk.com/amazing-amigurumi-creations-that-youll-fall-in-love-with/)
 - [body jewelry holder](https://jewelry.allwomenstalk.com/diy-jewelry-organizers-to-get-busy-making/)
+- [essential oil reed diffuser diy](https://diy.allwomenstalk.com/tips-for-making-your-own-reed-diffuser/)
 - [photo backdrops diy](https://diy.allwomenstalk.com/dazzling-diy-photo-back-drops-for-your-next-party-or-photoshoot/)
+- [flamingo origami step by step](https://diy.allwomenstalk.com/origami-tutorials-to-pass-the-time-or-start-a-new-hobby/)
+- [teapot birdhouse ideas](https://gardening.allwomenstalk.com/absolutely-fantastic-birdhouses-to-make-your-garden-a-birds-haven/)
+- [home dcor](https://diy.allwomenstalk.com/diy-videos-about-home-decor-on-a-budget/)
 - [12 Delightful Mason Jar Lighting Ideas ...](https://lifestyle.allwomenstalk.com/delightful-mason-jar-lighting-ideas/)
 - [8 Creative DIY Cloche Jars ...](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
 

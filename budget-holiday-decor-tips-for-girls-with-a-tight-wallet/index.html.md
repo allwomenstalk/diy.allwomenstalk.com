@@ -155,16 +155,16 @@ What's your favorite way to decorate for the holidays? Will you be using any of 
 
 ## Related Posts
 
+- [thrifting hacks](https://money.allwomenstalk.com/shopping-hacks/)
+- [ulta online store](https://makeup.allwomenstalk.com/genius-tips-to-save-you-money-when-shopping-at-ulta/)
+- [jewelry savings](https://jewelry.allwomenstalk.com/tips-to-save-money-on-jewelry/)
 - [how to save up money for a phone](https://money.allwomenstalk.com/how-to-save-big-money-on-your-cell-phone-bill/)
+- [reasons to thrift](https://money.allwomenstalk.com/reasons-to-shop-at-thrift-stores/)
 - [how to break spending habits](https://money.allwomenstalk.com/easy-ways-to-break-bad-spending-habits/)
+- [smart spending habits](https://money.allwomenstalk.com/ways-to-be-smart-about-spending/)
+- [budget pamper](https://beauty.allwomenstalk.com/budget-friendly-ways-to-pamper-yourself-at-home/)
 - [cheaper alternatives to diamonds](https://jewelry.allwomenstalk.com/what-is-the-best-alternative-to-diamonds/)
 - [glam yourself](https://lifestyle.allwomenstalk.com/ways-to-treat-yourself-without-breaking-the-bank/)
-- [thrifting hacks](https://money.allwomenstalk.com/shopping-hacks/)
-- [reasons to thrift](https://money.allwomenstalk.com/reasons-to-shop-at-thrift-stores/)
-- [jewelry savings](https://jewelry.allwomenstalk.com/tips-to-save-money-on-jewelry/)
-- [ulta online store](https://makeup.allwomenstalk.com/genius-tips-to-save-you-money-when-shopping-at-ulta/)
-- [budget pamper](https://beauty.allwomenstalk.com/budget-friendly-ways-to-pamper-yourself-at-home/)
-- [smart spending habits](https://money.allwomenstalk.com/ways-to-be-smart-about-spending/)
 - [5 Tips on Decorating Your Garden for the Holidays ...](https://gardening.allwomenstalk.com/5-tips-on-decorating-your-garden-for-the-holidays/)
 - [5 Tips on Decorating for the Holidays ...](https://gardening.allwomenstalk.com/5-tips-on-decorating-for-the-holidays/)
 

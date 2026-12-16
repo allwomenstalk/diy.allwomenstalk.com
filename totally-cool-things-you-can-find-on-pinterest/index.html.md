@@ -42,16 +42,16 @@ Do you Pinterest? Yes, I use it as a verb! What are you waiting for? Check it ou
 
 ## Related Posts
 
-- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
 - [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
-- [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
-- [baby easter crafts](https://diy.allwomenstalk.com/simple-easter-crafts-to-do-with-your-kids/)
+- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
+- [loreal color le stylo eye unforgettable lilac](https://diy.allwomenstalk.com/cool-diy-projects-to-make-with-a-rope/)
 - [7 DIY Easter Projects That Are Fun and Festive ...](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
 - [how to tuft a headboard](https://diy.allwomenstalk.com/diy-tips-on-how-to-make-a-tufted-headboard/)
-- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
-- [7 Different Stitches You Can Use While Knitting .....](https://diy.allwomenstalk.com/different-stitches-you-can-use-while-knitting/)
-- [loreal color le stylo eye unforgettable lilac](https://diy.allwomenstalk.com/cool-diy-projects-to-make-with-a-rope/)
+- [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
+- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
+- [baby easter crafts](https://diy.allwomenstalk.com/simple-easter-crafts-to-do-with-your-kids/)
 - [7 Creative Ombre Craft Projects to Try ...](https://diy.allwomenstalk.com/creative-ombre-craft-projects-to-try/)
+- [7 Different Stitches You Can Use While Knitting .....](https://diy.allwomenstalk.com/different-stitches-you-can-use-while-knitting/)
 - [7 Cool Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-cool-paranormal-blogs/)
 - [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
 

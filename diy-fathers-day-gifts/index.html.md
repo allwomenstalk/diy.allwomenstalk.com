@@ -45,15 +45,15 @@ Email Ria at: riasworldofideas@yahoo.com
 ## Related Posts
 
 - [best hostess gifts for thanksgiving](https://lifestyle.allwomenstalk.com/thanksgiving-gifts-to-give-your-hostess/)
-- [gift basket assembly](https://diy.allwomenstalk.com/tips-for-creating-gift-baskets-with-a-wow-factor/)
 - [thrift store christmas gifts](https://lifestyle.allwomenstalk.com/genius-thrift-store-gift-ideas-for-nice-but-cheap-presents/)
+- [brighten people's day](https://lifestyle.allwomenstalk.com/ways-to-brighten-someones-day-2/)
+- [gift basket assembly](https://diy.allwomenstalk.com/tips-for-creating-gift-baskets-with-a-wow-factor/)
 - [what mom's want for mother's day](https://lifestyle.allwomenstalk.com/what-real-moms-want-for-mothers-day/)
 - [cookie gift idea](https://food.allwomenstalk.com/christmas-cookie-gift-ideas/)
-- [brighten people's day](https://lifestyle.allwomenstalk.com/ways-to-brighten-someones-day-2/)
-- [diy 50th birthday gift baskets](https://diy.allwomenstalk.com/ideas-for-diy-gift-baskets/)
 - [lydia senn youtube](https://diy.allwomenstalk.com/video-guide-to-low-cost-christmas-gifts-made-with-love/)
-- [special gift for kids](https://parenting.allwomenstalk.com/great-gift-ideas-for-kids/)
+- [diy 50th birthday gift baskets](https://diy.allwomenstalk.com/ideas-for-diy-gift-baskets/)
 - [gift basket business cards](https://diy.allwomenstalk.com/everything-you-need-to-know-about-gift-baskets/)
+- [special gift for kids](https://parenting.allwomenstalk.com/great-gift-ideas-for-kids/)
 - [15 Homemade Gift Ideas They'll Love ...](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
 - [Father's Day Gift Ideas for the New Dad ...](https://allwomenstalk.com/fathers-day-gift-ideas-for-the-new-dad/)
 

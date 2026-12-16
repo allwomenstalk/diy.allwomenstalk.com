@@ -227,16 +227,16 @@ Time to tell me now - which of these crafty ideas rocks your world?
 
 ## Related Posts
 
-- [glitter earphones meme](https://music.allwomenstalk.com/earbuds-that-make-listening-look-good/)
-- [phone anti dust](https://apps.allwomenstalk.com/anti-dust-plugs-for-your-devices-and-gadgets/)
-- [different size models](https://fashion.allwomenstalk.com/reasons-we-need-different-sized-models/)
-- [lifestyle infographics](https://lifestyle.allwomenstalk.com/lifestyle-infographics-you-wont-know-how-you-lived-without/)
-- [photo gadgets](https://lifestyle.allwomenstalk.com/gadgets-you-need-for-your-camera-bag-stat/)
-- [polaroid camera 7](https://lifestyle.allwomenstalk.com/instant-cameras-that-youll-want-to-swap-your-digital-cameras-for/)
-- [cute stationery stuff](https://lifestyle.allwomenstalk.com/cute-stationery-items-write-up-your-street/)
-- [how to make a fish tank](https://diy.allwomenstalk.com/everyday-items-turned-into-fish-tanks-and-aquariums/)
-- [presley leather recliner](https://lifestyle.allwomenstalk.com/recliners-for-your-laziest-day/)
 - [shadow box sports memorabilia](https://lifestyle.allwomenstalk.com/pieces-of-college-football-memorabilia-for-any-fan/)
+- [lifestyle infographics](https://lifestyle.allwomenstalk.com/lifestyle-infographics-you-wont-know-how-you-lived-without/)
+- [different size models](https://fashion.allwomenstalk.com/reasons-we-need-different-sized-models/)
+- [phone anti dust](https://apps.allwomenstalk.com/anti-dust-plugs-for-your-devices-and-gadgets/)
+- [polaroid camera 7](https://lifestyle.allwomenstalk.com/instant-cameras-that-youll-want-to-swap-your-digital-cameras-for/)
+- [glitter earphones meme](https://music.allwomenstalk.com/earbuds-that-make-listening-look-good/)
+- [presley leather recliner](https://lifestyle.allwomenstalk.com/recliners-for-your-laziest-day/)
+- [cute stationery stuff](https://lifestyle.allwomenstalk.com/cute-stationery-items-write-up-your-street/)
+- [photo gadgets](https://lifestyle.allwomenstalk.com/gadgets-you-need-for-your-camera-bag-stat/)
+- [how to make a fish tank](https://diy.allwomenstalk.com/everyday-items-turned-into-fish-tanks-and-aquariums/)
 - [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
 - [7 Perfect Crafts for Teens ...](https://allwomenstalk.com/7-perfect-crafts-for-teens/)
 

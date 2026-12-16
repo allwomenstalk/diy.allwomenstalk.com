@@ -72,15 +72,15 @@ I hope you like these DIY necklace projects - I'm certainly inspired to get craf
 
 ## Related Posts
 
-- [7 Easy DIY Jewelry Tutorials Using Common Objects ...](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-using-common-objects/)
-- [7 Recycled Craft Ideas ...](https://diy.allwomenstalk.com/recycled-craft-ideas/)
-- [10+ Fabulous and Fun St. Patrick's Day Crafts ...](https://diy.allwomenstalk.com/fabulous-and-fun-st-patricks-day-crafts/)
-- [9 Cute Ways to Upcycle around Your House ...](https://diy.allwomenstalk.com/cute-ways-to-upcycle-around-your-house/)
-- [loreal color riche eye shadow smoldering](https://diy.allwomenstalk.com/easy-diy-home-decorations/)
 - [9 Wonderful Bath DIYs ...](https://diy.allwomenstalk.com/wonderful-bath-diys/)
 - [10 Stylish and Sweet DIY Spring Accessories ...](https://diy.allwomenstalk.com/stylish-and-sweet-diy-spring-accessories/)
 - [bunny crafts](https://diy.allwomenstalk.com/adorable-bunny-crafts/)
 - [7 DIY Projects for Mommies ...](https://diy.allwomenstalk.com/diy-projects-for-mommies/)
+- [7 Recycled Craft Ideas ...](https://diy.allwomenstalk.com/recycled-craft-ideas/)
+- [10+ Fabulous and Fun St. Patrick's Day Crafts ...](https://diy.allwomenstalk.com/fabulous-and-fun-st-patricks-day-crafts/)
+- [loreal color riche eye shadow smoldering](https://diy.allwomenstalk.com/easy-diy-home-decorations/)
+- [7 Easy DIY Jewelry Tutorials Using Common Objects ...](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-using-common-objects/)
+- [9 Cute Ways to Upcycle around Your House ...](https://diy.allwomenstalk.com/cute-ways-to-upcycle-around-your-house/)
 - [7 DIY Wall Art Tutorials ...](https://diy.allwomenstalk.com/diy-wall-art-tutorials/)
 - [10 Creative DIY Jewelry Tutorials to Check out ...](https://jewelry.allwomenstalk.com/creative-diy-jewelry-tutorials-to-check-out/)
 - [8 Fantastic DIY Projects by a Beautiful Mess ...](https://lifestyle.allwomenstalk.com/fantastic-diy-projects-by-a-beautiful-mess/)

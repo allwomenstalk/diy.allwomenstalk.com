@@ -85,15 +85,15 @@ I cannot wait to make the rosewater toner. I might even try the scrub, too. Whic
 ## Related Posts
 
 - [light foundation oily skin](https://makeup.allwomenstalk.com/lightweight-foundations-for-oily-skin-to-buy-this-summer/)
-- [two ingredient face mask](https://skincare.allwomenstalk.com/two-ingredient-face-masks-you-can-make-right-at-home/)
-- [retinol candid](https://skincare.allwomenstalk.com/improve-your-skin-by-purchasing-these-retinol-products/)
-- [prone girls](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-who-are-acne-prone/)
-- [shea moisture head to toe](https://skincare.allwomenstalk.com/skincare-products-that-look-lovely-on-black-ladies/)
-- [what are the best neck creams](https://skincare.allwomenstalk.com/the-best-neck-creams-for-girls-afraid-of-saggy-skin/)
-- [anti redness foundation](https://skincare.allwomenstalk.com/amazing-products-for-women-that-struggle-with-skin-redness/)
-- [things to put in bath](https://skincare.allwomenstalk.com/get-better-skin-by-bringing-these-things-into-your-bath/)
 - [in-shower lotion bar recipe](https://diy.allwomenstalk.com/girls-who-prefer-natural-skincare-can-make-these-lotion-bars-at-home/)
+- [anti redness foundation](https://skincare.allwomenstalk.com/amazing-products-for-women-that-struggle-with-skin-redness/)
+- [two ingredient face mask](https://skincare.allwomenstalk.com/two-ingredient-face-masks-you-can-make-right-at-home/)
+- [things to put in bath](https://skincare.allwomenstalk.com/get-better-skin-by-bringing-these-things-into-your-bath/)
+- [shea moisture head to toe](https://skincare.allwomenstalk.com/skincare-products-that-look-lovely-on-black-ladies/)
+- [prone girls](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-who-are-acne-prone/)
+- [what are the best neck creams](https://skincare.allwomenstalk.com/the-best-neck-creams-for-girls-afraid-of-saggy-skin/)
 - [crave skincare](https://skincare.allwomenstalk.com/homemade-lotion-recipes-thatll-give-you-smoother-skin/)
+- [retinol candid](https://skincare.allwomenstalk.com/improve-your-skin-by-purchasing-these-retinol-products/)
 - [8 Quickie DIY All-natural Beauty Products ...](https://beauty.allwomenstalk.com/quickie-diy-all-natural-beauty-products/)
 - [21 All-natural DIY Beauty Products You'll Love ...](https://beauty.allwomenstalk.com/all-natural-diy-beauty-products-youll-love/)
 

@@ -78,16 +78,16 @@ I die of the cuteness! I happen to know a lovely little girl who would look extr
 
 ## Related Posts
 
-- [sharpie mugs](https://diy.allwomenstalk.com/get-your-doodle-on-sharpie-crafts-to-try-today/)
-- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
-- [easy diy floral centerpieces](https://diy.allwomenstalk.com/beautiful-and-easy-diy-floral-centerpieces/)
 - [christmas pinata ideas](https://diy.allwomenstalk.com/unique-and-diy-pinatas-for-your-next-party/)
-- [woodland onesies](https://diy.allwomenstalk.com/incredibly-cute-diy-baby-onesie-designs-that-you-can-print-yourself/)
-- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
+- [cheap mardi gras beads by the case](https://lifestyle.allwomenstalk.com/cool-things-to-do-with-your-mardi-gras-beads/)
+- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
+- [sharpie mugs](https://diy.allwomenstalk.com/get-your-doodle-on-sharpie-crafts-to-try-today/)
 - [bead lamp shade](https://diy.allwomenstalk.com/diy-lampshades-you-can-make-at-home/)
+- [easy diy floral centerpieces](https://diy.allwomenstalk.com/beautiful-and-easy-diy-floral-centerpieces/)
+- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
+- [woodland onesies](https://diy.allwomenstalk.com/incredibly-cute-diy-baby-onesie-designs-that-you-can-print-yourself/)
 - [mini bar stools](https://diy.allwomenstalk.com/gorgeous-diy-bar-stools/)
 - [penguin felt pattern](https://diy.allwomenstalk.com/super-cute-felt-animals-you-can-make/)
-- [cheap mardi gras beads by the case](https://lifestyle.allwomenstalk.com/cool-things-to-do-with-your-mardi-gras-beads/)
 - [8 Wonderful Wooden Heeled Shoes ...](https://shoes.allwomenstalk.com/8-wonderful-wooden-heeled-shoes/)
 - [8 Unbelievably Delectable Homemade Christmas Gift ...](https://lifestyle.allwomenstalk.com/unbelievably-delectable-homemade-christmas-gift-ideas/)
 

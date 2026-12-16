@@ -161,16 +161,16 @@ Are you going to try any of these fab lotion bars at home? Let us know in the co
 
 ## Related Posts
 
-- [homemade chemical peels](https://skincare.allwomenstalk.com/latest-penetrating-diy-facial-peels-for-girls-who-want-a-deep-glow/)
 - [light foundation oily skin](https://makeup.allwomenstalk.com/lightweight-foundations-for-oily-skin-to-buy-this-summer/)
-- [lina's body butters](https://skincare.allwomenstalk.com/body-oil-products-for-girls-who-want-the-smoothest-skin-this-winter/)
-- [hand exfoliator diy](https://skincare.allwomenstalk.com/diy-scrubs-for-girls-who-want-soft-hands/)
-- [shiny face skin](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-with-shiny-skin/)
-- [newest korean](https://beauty.allwomenstalk.com/newest-korean-beauty-products-for-girls-who-want-nothing-but-perfect-skin/)
+- [homemade chemical peels](https://skincare.allwomenstalk.com/latest-penetrating-diy-facial-peels-for-girls-who-want-a-deep-glow/)
 - [luxurious bubble bath](https://beauty.allwomenstalk.com/simple-step-by-step-guide-the-most-luxurious-bubble-bath-of-your-life/)
+- [lina's body butters](https://skincare.allwomenstalk.com/body-oil-products-for-girls-who-want-the-smoothest-skin-this-winter/)
 - [exposed acne product](https://skincare.allwomenstalk.com/you-can-now-get-this-popular-acne-medication-over-the-counter-for-the-first-time-ever/)
 - [crave skincare](https://skincare.allwomenstalk.com/homemade-lotion-recipes-thatll-give-you-smoother-skin/)
+- [newest korean](https://beauty.allwomenstalk.com/newest-korean-beauty-products-for-girls-who-want-nothing-but-perfect-skin/)
 - [shea moisture head to toe](https://skincare.allwomenstalk.com/skincare-products-that-look-lovely-on-black-ladies/)
+- [shiny face skin](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-with-shiny-skin/)
+- [hand exfoliator diy](https://skincare.allwomenstalk.com/diy-scrubs-for-girls-who-want-soft-hands/)
 - [8 Quickie DIY All-natural Beauty Products ...](https://beauty.allwomenstalk.com/quickie-diy-all-natural-beauty-products/)
 - [21 All-natural DIY Beauty Products You'll Love ...](https://beauty.allwomenstalk.com/all-natural-diy-beauty-products-youll-love/)
 

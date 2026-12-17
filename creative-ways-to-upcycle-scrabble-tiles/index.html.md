@@ -3,7 +3,7 @@ title: "9 Creative Ways to Upcycle Scrabble Tiles ..."
 description: "Magnet Favors; Framed Art; Coasters; Table Number; Cuff Links and Brooch"
 url: "https://diy.allwomenstalk.com/creative-ways-to-upcycle-scrabble-tiles/"
 category: "diy"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 9 Creative Ways to Upcycle Scrabble Tiles ...
@@ -82,16 +82,16 @@ So there you have 9 fun **ways to upcycle Scrabble tiles**. Can you think of oth
 
 ## Related Posts
 
+- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
 - [ways to use magnets](https://diy.allwomenstalk.com/creative-ways-to-use-magnets/)
 - [valentine animal crafts](https://parenting.allwomenstalk.com/valentine-themed-animal-crafts-for-kids/)
-- [craft with plastic spoons](https://diy.allwomenstalk.com/sensational-plastic-spoon-craft-projects/)
-- [crafts with thread](https://diy.allwomenstalk.com/beautifully-creative-thread-spool-craft-projects/)
 - [hula hoop chandelier](https://diy.allwomenstalk.com/clever-ways-to-reuse-hula-hoops/)
-- [diy bib necklace](https://jewelry.allwomenstalk.com/awesome-bib-necklace-tutorials/)
-- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
-- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
+- [craft with plastic spoons](https://diy.allwomenstalk.com/sensational-plastic-spoon-craft-projects/)
 - [arrow ideas](https://diy.allwomenstalk.com/super-adorable-arrow-diy-ideas/)
+- [diy bib necklace](https://jewelry.allwomenstalk.com/awesome-bib-necklace-tutorials/)
 - [awesome iphone cases](https://diy.allwomenstalk.com/cute-diy-iphone-cases/)
+- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
+- [crafts with thread](https://diy.allwomenstalk.com/beautifully-creative-thread-spool-craft-projects/)
 - [13 Winning Ways to Upcycle Wine Corks ...](https://lifestyle.allwomenstalk.com/winning-ways-to-upcycle-wine-corks/)
 - [9 Terrific Ways to Repurpose Teapots and Tea Cups ...](https://lifestyle.allwomenstalk.com/terrific-ways-to-repurpose-teapots-and-tea-cups/)
 

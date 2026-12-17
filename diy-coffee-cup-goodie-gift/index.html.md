@@ -3,7 +3,7 @@ title: "DIY Coffee Cup Goodie Gift ..."
 description: "Easter is coming up! Why not make gifts to give that were thought of around Christmas? In this video, learn how to make a coffee cup goodie gift ! The…"
 url: "https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/"
 category: "diy"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # DIY Coffee Cup Goodie Gift ...
@@ -24,16 +24,16 @@ I hope you like this video and that it gives you some inspiration for what to gi
 
 ## Related Posts
 
-- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
-- [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
-- [Putting It Together - Florals for Amy ...](https://allwomenstalk.com/putting-it-together-florals-for-amy/)
-- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
 - [8 Christmas Craft Creations: Delightful DIY Gifts ...](https://gifts.allwomenstalk.com/kid-crafts-for-christmas-gifts/)
-- [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
-- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
-- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
-- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
 - [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
+- [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
+- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [Putting It Together - Florals for Amy ...](https://allwomenstalk.com/putting-it-together-florals-for-amy/)
+- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
+- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
+- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
+- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
+- [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
 - [Simple DIY Gift Idea That's Cheap but Cute ...](https://diy.allwomenstalk.com/simple-diy-gift-idea/)
 - [Superb Ideas for DIY Gift Baskets ...](https://diy.allwomenstalk.com/ideas-for-diy-gift-baskets/)
 

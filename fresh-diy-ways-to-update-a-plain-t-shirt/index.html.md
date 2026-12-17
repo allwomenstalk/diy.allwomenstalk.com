@@ -3,7 +3,7 @@ title: "7 Fresh DIY Ways to Update a Plain T-shirt ..."
 description: "Switch the Sleeves; Add a Pocket; Sequin up; Attach a Collar; Dye It"
 url: "https://diy.allwomenstalk.com/fresh-diy-ways-to-update-a-plain-t-shirt/"
 category: "diy"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Fresh DIY Ways to Update a Plain T\-shirt ...
@@ -57,15 +57,15 @@ These are just a few ways that you could update a basic tee. A quick Internet se
 ## Related Posts
 
 - [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
-- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
-- [thanksgiving day crafts for kids](https://parenting.allwomenstalk.com/creative-thanksgiving-day-crafts-for-kids/)
-- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
-- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
-- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
 - [mother daughter activites](https://parenting.allwomenstalk.com/awesome-mother-and-daughter-projects-to-start-today/)
-- [how to make your backpack look cute](https://diy.allwomenstalk.com/diy-college-backpack-projects-that-youll-love/)
 - [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
+- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
+- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
 - [toys from cardboard](https://diy.allwomenstalk.com/incredibly-cool-toys-you-can-make-using-cardboard/)
+- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
+- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
+- [thanksgiving day crafts for kids](https://parenting.allwomenstalk.com/creative-thanksgiving-day-crafts-for-kids/)
+- [how to make your backpack look cute](https://diy.allwomenstalk.com/diy-college-backpack-projects-that-youll-love/)
 - [7 Ways to Dress up Your Jeans ...](https://allwomenstalk.com/7-ways-to-dress-up-your-jeans/)
 - [7 DIY Clothing Ideas ...](https://allwomenstalk.com/diy-clothing-ideas/)
 

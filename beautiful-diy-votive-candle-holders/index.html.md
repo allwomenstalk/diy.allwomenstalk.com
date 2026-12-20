@@ -3,7 +3,7 @@ title: "10 Beautiful DIY Votive Candle Holders ..."
 description: "Laced Cement; Glitter; Glass Pebble; Apples; Film Negative"
 url: "https://diy.allwomenstalk.com/beautiful-diy-votive-candle-holders/"
 category: "diy"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # 10 Beautiful DIY Votive Candle Holders ...
@@ -86,16 +86,16 @@ Got other ideas for making cute **DIY votive candle holders**? We'd love to hear
 
 ## Related Posts
 
-- [diy favour boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
-- [cute hats](https://diy.allwomenstalk.com/cute-and-chic-diy-hats-and-caps-to-make/)
-- [ideas for crazy sock day at school](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/)
+- [valentines decorations diy](https://diy.allwomenstalk.com/incredible-diy-valentines-day-decorations/)
 - [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
 - [present toppers christmas](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
-- [diy owl](https://diy.allwomenstalk.com/diy-owl-crafts-to-make/)
 - [diy glitter nails](https://diy.allwomenstalk.com/glitter-diy-projects-to-add-sparkle-to-your-life/)
 - [gloves diy](https://diy.allwomenstalk.com/gorgeous-diy-gloves/)
-- [valentines decorations diy](https://diy.allwomenstalk.com/incredible-diy-valentines-day-decorations/)
+- [diy owl](https://diy.allwomenstalk.com/diy-owl-crafts-to-make/)
+- [diy favour boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
 - [diy candle projects](https://diy.allwomenstalk.com/gorgeous-diy-holiday-candle-projects/)
+- [cute hats](https://diy.allwomenstalk.com/cute-and-chic-diy-hats-and-caps-to-make/)
+- [ideas for crazy sock day at school](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/)
 - [7 Beautifully Charming DIY Wedding Centerpieces .....](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
 - [7 DIY Centerpieces for Your Home ...](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
 

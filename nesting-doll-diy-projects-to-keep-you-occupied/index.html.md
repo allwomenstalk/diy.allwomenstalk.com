@@ -3,7 +3,7 @@ title: "Nesting Doll DIY Projects to Keep You Occupied ..."
 description: "Painted Plain Dolls; Matryoshka Plaque; Nesting Dolls Ornaments; Pompom Russian Dolls; Nesting Doll Eggs"
 url: "https://diy.allwomenstalk.com/nesting-doll-diy-projects-to-keep-you-occupied/"
 category: "diy"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # Nesting Doll DIY Projects to Keep You Occupied ...
@@ -66,16 +66,16 @@ I am off to buy blank nesting dolls. Hopefully, I can get them locally. How abou
 
 ## Related Posts
 
-- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
-- [pillows dollar general](https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/)
-- [diy plush](https://diy.allwomenstalk.com/simple-plushies-you-can-start-making-today/)
-- [decorate for easter](https://diy.allwomenstalk.com/different-ways-to-decorate-your-easter-eggs/)
-- [knick-knacks](https://lifestyle.allwomenstalk.com/cute-knick-knacks-that-double-as-conversation-starters/)
-- [thumbprint craft](https://parenting.allwomenstalk.com/fun-fingerprint-crafts-to-do-with-kids-yours-or-not/)
-- [diy birdhouse](https://diy.allwomenstalk.com/diy-birdhouses-thatll-attract-feathered-friends/)
-- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
-- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
 - [coffee filter peonies](https://diy.allwomenstalk.com/diy-peony-projects-for-women-who-love-floral/)
+- [diy birdhouse](https://diy.allwomenstalk.com/diy-birdhouses-thatll-attract-feathered-friends/)
+- [thumbprint craft](https://parenting.allwomenstalk.com/fun-fingerprint-crafts-to-do-with-kids-yours-or-not/)
+- [knick-knacks](https://lifestyle.allwomenstalk.com/cute-knick-knacks-that-double-as-conversation-starters/)
+- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
+- [decorate for easter](https://diy.allwomenstalk.com/different-ways-to-decorate-your-easter-eggs/)
+- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
+- [diy plush](https://diy.allwomenstalk.com/simple-plushies-you-can-start-making-today/)
+- [pillows dollar general](https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/)
+- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
 - [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
 - [12 Fantastic DIY Projects for Easter ...](https://lifestyle.allwomenstalk.com/fantastic-diy-projects-for-easter/)
 

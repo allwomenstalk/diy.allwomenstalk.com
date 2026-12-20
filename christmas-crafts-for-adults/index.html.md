@@ -3,7 +3,7 @@ title: "90 Inspiring Christmas Crafts for Adults as Seen on Pinterest ..."
 description: "Spring-Grete Craft Ideas; Homemade Holiday Scents; Sharpie Craft Projects: Top 20; Christmas Marquee: Ho Ho Ho; Snowman Christmas Countdown: Etsy Edition"
 url: "https://diy.allwomenstalk.com/christmas-crafts-for-adults/"
 category: "lifestyle"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # 90 Inspiring Christmas Crafts for Adults as Seen on Pinterest ...
@@ -723,10 +723,10 @@ Hi! Hi! Hi! We are going strong here At The Picket Fence! We’re working our wa
 - [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 - [5 Great DIY Projects to Bring Spring to Your Home ...](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
 - [7 Adorable Etsy Finds ...](https://allwomenstalk.com/7-adorable-etsy-finds/)
-- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
+- [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
 - [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
 - [DIY Invitations...](https://allwomenstalk.com/diy-invitations/)
-- [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
+- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
 - [DIY Weekend- Mike & Chris Hoodie ...](https://allwomenstalk.com/diy-weekend-mike-chris-hoodie/)
 - [7 Ideas for Homemade Christmas Ornaments Everyone ...](https://lifestyle.allwomenstalk.com/ideas-for-homemade-christmas-ornaments-everyone-will-be-complementing-on/)
 - [7 Easy and Affordable Christmas Crafts to Make ...](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)

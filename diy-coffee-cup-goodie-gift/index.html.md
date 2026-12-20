@@ -3,7 +3,7 @@ title: "DIY Coffee Cup Goodie Gift ..."
 description: "Easter is coming up! Why not make gifts to give that were thought of around Christmas? In this video, learn how to make a coffee cup goodie gift ! The…"
 url: "https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/"
 category: "diy"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # DIY Coffee Cup Goodie Gift ...
@@ -24,16 +24,16 @@ I hope you like this video and that it gives you some inspiration for what to gi
 
 ## Related Posts
 
-- [8 Christmas Craft Creations: Delightful DIY Gifts ...](https://gifts.allwomenstalk.com/kid-crafts-for-christmas-gifts/)
 - [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
+- [8 Christmas Craft Creations: Delightful DIY Gifts ...](https://gifts.allwomenstalk.com/kid-crafts-for-christmas-gifts/)
 - [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
-- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
-- [Putting It Together - Florals for Amy ...](https://allwomenstalk.com/putting-it-together-florals-for-amy/)
-- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
 - [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
+- [Putting It Together - Florals for Amy ...](https://allwomenstalk.com/putting-it-together-florals-for-amy/)
 - [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
-- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
 - [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
+- [Frugal Scrapbooking](https://allwomenstalk.com/frugal-scrapbooking-the-mad-cropper/)
+- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
 - [Simple DIY Gift Idea That's Cheap but Cute ...](https://diy.allwomenstalk.com/simple-diy-gift-idea/)
 - [Superb Ideas for DIY Gift Baskets ...](https://diy.allwomenstalk.com/ideas-for-diy-gift-baskets/)
 

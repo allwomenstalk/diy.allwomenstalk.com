@@ -3,7 +3,7 @@ title: "21 of Today's Awesome Design Inspo for All Decor Dolls out There ..."
 description: "@amberinteriors; @innerdecor; @luluandgeorgia; @homepolish; @ashleytstark"
 url: "https://diy.allwomenstalk.com/of-todays-awesome-design-inspo-for-all-decor-dolls-out-there/"
 category: "diy"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # 21 of Today's Awesome Design Inspo for All Decor Dolls out There ...

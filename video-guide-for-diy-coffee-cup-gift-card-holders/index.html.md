@@ -3,7 +3,7 @@ title: "Video Guide for DIY Coffee Cup Gift Card Holders"
 description: "Do you like to give gift cards as presents? If so, why not create a gift card holder using a coffee cup?"
 url: "https://diy.allwomenstalk.com/video-guide-for-diy-coffee-cup-gift-card-holders/"
 category: "diy"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # Video Guide for DIY Coffee Cup Gift Card Holders
@@ -15,6 +15,7 @@ Super cute and I bet you have never heard of such a unique way to present a gift
 corenescreations
 Published on Dec 17, 2015
 
+_
 Although this video is geared toward Christmas, you can do this for any occasion!
 
 The coffee mug used is a typical travel coffee cup with a lid.
@@ -32,7 +33,7 @@ Voila!
 Again, a super cute and unique presentation.
 
 You can find her website at: [wildorchidcrafts.com](https://wildorchidcrafts.com/)
-You can find her on Facebook: _facebook.com_
+You can find her on Facebook: facebook.com_
 You can find her YouTube channel: [youtube.com](https://www.youtube.com/user/wildorch)
 You can find her crafts blog: [wildorchidcrafts.blogspot.com](https://wildorchidcrafts.blogspot.com/)
 

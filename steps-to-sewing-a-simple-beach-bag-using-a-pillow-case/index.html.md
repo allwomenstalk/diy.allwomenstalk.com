@@ -1,12 +1,12 @@
 ---
-title: "12 Steps to Sewing a Simple Beach Bag Using a Pillow Case ..."
-description: "What You Need; Cut off Extra Flap; Reinforce; Close Top; Fold in Half"
+title: "12 Steps to Sewing a Simple Beach Bag Using a Pillow Case"
+description: "Since we're having a bag kick lately and also because it's practically summer, I thought it would be nice to give you a tutorial on sewing a simple beach…"
 url: "https://diy.allwomenstalk.com/steps-to-sewing-a-simple-beach-bag-using-a-pillow-case/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 12 Steps to Sewing a Simple Beach Bag Using a Pillow Case ...
+# 12 Steps to Sewing a Simple Beach Bag Using a Pillow Case
 
 Since we're having a bag kick lately and also because it's practically summer, I thought it would be nice to give you a tutorial on sewing a simple beach bag. I used a pillow case, for a bit of a thrifty twist, but you can use your own twists when sewing a simple beach bag too. Happy sewing!
 
@@ -88,16 +88,16 @@ Wasn't that easy? Sew one for you and some for your friends as well. For those w
 
 - [Crochet Handbags](https://allwomenstalk.com/crochet-handbags/)
 - [Designer Beach Bags](https://allwomenstalk.com/designer-beach-bags/)
-- [12 Most Fab Bags under $100 ...](https://allwomenstalk.com/12-best-bags-under-100/)
-- [7 Beach Bags under $50 ...](https://allwomenstalk.com/7-beach-bags-under-50/)
-- [9 Beautiful Travel Bags to Make ...](https://travel.allwomenstalk.com/beautiful-travel-bags-to-make/)
-- [7 Ways to Accessorize Your Bag ...](https://bags.allwomenstalk.com/ways-to-accessorize-your-bag/)
-- [8 Great Tutorials for DIY Clutch Bags ...](https://bags.allwomenstalk.com/great-tutorials-for-diy-clutch-bags/)
-- [12 Essentials for Your Beach Bag ...](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
-- [9 Must-Haves for Anyone Who Wants to Sew Bags ...](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
-- [7 Steps to Finding the Perfect All-Seasons Purse ....](https://bags.allwomenstalk.com/steps-to-picking-out-a-purse-for-all-seasons/)
-- [41 DIY Bags That Pack a Punch ...](https://diy.allwomenstalk.com/diy-bags-that-pack-a-punch/)
-- [After Piecing Together Fabric Scraps, You'll Be Am...](https://diy.allwomenstalk.com/after-piecing-together-fabric-scraps-youll-be-amazed-at-the-pretty-pouches-you-can-make/)
+- [12 Most Fab Bags under $100](https://allwomenstalk.com/12-best-bags-under-100/)
+- [7 Beach Bags under $50](https://allwomenstalk.com/7-beach-bags-under-50/)
+- [9 Beautiful Travel Bags to Make](https://travel.allwomenstalk.com/beautiful-travel-bags-to-make/)
+- [7 Ways to Accessorize Your Bag](https://bags.allwomenstalk.com/ways-to-accessorize-your-bag/)
+- [8 Great Tutorials for DIY Clutch Bags](https://bags.allwomenstalk.com/great-tutorials-for-diy-clutch-bags/)
+- [12 Essentials for Your Beach Bag](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
+- [9 Must-Haves for Anyone Who Wants to Sew Bags](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
+- [7 Steps to Finding the Perfect All-Seasons Purse](https://bags.allwomenstalk.com/steps-to-picking-out-a-purse-for-all-seasons/)
+- [41 DIY Bags That Pack a Punch](https://diy.allwomenstalk.com/diy-bags-that-pack-a-punch/)
+- [After Piecing Together Fabric Scraps, You'll Be Amazed at the Pretty Pouches You Can Make](https://diy.allwomenstalk.com/after-piecing-together-fabric-scraps-youll-be-amazed-at-the-pretty-pouches-you-can-make/)
 
 ## Site Information
 

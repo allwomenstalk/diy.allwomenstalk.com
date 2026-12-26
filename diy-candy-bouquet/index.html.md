@@ -1,12 +1,12 @@
 ---
-title: "DIY Candy Bouquet ..."
-description: "Want an DIY that is soooo cute? Although this may seem like a Christmas wreath, the wreath may be made for any occasion. Do you have someone special with a…"
+title: "DIY Candy Bouquet"
+description: "Want an DIY that is soooo cute? Although this may seem like a Christmas wreath, the wreath may be made for any occasion."
 url: "https://diy.allwomenstalk.com/diy-candy-bouquet/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-07"
 ---
 
-# DIY Candy Bouquet ...
+# DIY Candy Bouquet
 
 Want an DIY that is soooo cute? Although this may seem like a Christmas wreath, the wreath may be made for any occasion. Do you have someone special with a sweet tooth? This is so easy, thoughtful and economical. Learn **how to make a candy bouquet** with this video!
 
@@ -26,16 +26,16 @@ I hope you like this video!
 
 - [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
 - [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
-- [8 Christmas Craft Creations: Delightful DIY Gifts ...](https://gifts.allwomenstalk.com/kid-crafts-for-christmas-gifts/)
 - [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
 - [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
-- [Catchy Christmas Crafts: Delightful DIY Gifts & De...](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
 - [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
 - [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
 - [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
 - [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
-- [Valentine's Day Candy Recipes to Create for Everyo...](https://food.allwomenstalk.com/valentines-day-candy-recipes-to-create-for-your-family/)
-- [How to Make a Designer Bouquet for under $30 ...](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
+- [Catchy Christmas Crafts: Delightful DIY Gifts & Decorations](https://gifts.allwomenstalk.com/arts-and-crafts-christmas-gifts/)
+- [8 Christmas Craft Creations: Delightful DIY Gifts for Kids](https://gifts.allwomenstalk.com/kid-crafts-for-christmas-gifts/)
+- [Valentine's Day Candy Recipes to Create for Everyone You Love](https://food.allwomenstalk.com/valentines-day-candy-recipes-to-create-for-your-family/)
+- [How to Make a Designer Bouquet for under $30](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
 
 ## Site Information
 

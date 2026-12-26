@@ -1,12 +1,12 @@
 ---
-title: "23 Things to Make with Cupcake Wrappers ..."
-description: "Baby Food Jar Valentines; Cupcake Garland; Simple Cupcake Paper Flowers; Cupcake Wrapper Birthday Wreath; Cupcake Liner Wreath"
+title: "23 Things to Make with Cupcake Wrappers"
+description: "So, I'm looking for things to make with cupcake wrappers because I think my cupcake phase has come to a natural end."
 url: "https://diy.allwomenstalk.com/things-to-make-with-cupcake-wrappers/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-07"
 ---
 
-# 23 Things to Make with Cupcake Wrappers ...
+# 23 Things to Make with Cupcake Wrappers
 
 So, I'm looking for things to make with cupcake wrappers because I think my cupcake phase has come to a natural end. This year my baking is going to go in new directions - I'm going to keep an eye on new trends but I'm going to be healthier in my baked goods in 2015. This doesn't mean I won't make any more cupcakes, but I certainly won't need my stockpile of cute wrappers. After a trawl through ideas, here are some things to make with cupcake wrappers if you've got a large collection that needs slimming down or you just like pretty things.
 
@@ -173,18 +173,18 @@ Have you got a pile of cupcake wrappers you're now itching to attack in the name
 
 ## Related Posts
 
-- [pink pastry](https://food.allwomenstalk.com/pink-and-red-desserts-for-valentines-day/)
 - [double yum](https://food.allwomenstalk.com/double-yum-recipes-that-mix-chocolate-and-cherries/)
-- [what is mardi gras food](https://food.allwomenstalk.com/yummy-foods-to-serve-for-mardi-gras/)
+- [common french desserts](https://food.allwomenstalk.com/classic-french-desserts-and-puddings-and-sweets-and-cakes-yum-yum/)
+- [valentines cookies shipped](https://food.allwomenstalk.com/valentines-cookies-for-all-your-loved-ones/)
+- [pink pastry](https://food.allwomenstalk.com/pink-and-red-desserts-for-valentines-day/)
+- [sorbet dishes names](https://food.allwomenstalk.com/refreshing-sorbets-you-can-enjoy-anytime/)
+- [recipes with cinnamon](https://food.allwomenstalk.com/mouthwatering-cinnamon-recipes-to-tempt-you/)
 - [best cookies for dunking](https://food.allwomenstalk.com/decadent-dunking-cookies-to-indulge-in/)
 - [unique yogurt flavors](https://food.allwomenstalk.com/outlandish-yogurt-flavors-to-try-this-year/)
-- [common french desserts](https://food.allwomenstalk.com/classic-french-desserts-and-puddings-and-sweets-and-cakes-yum-yum/)
-- [recipes with cinnamon](https://food.allwomenstalk.com/mouthwatering-cinnamon-recipes-to-tempt-you/)
-- [sorbet dishes names](https://food.allwomenstalk.com/refreshing-sorbets-you-can-enjoy-anytime/)
 - [i love you cupcakes ideas](https://food.allwomenstalk.com/ready-set-bake-valentines-cupcake-recipes-for-your-sweetie/)
-- [valentines cookies shipped](https://food.allwomenstalk.com/valentines-cookies-for-all-your-loved-ones/)
-- [9 Neat Looking Cupcake Tins ...](https://thecrepescafe.com/9-neat-looking-cupcake-tins/)
-- [7 Best Cupcake Recipes ...](https://thecrepescafe.com/best-cupcake-recipes/)
+- [what is mardi gras food](https://food.allwomenstalk.com/yummy-foods-to-serve-for-mardi-gras/)
+- [9 Neat Looking Cupcake Tins](https://thecrepescafe.com/9-neat-looking-cupcake-tins/)
+- [7 Best Cupcake Recipes](https://thecrepescafe.com/best-cupcake-recipes/)
 
 ## Site Information
 

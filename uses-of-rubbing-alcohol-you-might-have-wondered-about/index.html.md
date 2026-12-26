@@ -1,12 +1,12 @@
 ---
-title: "9 Uses of Rubbing Alcohol You Might Have Wondered about ..."
-description: "Scrub Your White Board; In Your Ice Pack; A Fire Starter; Sanitize Your Garden Tools; Instead of Nail Polish Remover"
+title: "9 Uses of Rubbing Alcohol You Might Have Wondered about"
+description: "It’s probably not something you ordinarily have in your supplies at home, but when you learn of the uses of rubbing alcohol, you might just pick up some…"
 url: "https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2014-09-18"
 ---
 
-# 9 Uses of Rubbing Alcohol You Might Have Wondered about ...
+# 9 Uses of Rubbing Alcohol You Might Have Wondered about
 
 It’s probably not something you ordinarily have in your supplies at home, but when you learn of the uses of rubbing alcohol, you might just pick up some on your next shop. Rubbing alcohol is a bit of a wallflower when it comes to first aid. People who buy it generally do so because it’s good for relieving sore muscles, fever and cleaning germs from minor scrapes and scratches. With these uses of rubbing alcohol, don’t leave it on the shelf the next time you pass it by.
 
@@ -50,18 +50,18 @@ I’m now wondering what other uses for rubbing alcohol there are. How do you us
 
 ## Related Posts
 
-- [7 Things to Know about Instant Breast Enlargement ...](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
-- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
-- [7 Facts about Self Harm: Read up! ...](https://health.allwomenstalk.com/facts-about-self-harm-read-up/)
-- [7 Things That Have More Germs than You Think ...](https://health.allwomenstalk.com/things-that-have-more-germs-than-you-think/)
-- [Every Woman Should Be Aware of These Heart Attack ...](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
-- [7 Things You Need to Know about Self-Breast Exams ...](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
-- [7 Indications of Low Immunity to Be Aware of ...](https://health.allwomenstalk.com/indications-of-low-immunity-to-be-aware-of/)
-- [The Most Important Facts You Should Know about Ath...](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Should Know before Going Vegan](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
 - [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
-- [7 Things You Should Know before Going Vegan ...](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
-- [9 Unique Ways to Use Baking Soda ...](https://cooking.allwomenstalk.com/unique-ways-to-use-baking-soda/)
-- [Cleaning Tips: 7 Ways to Use Windex ...](https://lifestyle.allwomenstalk.com/cleaning-tips-ways-to-use-windex/)
+- [The Most Important Facts You Should Know about Athlete's Foot](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Need to Know about Self-Breast Exams](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [Every Woman Should Be Aware of These Heart Attack Symptoms](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
+- [7 Things to Know about Instant Breast Enlargement](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
+- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
+- [7 Things That Have More Germs than You Think](https://health.allwomenstalk.com/things-that-have-more-germs-than-you-think/)
+- [7 Facts about Self Harm: Read up!](https://health.allwomenstalk.com/facts-about-self-harm-read-up/)
+- [7 Indications of Low Immunity to Be Aware of](https://health.allwomenstalk.com/indications-of-low-immunity-to-be-aware-of/)
+- [9 Unique Ways to Use Baking Soda](https://cooking.allwomenstalk.com/unique-ways-to-use-baking-soda/)
+- [Cleaning Tips: 7 Ways to Use Windex](https://lifestyle.allwomenstalk.com/cleaning-tips-ways-to-use-windex/)
 
 ## Site Information
 

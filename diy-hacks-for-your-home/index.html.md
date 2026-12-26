@@ -1,12 +1,12 @@
 ---
-title: "18 Clever DIY Hacks for Your Home ..."
-description: "How to save Some Closet Space; Great Smelling Home?; Doorknobs for Towel Hangers; Display Bracelets on a Paper Towel Holder"
+title: "18 Clever DIY Hacks for Your Home"
+description: "For those of you that don't know, I just got a house in August and I absolutely love it – but I needed to do some research on some awesome DIY hacks out…"
 url: "https://diy.allwomenstalk.com/diy-hacks-for-your-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-21"
 ---
 
-# 18 Clever DIY Hacks for Your Home ...
+# 18 Clever DIY Hacks for Your Home
 
 For those of you that don't know, I just got a house in August and I absolutely love it – but I needed to do some research on some awesome DIY hacks out there for my home. I wanted my house to smell awesome, I wanted to find unique and different ways to repurpose things and I wanted to really come up with shelving that worked for me. If that sounds like you too, take a look below!
 
@@ -120,18 +120,18 @@ For the times you need to write things down.
 
 ## Related Posts
 
-- [unsubscribe best buy emails](https://lifestyle.allwomenstalk.com/how-to-get-rid-of-all-the-pesky-spam-in-your-inbox/)
-- [la maximalist eyeshadow blinged brilliant](https://diy.allwomenstalk.com/diy-ways-to-make-your-home-smell-fresh-on-a-budget/)
 - [how to avoid makeup caking](https://makeup.allwomenstalk.com/the-trick-to-stopping-your-foundation-from-caking/)
-- [sparkle and shine carpet cleaning](https://lifestyle.allwomenstalk.com/spring-cleaning-tips-thatll-make-your-house-sparkle/)
-- [spring clean app](https://apps.allwomenstalk.com/apps-thatll-motivate-you-to-actually-start-your-spring-cleaning/)
 - [wall storage for crafts](https://diy.allwomenstalk.com/use-these-storage-ideas-to-organize-your-craft-supplies/)
-- [upcycle bags](https://diy.allwomenstalk.com/how-to-upcycle-your-grocery-bags/)
-- [handy house cleaning](https://lifestyle.allwomenstalk.com/these-handy-spring-cleaning-infographics-will-help-you-declutter/)
-- [house cleaning calendar](https://lifestyle.allwomenstalk.com/the-cleaning-calendar-you-can-follow-all-year-long/)
 - [how to organise kitchen](https://diy.allwomenstalk.com/organize-your-kitchen-with-these-helpful-products/)
-- [8 Inspiring Decorations for Your Home ...](https://lifestyle.allwomenstalk.com/inspiring-decorations-for-your-home/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [unsubscribe best buy emails](https://lifestyle.allwomenstalk.com/how-to-get-rid-of-all-the-pesky-spam-in-your-inbox/)
+- [upcycle bags](https://diy.allwomenstalk.com/how-to-upcycle-your-grocery-bags/)
+- [sparkle and shine carpet cleaning](https://lifestyle.allwomenstalk.com/spring-cleaning-tips-thatll-make-your-house-sparkle/)
+- [handy house cleaning](https://lifestyle.allwomenstalk.com/these-handy-spring-cleaning-infographics-will-help-you-declutter/)
+- [la maximalist eyeshadow blinged brilliant](https://diy.allwomenstalk.com/diy-ways-to-make-your-home-smell-fresh-on-a-budget/)
+- [house cleaning calendar](https://lifestyle.allwomenstalk.com/the-cleaning-calendar-you-can-follow-all-year-long/)
+- [spring clean app](https://apps.allwomenstalk.com/apps-thatll-motivate-you-to-actually-start-your-spring-cleaning/)
+- [8 Inspiring Decorations for Your Home](https://lifestyle.allwomenstalk.com/inspiring-decorations-for-your-home/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
 
 ## Site Information
 

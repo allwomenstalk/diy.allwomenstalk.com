@@ -1,12 +1,12 @@
 ---
-title: "7 Bath Salts to Make Yourself ..."
-description: "Basic Bath Salt; Soothing Oatmeal Bath Salt; Fruitylicious Bath Salt; Bath Salts for Your Feet; Aromatherapy Bath Salts"
+title: "7 Bath Salts to Make Yourself"
+description: "There are all sorts of bath salts to make yourself, it all depends on what kinds of scents and additions you like. I take a lot of baths."
 url: "https://diy.allwomenstalk.com/bath-salts-to-make-yourself/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 7 Bath Salts to Make Yourself ...
+# 7 Bath Salts to Make Yourself
 
 There are all sorts of bath salts to make yourself, it all depends on what kinds of scents and additions you like. I take a lot of baths. I mean, a lot. If I bought stock in Lush or Fortune Cookie Soap, I could probably make myself a fortune. At some point along the way, I realized I could save a lot of money and get exactly what kind of skin care I wanted if I simply made my own bath products. I haven't yet learned how to make a bath bomb, but here are some of my favorite, luxurious bath salts to make all by myself!
 
@@ -172,18 +172,18 @@ If you love lavender, roses, patchouli, almond oil, or any other fragrance, you 
 
 ## Related Posts
 
-- [seaweed baths for weight loss](https://health.allwomenstalk.com/incredible-natural-ways-to-fight-cellulite/)
-- [ideas to drink more water](https://health.allwomenstalk.com/ways-to-drink-more-water/)
-- [does vinegar help sunburn](https://skincare.allwomenstalk.com/soothing-and-natural-ways-to-relieve-sunburn/)
-- [pregnant women candle](https://parenting.allwomenstalk.com/remedies-for-morning-sickness/)
-- [baking soda itchy scalp](https://skincare.allwomenstalk.com/helpful-home-remedies-for-an-itchy-scalp/)
 - [vaseline eyeshadow](https://beauty.allwomenstalk.com/uses-of-vaseline/)
-- [lemon and baking soda for acne](https://beauty.allwomenstalk.com/home-remedies-for-acne/)
+- [baking soda itchy scalp](https://skincare.allwomenstalk.com/helpful-home-remedies-for-an-itchy-scalp/)
 - [how to deal with a bad tattoo](https://beauty.allwomenstalk.com/ways-to-get-rid-of-a-bad-tattoo/)
-- [herbs for yeast overgrowth](https://health.allwomenstalk.com/magical-herbs-to-fight-yeast-in-the-body/)
+- [lemon and baking soda for acne](https://beauty.allwomenstalk.com/home-remedies-for-acne/)
 - [what can make your teeth whiter](https://beauty.allwomenstalk.com/natural-ways-to-whiten-your-teeth/)
-- [7 Steps to Make Your Own Dry Shampoo ...](https://hair.allwomenstalk.com/steps-to-make-your-own-dry-shampoo/)
-- [7 Home-Made Hair Treatments ...](https://hair.allwomenstalk.com/home-made-hair-treatments/)
+- [ideas to drink more water](https://health.allwomenstalk.com/ways-to-drink-more-water/)
+- [pregnant women candle](https://parenting.allwomenstalk.com/remedies-for-morning-sickness/)
+- [seaweed baths for weight loss](https://health.allwomenstalk.com/incredible-natural-ways-to-fight-cellulite/)
+- [does vinegar help sunburn](https://skincare.allwomenstalk.com/soothing-and-natural-ways-to-relieve-sunburn/)
+- [herbs for yeast overgrowth](https://health.allwomenstalk.com/magical-herbs-to-fight-yeast-in-the-body/)
+- [7 Steps to Make Your Own Dry Shampoo](https://hair.allwomenstalk.com/steps-to-make-your-own-dry-shampoo/)
+- [7 Home-Made Hair Treatments](https://hair.allwomenstalk.com/home-made-hair-treatments/)
 
 ## Site Information
 

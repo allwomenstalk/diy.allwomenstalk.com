@@ -1,12 +1,12 @@
 ---
-title: "41 Crafts Using Buttons Everyone Can do ..."
-description: "Button Art; Tufted Upholstered Headboard with Fabric Buttons; Button Hairpins; Button Tree Painting; Framed Buttoned Letter"
+title: "41 Crafts Using Buttons Everyone Can do"
+description: "I have got a huge pile of buttons I've collected over the years for \"just in case\" but I've never really given any thought to using them for button crafts."
 url: "https://diy.allwomenstalk.com/crafts-using-buttons-everyone-can-do/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-01"
 ---
 
-# 41 Crafts Using Buttons Everyone Can do ...
+# 41 Crafts Using Buttons Everyone Can do
 
 I have got a huge pile of buttons I've collected over the years for "just in case" but I've never really given any thought to using them for button crafts. That is until today, when I was deciding what to do with them during one of my infrequent declutttering sessions. If you're like me and have a pile, have a browse through these button crafts and you might see something that inspires a raid on your stash.
 
@@ -335,17 +335,17 @@ Now you know what great button crafts there are, how much longer will your stash
 ## Related Posts
 
 - [pom pom crafts ideas](https://diy.allwomenstalk.com/playful-pom-pom-crafts-for-kids-and-adults/)
-- [pretty afghans](https://diy.allwomenstalk.com/beautiful-afghans-to-inspire-your-next-project/)
-- [how to make flowers out of ribbon](https://diy.allwomenstalk.com/ribbon-crafts-from-lengths-and-scraps/)
-- [diy fall candles](https://diy.allwomenstalk.com/easy-to-make-fall-candles-for-your-home/)
-- [how to make liquid watercolor paint](https://diy.allwomenstalk.com/winning-water-color-crafts-to-brighten-your-day/)
-- [unique trinket box](https://diy.allwomenstalk.com/diy-trinket-boxes-to-keep-your-bling-organized/)
-- [36 wreaths](https://diy.allwomenstalk.com/outstanding-fall-wreaths-you-can-make-yourself/)
-- [simple felt crafts](https://diy.allwomenstalk.com/felt-crafts-for-all-sorts-of-fun-things/)
 - [handmade mobiles](https://diy.allwomenstalk.com/diy-mobile-projects-for-nimble-fingers/)
+- [pretty afghans](https://diy.allwomenstalk.com/beautiful-afghans-to-inspire-your-next-project/)
+- [how to make liquid watercolor paint](https://diy.allwomenstalk.com/winning-water-color-crafts-to-brighten-your-day/)
+- [simple felt crafts](https://diy.allwomenstalk.com/felt-crafts-for-all-sorts-of-fun-things/)
 - [fall crafts teens](https://diy.allwomenstalk.com/seasonal-fall-crafts-to-share-with-kids-of-many-ages/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Easy Sewing Projects for Beginners ...](https://allwomenstalk.com/5-easy-sewing-projects-for-beginners/)
+- [36 wreaths](https://diy.allwomenstalk.com/outstanding-fall-wreaths-you-can-make-yourself/)
+- [unique trinket box](https://diy.allwomenstalk.com/diy-trinket-boxes-to-keep-your-bling-organized/)
+- [diy fall candles](https://diy.allwomenstalk.com/easy-to-make-fall-candles-for-your-home/)
+- [how to make flowers out of ribbon](https://diy.allwomenstalk.com/ribbon-crafts-from-lengths-and-scraps/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Easy Sewing Projects for Beginners](https://allwomenstalk.com/5-easy-sewing-projects-for-beginners/)
 
 ## Site Information
 

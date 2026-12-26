@@ -1,12 +1,12 @@
 ---
-title: "9 DIY Faux Taxidermy Craft Projects That Are Far from Creepy ..."
-description: "Wire and Newspaper; Cardoard Deer; Golden Dino; Mounted Masks; Styrofoam Narwhal"
+title: "9 DIY Faux Taxidermy Craft Projects That Are Far from Creepy"
+description: "DIY faux taxidermy, you ask? As the name suggests, these are animal-themed crafts of the fake variety."
 url: "https://diy.allwomenstalk.com/diy-faux-taxidermy-craft-projects-that-are-far-from-creepy/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 9 DIY Faux Taxidermy Craft Projects That Are Far from Creepy ...
+# 9 DIY Faux Taxidermy Craft Projects That Are Far from Creepy
 
 DIY faux taxidermy, you ask? As the name suggests, these are animal-themed crafts of the fake variety. These are not real mounted hunting trophies. These DIY faux taxidermy projects are inspired by those but they're not gory or creepy. In fact, they are all sorts of cute, especially the ones of magical creatures. Hope you find them crafty and inspirational!
 
@@ -82,14 +82,14 @@ See, there is a way to make taxidermy décor cute and non-creepy. No offense to 
 - [diy industrial floor lamp](https://diy.allwomenstalk.com/chic-diy-industrial-lamps-to-make-for-your-home/)
 - [embellishments scrapbook](https://diy.allwomenstalk.com/unusual-embellishments-to-use-on-your-scrapbook-pages/)
 - [make own rubber stamp](https://diy.allwomenstalk.com/diy-rubber-stamps-to-get-you-started-on-a-new-craft/)
-- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
-- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
-- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
-- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
 - [handkerchief ideas](https://diy.allwomenstalk.com/fabulous-ways-to-repurpose-beautiful-vintage-handkerchiefs/)
 - [vlone shirt roblox](https://diy.allwomenstalk.com/fresh-diy-ways-to-update-a-plain-t-shirt/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
+- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
+- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
+- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
 
 ## Site Information
 

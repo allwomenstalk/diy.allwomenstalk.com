@@ -1,12 +1,12 @@
 ---
-title: "10 Cool Uses for a Pumpkin This Fall ..."
-description: "Punch Bowl; Pumpkin Cooler; Bird Feeder; Pie Shell; Flower Pot"
+title: "10 Cool Uses for a Pumpkin This Fall"
+description: "Finding all of the different uses for a pumpkin that don't involve carving it up can be hard!"
 url: "https://diy.allwomenstalk.com/cool-uses-for-a-pumpkin-this-fall/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-14"
 ---
 
-# 10 Cool Uses for a Pumpkin This Fall ...
+# 10 Cool Uses for a Pumpkin This Fall
 
 Finding all of the different uses for a pumpkin that don't involve carving it up can be hard! This fall, when you are looking to be festive but not going too overboard, we've got the top 10 uses for a pumpkin that don't involve carving it up and putting a candle in it! So girls, you ready to get out your DIY sheets and find out my top 10 uses for a pumpkin that really will make a splash at your next party or even in your yard?
 
@@ -54,18 +54,18 @@ So girls, there you have it, all of my top uses for a pumpkin that really look g
 
 ## Related Posts
 
-- [9 Unbelievable Uses for Baking Supplies ...](https://cooking.allwomenstalk.com/unbelievable-uses-for-baking-supplies/)
-- [10 Scrumptious Fall Foods ...](https://food.allwomenstalk.com/scrumptious-fall-foods/)
-- [10 Awesome Halloween Party Ideas ...](https://lifestyle.allwomenstalk.com/awesome-halloween-party-ideas/)
-- [10 Tasty Mixed Drinks for Fall ...](https://allwomenstalk.com/10-tasty-mixed-drinks-for-fall/)
-- [10 Easter Treats to Make ...](https://allwomenstalk.com/10-easter-treats-to-make/)
-- [10 Tasty Sweet Potato Recipes ...](https://cooking.allwomenstalk.com/tasty-sweet-potato-recipes/)
-- [10 Spring Treats to Impress Your Friends ...](https://cooking.allwomenstalk.com/spring-treats-to-impress-your-friends/)
-- [12 Creatively Unique DIY Pumpkin Craft Projects .....](https://diy.allwomenstalk.com/creatively-unique-diy-pumpkin-craft-projects/)
-- [10 Drool-inducing Fall Cookie Recipes ...](https://thecrepescafe.com/drool-inducing-fall-cookie-recipes/)
-- [9 Delicious Fall Treats to Make ...](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
-- [8 Spooktacular DIYs for Fall ...](https://diy.allwomenstalk.com/spooktacular-diys-for-fall/)
-- [8 Temptingly Tasty Alternatives to That Thanksgivi...](https://thecrepescafe.com/temptingly-tasty-alternatives-to-that-thanksgiving-pumpkin-pie-still-using-pumpkin/)
+- [9 Unbelievable Uses for Baking Supplies](https://cooking.allwomenstalk.com/unbelievable-uses-for-baking-supplies/)
+- [10 Scrumptious Fall Foods](https://food.allwomenstalk.com/scrumptious-fall-foods/)
+- [10 Awesome Halloween Party Ideas](https://lifestyle.allwomenstalk.com/awesome-halloween-party-ideas/)
+- [10 Tasty Mixed Drinks for Fall](https://allwomenstalk.com/10-tasty-mixed-drinks-for-fall/)
+- [10 Easter Treats to Make](https://allwomenstalk.com/10-easter-treats-to-make/)
+- [10 Tasty Sweet Potato Recipes](https://cooking.allwomenstalk.com/tasty-sweet-potato-recipes/)
+- [10 Spring Treats to Impress Your Friends](https://cooking.allwomenstalk.com/spring-treats-to-impress-your-friends/)
+- [12 Creatively Unique DIY Pumpkin Craft Projects](https://diy.allwomenstalk.com/creatively-unique-diy-pumpkin-craft-projects/)
+- [10 Drool-inducing Fall Cookie Recipes](https://thecrepescafe.com/drool-inducing-fall-cookie-recipes/)
+- [9 Delicious Fall Treats to Make](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
+- [8 Spooktacular DIYs for Fall](https://diy.allwomenstalk.com/spooktacular-diys-for-fall/)
+- [8 Temptingly Tasty Alternatives to That Thanksgiving Pumpkin Pie🥧 (still Using Pumpkin)](https://thecrepescafe.com/temptingly-tasty-alternatives-to-that-thanksgiving-pumpkin-pie-still-using-pumpkin/)
 
 ## Site Information
 

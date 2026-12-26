@@ -1,12 +1,12 @@
 ---
-title: "15 Crafts to Make and Sell for Quick Money ..."
-description: "Candles; Embroidery; Polymer Clay Keychains and Jewelry; Marbled Glasswear; Unique Pillow Cases"
+title: "15 Crafts to Make and Sell for Quick Money"
+description: "Need some craft projects to make and sell ? For you gals out there who are crafty, this article is for you!"
 url: "https://diy.allwomenstalk.com/craft-projects-to-make-and-sell/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-22"
 ---
 
-# 15 Crafts to Make and Sell for Quick Money ...
+# 15 Crafts to Make and Sell for Quick Money
 
 Need some **craft projects to make and sell**? For you gals out there who are crafty, this article is for you! Need a little cash and have the time for something easy? There just may be some crafts you have not thought of yet. Listed are 15 crafts to get the creative juices flowing. Many supplies may be found at the dollar store or thrift store. Some items are prefect for selling on-line as they are light in weight. Some items are unique and personable. Here are the best **craft projects to make and sell**.
 
@@ -82,18 +82,18 @@ With a little time and effort, you will be on your way to making money!
 
 ## Related Posts
 
-- [Video Guide to DIY 🥄Cookies in a Jar ...](https://diy.allwomenstalk.com/cookies-in-a-jar-recipes/)
-- [Video Guide to Making Inexpensive DIY Gift Jars .....](https://diy.allwomenstalk.com/how-to-make-a-diy-gift-jar/)
-- [Video Tutorial for Personalized Wine Glasses ...](https://diy.allwomenstalk.com/tutorial-for-personalized-wine-glasses/)
-- [Video Guide to Making a Gift Bow in under a Minute...](https://diy.allwomenstalk.com/how-to-make-a-gift-bow-in-one-minute/)
-- [DIY Floating Storage for Organization That Doesn't...](https://diy.allwomenstalk.com/diy-floating-storage-for-organization-that-doesnt-take-up-tons-of-space/)
-- [Video Guide for How to Make a DIY Pamper Me Jar .....](https://diy.allwomenstalk.com/how-to-make-a-diy-pamper-jar/)
-- [Video Tutorial for DIY Coffee Bean Crafts ...](https://diy.allwomenstalk.com/video-tutorial-for-diy-coffee-bean-crafts/)
-- [The Simplest DIY Business Card Maker in the World ...](https://money.allwomenstalk.com/diy-business-card-maker/)
-- [cups tutorial](https://diy.allwomenstalk.com/video-tutorial-for-diy-designed-coffee-cups/)
 - [valentine's day room decoration ideas for him](https://diy.allwomenstalk.com/diy-valentines-day-gifts/)
-- [15 Homemade Gift Ideas They'll Love ...](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
-- [7 Easy and Affordable Christmas Crafts to Make ...](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
+- [The Simplest DIY Business Card Maker in the World](https://money.allwomenstalk.com/diy-business-card-maker/)
+- [Video Guide for How to Make a DIY Pamper Me Jar](https://diy.allwomenstalk.com/how-to-make-a-diy-pamper-jar/)
+- [Video Guide to DIY 🥄Cookies in a Jar](https://diy.allwomenstalk.com/cookies-in-a-jar-recipes/)
+- [Video Guide to Making Inexpensive DIY Gift Jars](https://diy.allwomenstalk.com/how-to-make-a-diy-gift-jar/)
+- [Video Tutorial for Personalized Wine Glasses](https://diy.allwomenstalk.com/tutorial-for-personalized-wine-glasses/)
+- [Video Guide to Making a Gift Bow in under a Minute](https://diy.allwomenstalk.com/how-to-make-a-gift-bow-in-one-minute/)
+- [cups tutorial](https://diy.allwomenstalk.com/video-tutorial-for-diy-designed-coffee-cups/)
+- [Video Tutorial for DIY Coffee Bean Crafts](https://diy.allwomenstalk.com/video-tutorial-for-diy-coffee-bean-crafts/)
+- [DIY Floating Storage for Organization That Doesn't Take up Tons of Space](https://diy.allwomenstalk.com/diy-floating-storage-for-organization-that-doesnt-take-up-tons-of-space/)
+- [15 Homemade Gift Ideas They'll Love](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
+- [7 Easy and Affordable Christmas Crafts to Make](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
 
 ## Site Information
 

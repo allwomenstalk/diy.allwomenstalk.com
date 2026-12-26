@@ -1,12 +1,12 @@
 ---
-title: "7 Unusual Embellishments to Use on Your Scrapbook Pages ..."
-description: "From Your Child’s Closet; Dollar Store Shelf Liner; Coffee, Anyone?; Bubble Wrap; Angel Wings"
+title: "7 Unusual Embellishments to Use on Your Scrapbook Pages"
+description: "Any scrapbook fanatic knows you cannot have enough embellishments for scrapbooking. My obsession with scrapbooking started when I had my son."
 url: "https://diy.allwomenstalk.com/unusual-embellishments-to-use-on-your-scrapbook-pages/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Unusual Embellishments to Use on Your Scrapbook Pages ...
+# 7 Unusual Embellishments to Use on Your Scrapbook Pages
 
 Any scrapbook fanatic knows you cannot have enough embellishments for scrapbooking. My obsession with scrapbooking started when I had my son. Add to that the fact that I am an avid photographer, and you’ve got some combination. The more I investigated scrapbooking, met online friends with different scrapping styles, and learned my own style, I knew my favorite things to create with were unusual embellishments for scrapbooking. Here are a few of my favorites.
 
@@ -42,18 +42,18 @@ Give these a try and let me know what you think. Go with what you like on your l
 
 ## Related Posts
 
-- [handkerchief ideas](https://diy.allwomenstalk.com/fabulous-ways-to-repurpose-beautiful-vintage-handkerchiefs/)
-- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
-- [how to make your backpack look cute](https://diy.allwomenstalk.com/diy-college-backpack-projects-that-youll-love/)
-- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
-- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
-- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
 - [make own rubber stamp](https://diy.allwomenstalk.com/diy-rubber-stamps-to-get-you-started-on-a-new-craft/)
-- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
+- [handkerchief ideas](https://diy.allwomenstalk.com/fabulous-ways-to-repurpose-beautiful-vintage-handkerchiefs/)
 - [vlone shirt roblox](https://diy.allwomenstalk.com/fresh-diy-ways-to-update-a-plain-t-shirt/)
+- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
+- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
 - [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
-- [7 Great Ways to Display Your Child's Artwork ...](https://allwomenstalk.com/7-great-ways-to-display-your-childs-artwork/)
-- [7 Ways to Incorporate Vintage Style into Your Ward...](https://allwomenstalk.com/7-ways-to-incorporate-vintage-style-into-your-wardrobe/)
+- [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
+- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
+- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
+- [how to make your backpack look cute](https://diy.allwomenstalk.com/diy-college-backpack-projects-that-youll-love/)
+- [7 Great Ways to Display Your Child's Artwork](https://allwomenstalk.com/7-great-ways-to-display-your-childs-artwork/)
+- [7 Ways to Incorporate Vintage Style into Your Wardrobe](https://allwomenstalk.com/7-ways-to-incorporate-vintage-style-into-your-wardrobe/)
 
 ## Site Information
 

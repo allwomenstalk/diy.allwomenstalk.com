@@ -1,12 +1,12 @@
 ---
-title: "Amazing Transformations of Dollar Store Items ..."
-description: "DIY Glitter Vase; How to Make Mason Jar Solar Lights; Raised Vase; Make Your Own Votive Candleholders; Beautiful Custom Glasses"
+title: "Amazing Transformations of Dollar Store Items"
+description: "I've found some dollar store crafts that result in some terrific stuff."
 url: "https://diy.allwomenstalk.com/amazing-transformations-of-dollar-store-items/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-23"
 ---
 
-# Amazing Transformations of Dollar Store Items ...
+# Amazing Transformations of Dollar Store Items
 
 I've found some dollar store crafts that result in some terrific stuff. By stuff I mean pretty things to adorn your home, things to make your life easier, or just things to make and do for the sheer joy of crafting and making something. If you love shopping for bargains and want to turn them into really cool stuff, check out these dollar store crafts.
 
@@ -262,18 +262,18 @@ Are you as amazed as I am with these dollar store crafts?
 
 ## Related Posts
 
-- [baking tools organizer](https://diy.allwomenstalk.com/fantastic-and-crafty-ways-to-organize-your-baking-supplies/)
-- [art made out of magazines](https://diy.allwomenstalk.com/crafty-ways-to-use-old-magazines/)
-- [how to sew a sewing machine cover](https://diy.allwomenstalk.com/beautiful-covers-to-sew-for-your-sewing-machine/)
-- [clark rubber pool noodles](https://diy.allwomenstalk.com/ingenious-ways-to-use-your-noodle-your-pool-noodle-that-is/)
 - [tension rod shoe rack diy](https://shoes.allwomenstalk.com/delightful-diy-projects-and-hacks-for-shoes/)
+- [clark rubber pool noodles](https://diy.allwomenstalk.com/ingenious-ways-to-use-your-noodle-your-pool-noodle-that-is/)
+- [art made out of magazines](https://diy.allwomenstalk.com/crafty-ways-to-use-old-magazines/)
+- [embroidery techniques](https://diy.allwomenstalk.com/embroidery-patterns-you-are-going-to-love/)
+- [how to sew a sewing machine cover](https://diy.allwomenstalk.com/beautiful-covers-to-sew-for-your-sewing-machine/)
+- [what to stuff a pincushion with](https://diy.allwomenstalk.com/adorable-pincushions-you-can-make-yourself/)
 - [printable cross stitch pattern](https://diy.allwomenstalk.com/outstanding-cross-stitch-patterns-to-inspire-your-next-project/)
 - [diy tennis ball costume](https://diy.allwomenstalk.com/terrific-diy-ideas-to-recycle-tennis-balls/)
-- [embroidery techniques](https://diy.allwomenstalk.com/embroidery-patterns-you-are-going-to-love/)
-- [what to stuff a pincushion with](https://diy.allwomenstalk.com/adorable-pincushions-you-can-make-yourself/)
+- [baking tools organizer](https://diy.allwomenstalk.com/fantastic-and-crafty-ways-to-organize-your-baking-supplies/)
 - [needles at the ready](https://diy.allwomenstalk.com/got-your-needles-ready-knit-or-crochet-projects-for-this-month/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [10 Amazing DIY Pallet Projects ...](https://lifestyle.allwomenstalk.com/amazing-diy-pallet-projects/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [10 Amazing DIY Pallet Projects](https://lifestyle.allwomenstalk.com/amazing-diy-pallet-projects/)
 
 ## Site Information
 

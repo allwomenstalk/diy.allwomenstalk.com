@@ -1,12 +1,12 @@
 ---
-title: "15 DIY Valentine's Day Gifts to Give ..."
-description: "Lace Necklace; Vintage Votives; Yarn Sign; Rustic Candle Holders; Bath Fizzies"
+title: "15 DIY Valentine's Day Gifts to Give"
+description: "Valentine's Day is right around the corner and if you are a little short on money, DIY Valentine's Day gifts are the best idea!"
 url: "https://diy.allwomenstalk.com/diy-valentines-day-gifts-to-give/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 15 DIY Valentine's Day Gifts to Give ...
+# 15 DIY Valentine's Day Gifts to Give
 
 Valentine's Day is right around the corner and if you are a little short on money, DIY Valentine's Day gifts are the best idea! Pinterest has opened up a whole world of DIY crafts and I've got 15 DIY Valentine's Day gifts that are sure to make anyone you give them to smile! So, take your time, gather your supplies and take a look at my Valentine's Day gifts that you can make yourself!
 
@@ -124,18 +124,18 @@ This article was written in collaboration with editor Sabrina Yates.
 
 ## Related Posts
 
-- [lovely bridesmaid gifts](https://wedding.allwomenstalk.com/lovely-bridesmaids-gifts/)
-- [personalized father's day mancave gifts for dad](https://lifestyle.allwomenstalk.com/fathers-day-gifts-your-dad-will-love/)
-- [unusual mothers day gifts](https://lifestyle.allwomenstalk.com/unique-gift-ideas-for-mothers-day/)
-- [how to help a broken hearted friend](https://love.allwomenstalk.com/gift-ideas-for-a-broken-hearted-friend/)
-- [diy halloween gift baskets](https://lifestyle.allwomenstalk.com/easter-basket-ideas-for-men/)
-- [your girl friend](https://lifestyle.allwomenstalk.com/birthday-gift-ideas-for-your-girl-friend/)
-- [how to make your mom happy](https://lifestyle.allwomenstalk.com/ways-to-make-mum-smile-on-mothers-day/)
 - [international women's day swag](https://lifestyle.allwomenstalk.com/budget-friendly-gifts-for-international-womens-day/)
-- [can you send food to military overseas](https://lifestyle.allwomenstalk.com/items-to-put-in-care-packages-for-soldiers-overseas/)
+- [how to make your mom happy](https://lifestyle.allwomenstalk.com/ways-to-make-mum-smile-on-mothers-day/)
+- [how to help a broken hearted friend](https://love.allwomenstalk.com/gift-ideas-for-a-broken-hearted-friend/)
+- [lovely bridesmaid gifts](https://wedding.allwomenstalk.com/lovely-bridesmaids-gifts/)
+- [diy halloween gift baskets](https://lifestyle.allwomenstalk.com/easter-basket-ideas-for-men/)
 - [sweet anniversary gifts for him](https://love.allwomenstalk.com/sweet-anniversary-gifts-for-him/)
-- [15 Homemade Gift Ideas They'll Love ...](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
-- [19 Creative Ways to Celebrate Valentine's Day ...](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
+- [your girl friend](https://lifestyle.allwomenstalk.com/birthday-gift-ideas-for-your-girl-friend/)
+- [can you send food to military overseas](https://lifestyle.allwomenstalk.com/items-to-put-in-care-packages-for-soldiers-overseas/)
+- [unusual mothers day gifts](https://lifestyle.allwomenstalk.com/unique-gift-ideas-for-mothers-day/)
+- [personalized father's day mancave gifts for dad](https://lifestyle.allwomenstalk.com/fathers-day-gifts-your-dad-will-love/)
+- [15 Homemade Gift Ideas They'll Love](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
+- [19 Creative Ways to Celebrate Valentine's Day](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
 
 ## Site Information
 

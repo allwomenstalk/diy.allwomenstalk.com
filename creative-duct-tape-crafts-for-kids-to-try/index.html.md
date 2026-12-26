@@ -1,12 +1,12 @@
 ---
-title: "7 Creative Duct Tape Crafts for Kids to Try ..."
-description: "Duct Tape Rings; Storage Boxes; Duct Tape Clutch; Duct Tape Bow Tie; Duct Tape Banner"
+title: "7 Creative Duct Tape Crafts for Kids to Try"
+description: "Rainbow loom bracelets might be the new trend in schools, but colorful duct tape crafts for kids are still pretty popular as well."
 url: "https://diy.allwomenstalk.com/creative-duct-tape-crafts-for-kids-to-try/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-22"
 ---
 
-# 7 Creative Duct Tape Crafts for Kids to Try ...
+# 7 Creative Duct Tape Crafts for Kids to Try
 
 Rainbow loom bracelets might be the new trend in schools, but colorful duct tape crafts for kids are still pretty popular as well. You can make more than just bracelets with them too, which is why it is one trend that won’t be going away anytime soon! From little bags to hair bows, these duct tape crafts for kids will stretch their imaginations and inspire a whole new wardrobe among other things!
 
@@ -57,17 +57,17 @@ So tell me, which of these duct tape crafts for kids is your favorite?
 ## Related Posts
 
 - [geometric craft ideas](https://interior.allwomenstalk.com/funky-geometric-diy-craft-projects-to-try/)
+- [leather key fob diy](https://diy.allwomenstalk.com/lovely-diy-leather-key-fobs-you-can-make-for-cheap/)
+- [mug diy ideas](https://diy.allwomenstalk.com/fun-ideas-for-a-diy-sharpie-mug/)
 - [olaf styrofoam](https://diy.allwomenstalk.com/adorable-and-funny-olaf-diy-projects-for-a-frozen-inspired-party/)
+- [beautiful art ideas](https://diy.allwomenstalk.com/beautiful-diy-pallet-wall-art-ideas/)
+- [diy animal headband](https://diy.allwomenstalk.com/fun-and-fashionable-diy-animal-ears-that-you-should-make/)
 - [craft fishing](https://diy.allwomenstalk.com/fishing-and-fish-themed-craft-projects-for-the-home-and-for-your-kids/)
 - [diy table for beginners](https://diy.allwomenstalk.com/wonderful-beginners-woodworking-projects-by-ana-white/)
-- [leather key fob diy](https://diy.allwomenstalk.com/lovely-diy-leather-key-fobs-you-can-make-for-cheap/)
 - [craft articles](https://diy.allwomenstalk.com/out-of-this-world-solar-system-craft-projects/)
-- [diy animal headband](https://diy.allwomenstalk.com/fun-and-fashionable-diy-animal-ears-that-you-should-make/)
 - [sting art slab](https://diy.allwomenstalk.com/cool-state-art-diy-projects-to-try/)
-- [mug diy ideas](https://diy.allwomenstalk.com/fun-ideas-for-a-diy-sharpie-mug/)
-- [beautiful art ideas](https://diy.allwomenstalk.com/beautiful-diy-pallet-wall-art-ideas/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [7 Great Halloween Crafts for Kids ...](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [7 Great Halloween Crafts for Kids](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)
 
 ## Site Information
 

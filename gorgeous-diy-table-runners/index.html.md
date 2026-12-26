@@ -1,12 +1,12 @@
 ---
-title: "10 Gorgeous DIY Table Runners ..."
-description: "Tiled; Tape Measure; Faux Leaves; Woven Jute; Rustic Rosettes"
+title: "10 Gorgeous DIY Table Runners"
+description: "DIY Table Runners are fantastic craft projects this time of the year, what with the holidays peeking their heads around the corner."
 url: "https://diy.allwomenstalk.com/gorgeous-diy-table-runners/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 10 Gorgeous DIY Table Runners ...
+# 10 Gorgeous DIY Table Runners
 
 DIY Table Runners are fantastic craft projects this time of the year, what with the holidays peeking their heads around the corner. We have here **DIY table runners** that you can sew or paint. Some of these are simple "makeovers" while others need to be constructed from scratch. There are ideas here that you can use for your Thanksgiving **DIY table runner** or for Christmas. All are perfect year-round, though. Hope you like 'em!
 
@@ -92,18 +92,18 @@ I am aware that there are probably a gazillion ways to make **DIY table runners*
 
 ## Related Posts
 
-- [thanksgiving centerpieces](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
-- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
-- [decorating with paper flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
-- [snowflake diy decorations](https://diy.allwomenstalk.com/sweet-diy-snowflake-craft-projects/)
 - [good silver project](https://diy.allwomenstalk.com/stunning-silver-diy-projects/)
-- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
-- [greeting card display](https://diy.allwomenstalk.com/darling-diy-holiday-greeting-card-holders/)
-- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
 - [making jewelry out of clay](https://diy.allwomenstalk.com/diy-fimo-clay-jewelry-making-projects/)
+- [snowflake diy decorations](https://diy.allwomenstalk.com/sweet-diy-snowflake-craft-projects/)
+- [thanksgiving centerpieces](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
+- [greeting card display](https://diy.allwomenstalk.com/darling-diy-holiday-greeting-card-holders/)
+- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
+- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
 - [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
-- [7 Beautifully Charming DIY Wedding Centerpieces .....](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
-- [8 Ideas for Table Centerpieces ...](https://lifestyle.allwomenstalk.com/ideas-for-table-centerpieces/)
+- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
+- [decorating with paper flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
+- [7 Beautifully Charming DIY Wedding Centerpieces](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
+- [8 Ideas for Table Centerpieces](https://lifestyle.allwomenstalk.com/ideas-for-table-centerpieces/)
 
 ## Site Information
 

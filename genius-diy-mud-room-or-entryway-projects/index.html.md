@@ -1,12 +1,12 @@
 ---
-title: "11 Genius DIY Mud Room or Entryway Projects ..."
-description: "Smiling Mud Room; Welded Console; Hanging Branch; Mantel and Hooks; Slim Shelf"
+title: "11 Genius DIY Mud Room or Entryway Projects"
+description: "We continue with our smart storage ideas with these DIY Mud Room or Entryway Projects."
 url: "https://diy.allwomenstalk.com/genius-diy-mud-room-or-entryway-projects/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 11 Genius DIY Mud Room or Entryway Projects ...
+# 11 Genius DIY Mud Room or Entryway Projects
 
 We continue with our smart storage ideas with these DIY Mud Room or Entryway Projects. Unlike many DIY posts I have written, most of these** DIY mud room or entryway projects** call for carpentry. Of course, we also have several that are very simple to do, you will not have to turn to your hammer for help. Enjoy!
 
@@ -100,18 +100,18 @@ I hope that these **DIY mud room or entryway projects** inspire you to start spr
 
 ## Related Posts
 
-- [how to make homemade gift tags](https://diy.allwomenstalk.com/steps-to-making-a-cute-diy-cut-out-gift-tag/)
-- [diy bracelets ideas](https://diy.allwomenstalk.com/diy-bracelets-to-make-for-your-arm-party/)
-- [best craft books](https://books.allwomenstalk.com/cute-craft-books/)
-- [lego craft](https://diy.allwomenstalk.com/cute-and-fun-diy-lego-craft-projects/)
-- [diy pin cushions](https://diy.allwomenstalk.com/cute-diy-pin-cushions-to-make/)
 - [diy mosaic walkway](https://diy.allwomenstalk.com/wonderful-diy-walkways-and-garden-paths/)
+- [diy pin cushions](https://diy.allwomenstalk.com/cute-diy-pin-cushions-to-make/)
+- [how to make homemade gift tags](https://diy.allwomenstalk.com/steps-to-making-a-cute-diy-cut-out-gift-tag/)
+- [best craft books](https://books.allwomenstalk.com/cute-craft-books/)
 - [cardboard letters 3d letter decoration ideas](https://diy.allwomenstalk.com/ways-to-craft-with-cardboard-letters/)
-- [flapper beads](https://diy.allwomenstalk.com/steps-to-making-a-diy-flapper-style-long-necklace/)
-- [diy gladiator shoes](https://diy.allwomenstalk.com/sassy-diy-sandal-makeovers/)
 - [ways to display kid art](https://diy.allwomenstalk.com/diy-ways-to-display-kids-art/)
-- [7 Easy DIY Projects for Teens ...](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [diy bracelets ideas](https://diy.allwomenstalk.com/diy-bracelets-to-make-for-your-arm-party/)
+- [flapper beads](https://diy.allwomenstalk.com/steps-to-making-a-diy-flapper-style-long-necklace/)
+- [lego craft](https://diy.allwomenstalk.com/cute-and-fun-diy-lego-craft-projects/)
+- [diy gladiator shoes](https://diy.allwomenstalk.com/sassy-diy-sandal-makeovers/)
+- [7 Easy DIY Projects for Teens](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
 
 ## Site Information
 

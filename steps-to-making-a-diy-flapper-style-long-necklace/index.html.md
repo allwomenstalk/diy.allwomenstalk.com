@@ -1,12 +1,12 @@
 ---
-title: "10 Steps to Making a DIY Flapper Style Long Necklace ..."
-description: "Gather Your Materials; Make Eye Pins, if You Don't Have Any; Skewer Beads; Skewer More Beads; Cut Chain"
+title: "10 Steps to Making a DIY Flapper Style Long Necklace"
+description: "I am back with another tutorial; this time, we're making a DIY flapper style long necklace."
 url: "https://diy.allwomenstalk.com/steps-to-making-a-diy-flapper-style-long-necklace/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 10 Steps to Making a DIY Flapper Style Long Necklace ...
+# 10 Steps to Making a DIY Flapper Style Long Necklace
 
 I am back with another tutorial; this time, we're making a DIY flapper style long necklace. Inspired by the glitz and glamour of Baz Luhrmann's movie version of The Great Gatsby, I came up with this very simple fashion DIY idea. Originally, I wanted to make a headdress similar to the one Daisy wore in the poster but I didn't have all the materials I needed. Thankfully, I had enough to make this DIY flapper style long necklace.
 
@@ -74,18 +74,18 @@ Wasn't that easy? I bet you don't even have to buy new materials to make this DI
 
 ## Related Posts
 
-- [diy gladiator shoes](https://diy.allwomenstalk.com/sassy-diy-sandal-makeovers/)
-- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
-- [how to make a cupcake stand from dollar tree](https://diy.allwomenstalk.com/dollar-store-crafts/)
-- [fabric bracelet cloth](https://diy.allwomenstalk.com/adorable-and-stylish-fabric-bracelets-to-make/)
-- [wood ball floor lamp](https://diy.allwomenstalk.com/beautifully-unique-diy-floor-lamps/)
-- [craft projects easy](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
 - [lego craft](https://diy.allwomenstalk.com/cute-and-fun-diy-lego-craft-projects/)
+- [diy gladiator shoes](https://diy.allwomenstalk.com/sassy-diy-sandal-makeovers/)
+- [fabric bracelet cloth](https://diy.allwomenstalk.com/adorable-and-stylish-fabric-bracelets-to-make/)
 - [felt accessories](https://diy.allwomenstalk.com/charming-diy-felt-accessories/)
-- [jean jacket with lace](https://diy.allwomenstalk.com/cute-lace-and-denim-diy-projects/)
 - [summer wreaths for front door diy](https://diy.allwomenstalk.com/delightfully-beautiful-diy-summer-wreaths/)
-- [10 Fabulous DIY Fashion Ideas ...](https://fashion.allwomenstalk.com/fabulous-diy-fashion-ideas/)
-- [5 Fabulous DIY Fashion Ideas...](https://allwomenstalk.com/5-fabulous-diy-fashion-ideas/)
+- [wood ball floor lamp](https://diy.allwomenstalk.com/beautifully-unique-diy-floor-lamps/)
+- [how to make a cupcake stand from dollar tree](https://diy.allwomenstalk.com/dollar-store-crafts/)
+- [jean jacket with lace](https://diy.allwomenstalk.com/cute-lace-and-denim-diy-projects/)
+- [craft projects easy](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
+- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
+- [10 Fabulous DIY Fashion Ideas](https://fashion.allwomenstalk.com/fabulous-diy-fashion-ideas/)
+- [5 Fabulous DIY Fashion Ideas](https://allwomenstalk.com/5-fabulous-diy-fashion-ideas/)
 
 ## Site Information
 

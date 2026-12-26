@@ -1,12 +1,12 @@
 ---
-title: "7 2013 Decorating Trends You Should Look out for ..."
-description: "Dippy Designs…; Bright and Bold…; Golden Glory…; Emerald…; Child’s Play…"
+title: "7 2013 Decorating Trends You Should Look out for"
+description: "The fashion, beauty and lifestyle trends are all out – and the 2013 decorating trends weren’t far behind either."
 url: "https://diy.allwomenstalk.com/decorating-trends-you-should-look-out-for/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 2013 Decorating Trends You Should Look out for ...
+# 7 2013 Decorating Trends You Should Look out for
 
 The fashion, beauty and lifestyle trends are all out – and the 2013 decorating trends weren’t far behind either. A definitive guide to what will be in all the decorating shops, interior design magazines and stunning home blogs, these trends will become the must-haves for your home this year, and boy are there some great styles! I can’t wait to get shopping for some of these 2013 decorating trends…
 
@@ -42,18 +42,18 @@ So which of these 2013 decorating trends will you be checking out? It seems we�
 
 ## Related Posts
 
-- [13 New Food Trends for 2013 ...](https://eatial.com/new-food-trends-for/)
-- [7 Key Spring Looks for 2013 ...](https://beauty.allwomenstalk.com/key-spring-looks-for/)
-- [7 Ways to Implement Spring'13 Trends ...](https://fashion.allwomenstalk.com/ways-to-implement-spring13-trends/)
-- [9 Spring 2013 Hair Trends to Try ...](https://hair.allwomenstalk.com/spring-hair-trends-to-try/)
-- [7 Key Looks for Spring 2013 ...](https://makeup.allwomenstalk.com/key-looks-for-spring/)
-- [7 Baby Name Trends to Look out for in 2013 ...](https://parenting.allwomenstalk.com/baby-name-trends-to-look-out-for-in/)
-- [7 Ways to Change Your Look in 2013 ...](https://fashion.allwomenstalk.com/ways-to-change-your-look-in/)
-- [7 Trendy Colors for 2013 ...](https://fashion.allwomenstalk.com/trendy-colors-for/)
-- [7 Spring Beauty Trends to Get Excited for ...](https://beauty.allwomenstalk.com/spring-beauty-trends-to-get-excited-for/)
-- [8 Spring Colors to Be on the Lookout for ...](https://fashion.allwomenstalk.com/spring-colors-to-be-on-the-lookout-for/)
-- [7 Must- do Trends for 2012 ...](https://fashion.allwomenstalk.com/must-do-trends-for/)
-- [7 Food Trends That Will Feature Big in 2012 ...](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [7 Spring Beauty Trends to Get Excited for](https://beauty.allwomenstalk.com/spring-beauty-trends-to-get-excited-for/)
+- [7 Trendy Colors for 2013](https://fashion.allwomenstalk.com/trendy-colors-for/)
+- [7 Ways to Change Your Look in 2013](https://fashion.allwomenstalk.com/ways-to-change-your-look-in/)
+- [7 Baby Name Trends to Look out for in 2013](https://parenting.allwomenstalk.com/baby-name-trends-to-look-out-for-in/)
+- [7 Key Looks for Spring 2013](https://makeup.allwomenstalk.com/key-looks-for-spring/)
+- [9 Spring 2013 Hair Trends to Try](https://hair.allwomenstalk.com/spring-hair-trends-to-try/)
+- [7 Ways to Implement Spring'13 Trends](https://fashion.allwomenstalk.com/ways-to-implement-spring13-trends/)
+- [7 Key Spring Looks for 2013](https://beauty.allwomenstalk.com/key-spring-looks-for/)
+- [13 New Food Trends for 2013](https://eatial.com/new-food-trends-for/)
+- [8 Spring Colors to Be on the Lookout for](https://fashion.allwomenstalk.com/spring-colors-to-be-on-the-lookout-for/)
+- [7 Must- do Trends for 2012](https://fashion.allwomenstalk.com/must-do-trends-for/)
+- [7 Food Trends That Will Feature Big in 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 
 ## Site Information
 

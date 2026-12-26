@@ -1,12 +1,12 @@
 ---
-title: "Ways to Organize a Small Dorm Room ..."
-description: "Buy Some Boxes; Put Your Junk in a Drawer; Avoid Putting Your Desk in the Corner; Use Your Walls; Hide Your Pots and Pans"
+title: "Ways to Organize a Small Dorm Room"
+description: "Most students are faced with the mammoth task of how to arrange the furniture in their cramped dorm room while still being able to see the floor."
 url: "https://diy.allwomenstalk.com/ways-to-organize-a-small-dorm-room/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2019-02-22"
 ---
 
-# Ways to Organize a Small Dorm Room ...
+# Ways to Organize a Small Dorm Room
 
 Most students are faced with the mammoth task of how to arrange the furniture in their cramped dorm room while still being able to see the floor. You’re used to having a big room where you can store everything that you own, but when you move off to college you’ll find the room infinitely smaller and therefore unable to contain all of your possessions. There are, however, some alternatives to having to leave everything at home – here are some of the **ways to organise a small dorm room** most efficiently.
 
@@ -48,18 +48,18 @@ While a lot of the tips here have contained jokes about hooking up with girls an
 
 ## Related Posts
 
-- [spring cleaning](https://allwomenstalk.com/10-steps-for-spring-cleaning/)
-- [7 Best Ways to Recycle Christmas Trees ...](https://allwomenstalk.com/7-best-ways-to-recycle-christmas-tree/)
-- [Recycle with Style ...](https://allwomenstalk.com/recycle-with-style/)
-- [10 Best Stain Removal Tips ...](https://allwomenstalk.com/10-best-stain-removal-tips/)
-- [container store closet](https://allwomenstalk.com/win-a-total-closet-overhaul-from-container-store/)
-- [7 Smalls Steps to Being Eco-Friendly ...](https://allwomenstalk.com/7-smalls-steps-to-being-eco-friendly/)
-- [Housekeeping](https://allwomenstalk.com/housekeeping-jack-hill-a-beauty-blog-make-up-cosmetics-perfume-and-the-substance-of-style/)
-- [what can i do to go green](https://allwomenstalk.com/top-12-ways-to-go-green/)
 - [A Tiny Apartment. a Sticky Litter Box.](https://allwomenstalk.com/a-tiny-apartment-a-sticky-litter-box/)
-- [8 House Cleaning Methods That do Not Involve Chemi...](https://allwomenstalk.com/8-house-cleaning-methods-that-do-not-involve-chemicals/)
-- [8 Essential Tips on How to Become an Organized Per...](https://lifestyle.allwomenstalk.com/essential-tips-on-how-to-become-an-organized-person/)
-- [10 Ways to Achieve a Productive and Organized Home...](https://allwomenstalk.com/ways-to-achieve-a-productive-and-organized-home-office/)
+- [Housekeeping](https://allwomenstalk.com/housekeeping-jack-hill-a-beauty-blog-make-up-cosmetics-perfume-and-the-substance-of-style/)
+- [Recycle with Style](https://allwomenstalk.com/recycle-with-style/)
+- [container store closet](https://allwomenstalk.com/win-a-total-closet-overhaul-from-container-store/)
+- [10 Best Stain Removal Tips](https://allwomenstalk.com/10-best-stain-removal-tips/)
+- [what can i do to go green](https://allwomenstalk.com/top-12-ways-to-go-green/)
+- [7 Best Ways to Recycle Christmas Trees](https://allwomenstalk.com/7-best-ways-to-recycle-christmas-tree/)
+- [spring cleaning](https://allwomenstalk.com/10-steps-for-spring-cleaning/)
+- [7 Smalls Steps to Being Eco-Friendly](https://allwomenstalk.com/7-smalls-steps-to-being-eco-friendly/)
+- [8 House Cleaning Methods That do Not Involve Chemicals](https://allwomenstalk.com/8-house-cleaning-methods-that-do-not-involve-chemicals/)
+- [8 Essential Tips on How to Become an Organized Person](https://lifestyle.allwomenstalk.com/essential-tips-on-how-to-become-an-organized-person/)
+- [10 Ways to Achieve a Productive and Organized Home Office](https://allwomenstalk.com/ways-to-achieve-a-productive-and-organized-home-office/)
 
 ## Site Information
 

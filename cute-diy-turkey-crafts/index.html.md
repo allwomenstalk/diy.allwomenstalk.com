@@ -1,12 +1,12 @@
 ---
-title: "10 Cute DIY Turkey Crafts ..."
-description: "Felt Turkey; Yarn Centerpiece; Thankful Styrofoam Ball; Turkey Hoops; Burnt Pin"
+title: "10 Cute DIY Turkey Crafts"
+description: "I know it's still the 2nd of November but time is very sneaky so you should get started on those DIY Turkey Crafts right away. We are here to help."
 url: "https://diy.allwomenstalk.com/cute-diy-turkey-crafts/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-08-07"
 ---
 
-# 10 Cute DIY Turkey Crafts ...
+# 10 Cute DIY Turkey Crafts
 
 I know it's still the 2nd of November but time is very sneaky so you should get started on those DIY Turkey Crafts right away. We are here to help. Most of the D**IY turkey crafts** we have here are for kids, making these projects perfect for teaching the little ones about Thanksgiving. We also have several **turkey inspired crafts** here that will be great for decorating your home (and your wardrobe!) for the holiday.
 
@@ -94,18 +94,18 @@ Have fun with these **DIY turkey crafts**! If you can think of other **turkey cr
 
 ## Related Posts
 
-- [diy socks design](https://diy.allwomenstalk.com/sweet-and-adorable-diy-socks/)
-- [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
-- [winter wreaths diy](https://diy.allwomenstalk.com/wonderful-diy-winter-wreaths/)
-- [how to make candle holders](https://diy.allwomenstalk.com/beautiful-diy-votive-candle-holders/)
 - [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
-- [diy owl](https://diy.allwomenstalk.com/diy-owl-crafts-to-make/)
-- [thanksgiving candle centerpieces](https://allwomenstalk.com/8-amazing-thanksgiving-centerpieces/)
 - [winter snow scene](https://diy.allwomenstalk.com/super-cute-diy-snow-scenes/)
-- [diy candle projects](https://diy.allwomenstalk.com/gorgeous-diy-holiday-candle-projects/)
 - [cookie sheet advent calendar](https://diy.allwomenstalk.com/awesome-diy-advent-calendars/)
-- [8 Amazing Fall Craft Ideas ...](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
-- [10 Cute Craft Gift Ideas ...](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
+- [thanksgiving candle centerpieces](https://allwomenstalk.com/8-amazing-thanksgiving-centerpieces/)
+- [winter wreaths diy](https://diy.allwomenstalk.com/wonderful-diy-winter-wreaths/)
+- [diy socks design](https://diy.allwomenstalk.com/sweet-and-adorable-diy-socks/)
+- [how to make candle holders](https://diy.allwomenstalk.com/beautiful-diy-votive-candle-holders/)
+- [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
+- [diy owl](https://diy.allwomenstalk.com/diy-owl-crafts-to-make/)
+- [diy candle projects](https://diy.allwomenstalk.com/gorgeous-diy-holiday-candle-projects/)
+- [8 Amazing Fall Craft Ideas](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
+- [10 Cute Craft Gift Ideas](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
 
 ## Site Information
 

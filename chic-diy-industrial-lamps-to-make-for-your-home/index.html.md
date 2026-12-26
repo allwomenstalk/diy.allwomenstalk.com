@@ -1,12 +1,12 @@
 ---
-title: "9 Chic DIY Industrial Lamps to Make for Your Home ..."
-description: "Candlestick; Sparkly Thingies; Chicken Wire; Gears; Geometric Pipe"
+title: "9 Chic DIY Industrial Lamps to Make for Your Home"
+description: "DIY industrial lamps are fabulous projects for those who are not fans of shabby chic."
 url: "https://diy.allwomenstalk.com/chic-diy-industrial-lamps-to-make-for-your-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 9 Chic DIY Industrial Lamps to Make for Your Home ...
+# 9 Chic DIY Industrial Lamps to Make for Your Home
 
 DIY industrial lamps are fabulous projects for those who are not fans of shabby chic. If you like hints of metal, mod, and minimalist lines in your home, you will love these great home illumination projects. Not only will they be in line with your style, these DIY industrial lamps will also only require items that you probably already have. Happy DIY-ing!
 
@@ -82,18 +82,18 @@ Hope you found plenty of inspiration from this list of DIY industrial lamps. Got
 
 ## Related Posts
 
-- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
-- [vlone shirt roblox](https://diy.allwomenstalk.com/fresh-diy-ways-to-update-a-plain-t-shirt/)
 - [embellishments scrapbook](https://diy.allwomenstalk.com/unusual-embellishments-to-use-on-your-scrapbook-pages/)
-- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
-- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
 - [make own rubber stamp](https://diy.allwomenstalk.com/diy-rubber-stamps-to-get-you-started-on-a-new-craft/)
 - [handkerchief ideas](https://diy.allwomenstalk.com/fabulous-ways-to-repurpose-beautiful-vintage-handkerchiefs/)
-- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
+- [vlone shirt roblox](https://diy.allwomenstalk.com/fresh-diy-ways-to-update-a-plain-t-shirt/)
+- [black tape project diy](https://diy.allwomenstalk.com/diy-duct-tape-projects-you-should-try-now/)
+- [diyeverywhere.com gardening](https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/)
+- [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
 - [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
+- [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
 - [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
-- [10 Insanely Cool DIY Chandeliers ...](https://lifestyle.allwomenstalk.com/insanely-cool-diy-chandeliers/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [10 Insanely Cool DIY Chandeliers](https://lifestyle.allwomenstalk.com/insanely-cool-diy-chandeliers/)
 
 ## Site Information
 

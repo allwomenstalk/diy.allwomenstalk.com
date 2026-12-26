@@ -1,12 +1,12 @@
 ---
-title: "7 Creative Things to do with Old Books ..."
-description: "Book-Shelves; Book Boxes; Book Headboard; Book Lamp; Book Planter"
+title: "7 Creative Things to do with Old Books"
+description: "Everyone has old books lying around the house, but did you know that there are so many creative things to do with old books?"
 url: "https://diy.allwomenstalk.com/creative-things-to-do-with-old-books/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 7 Creative Things to do with Old Books ...
+# 7 Creative Things to do with Old Books
 
 Everyone has old books lying around the house, but did you know that there are so many creative things to do with old books? Why let your books that you already read sit and collect dust, when they can be made into something new and useful? Plus it is a great way to recycle and go green! And finding things to do with old books really isn’t as hard as you might think! Here are a few of my favorites.
 
@@ -56,18 +56,18 @@ Sources: [sheknows.com](https://www.sheknows.com/living/articles/959023/diy-book
 
 ## Related Posts
 
+- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
 - [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
-- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
+- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
 - [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
+- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
 - [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
 - [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
-- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
 - [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
-- [8 Ways to Pass on Old Books ...](https://allwomenstalk.com/8-ways-to-pass-on-old-books/)
-- [8 Fun Ways to Arrange Your Books ...](https://allwomenstalk.com/8-fun-ways-to-arrange-your-books/)
+- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
+- [8 Ways to Pass on Old Books](https://allwomenstalk.com/8-ways-to-pass-on-old-books/)
+- [8 Fun Ways to Arrange Your Books](https://allwomenstalk.com/8-fun-ways-to-arrange-your-books/)
 
 ## Site Information
 

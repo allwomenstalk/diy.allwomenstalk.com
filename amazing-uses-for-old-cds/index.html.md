@@ -1,12 +1,12 @@
 ---
-title: "8 Amazing Uses for Old CDs ..."
-description: "Coasters; Room Divider; Clock; Lamp; Disco Ball"
+title: "8 Amazing Uses for Old CDs"
+description: "Projects using old CDs are a lot of fun, and make use of something we inevitably end up having lying around."
 url: "https://diy.allwomenstalk.com/amazing-uses-for-old-cds/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 8 Amazing Uses for Old CDs ...
+# 8 Amazing Uses for Old CDs
 
 Projects using old CDs are a lot of fun, and make use of something we inevitably end up having lying around. It´s much better to find uses for old CDs than throw them away, and there are some amazing projects that make use of them. So why not let your artistic side loose, and try some of these clever projects using old CDs …
 
@@ -52,22 +52,20 @@ There are plenty of projects using old CDs that you can make with your kids. If 
 
 So you can see that there are a wide variety of projects using old CDs – it´s amazing what inventive uses people can come up with! It´s fun giving a new life to things that would otherwise be discarded, which isn´t good for the environment. Plus you can create your own art! Have you found any unusual uses for old CDs?
 
-Top Image Source: [favim.com](https://goo.gl/aBzJzo)
-
 ## Related Posts
 
+- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
+- [diy trophy case](https://diy.allwomenstalk.com/clever-ways-to-upcycle-trophies/)
+- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
 - [diy frosted glass window](https://diy.allwomenstalk.com/gorgeous-diy-frosted-glass-projects/)
 - [diy dip dye](https://diy.allwomenstalk.com/cool-diy-dip-dye-craft-projects/)
-- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
-- [wood pumpkin diy](https://diy.allwomenstalk.com/creatively-unique-diy-pumpkin-craft-projects/)
-- [halloween lanterns diy](https://diy.allwomenstalk.com/beautiful-diy-halloween-lanterns-and-luminaries/)
-- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
-- [diy trophy case](https://diy.allwomenstalk.com/clever-ways-to-upcycle-trophies/)
-- [decorate a canopy bed](https://diy.allwomenstalk.com/gorgeous-diy-canopy-beds/)
 - [diy candle holder](https://diy.allwomenstalk.com/creative-diy-candlestick-holders/)
 - [how to make a homemade notebook](https://lifestyle.allwomenstalk.com/creative-and-cute-diy-notebooks/)
-- [7 Ways to Use Milk Cartons ...](https://allwomenstalk.com/7-ways-to-use-milk-cartons/)
-- [7 Cool Uses for Plastic Bags ...](https://allwomenstalk.com/7-cool-uses-for-plastic-bags/)
+- [halloween lanterns diy](https://diy.allwomenstalk.com/beautiful-diy-halloween-lanterns-and-luminaries/)
+- [wood pumpkin diy](https://diy.allwomenstalk.com/creatively-unique-diy-pumpkin-craft-projects/)
+- [decorate a canopy bed](https://diy.allwomenstalk.com/gorgeous-diy-canopy-beds/)
+- [7 Ways to Use Milk Cartons](https://allwomenstalk.com/7-ways-to-use-milk-cartons/)
+- [7 Cool Uses for Plastic Bags](https://allwomenstalk.com/7-cool-uses-for-plastic-bags/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "38 DIY Coffee Tables to Spruce up Your Place ..."
-description: "Metal Tub Coffee Table; How to Make a Coffee Table from Four Modular Crates; Paint Job; Pallet Coffee Table; Painted Folding out Coffee Table"
+title: "38 DIY Coffee Tables to Spruce up Your Place"
+description: "DIY coffee tables may sound like a challenging project but if you're up for testing your carpentry skills they are very satisfying."
 url: "https://diy.allwomenstalk.com/diy-coffee-tables-to-spruce-up-your-living-room/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-05"
 ---
 
-# 38 DIY Coffee Tables to Spruce up Your Place ...
+# 38 DIY Coffee Tables to Spruce up Your Place
 
 DIY coffee tables may sound like a challenging project but if you're up for testing your carpentry skills they are very satisfying. But in my quest for some cool DIY coffee tables, I hope I've found a mix of simple, not so simple and downright complicated to tempt you into making a unique and useful piece of furniture for your home.
 
@@ -270,18 +270,18 @@ I'm wondering now whether any of these have tempted you to add carpentry to your
 
 ## Related Posts
 
-- [vintage retro kitchen](https://lifestyle.allwomenstalk.com/retro-kitchens-you-can-copy-in-your-home/)
-- [peacock themed](https://lifestyle.allwomenstalk.com/awesome-peacock-theme-items-to-inspire-your-life/)
-- [mermaid house](https://lifestyle.allwomenstalk.com/magnificent-mermaid-inspired-homes/)
-- [best storage for playroom](https://parenting.allwomenstalk.com/perfect-playroom-storage-ideas/)
-- [drift wood design](https://diy.allwomenstalk.com/driftwood-crafts-to-give-a-beachy-feel-to-your-home/)
-- [extended kitchen island](https://diy.allwomenstalk.com/kitchen-islands-that-must-be-part-of-your-remodel/)
-- [3 way mirror in store](https://diy.allwomenstalk.com/diy-mirrors-that-deserve-more-than-a-second-look/)
-- [mantle candles](https://diy.allwomenstalk.com/lovely-candle-arrangements-for-your-house/)
 - [window sun catchers](https://lifestyle.allwomenstalk.com/suncatchers-to-add-color-to-your-windows/)
+- [mantle candles](https://diy.allwomenstalk.com/lovely-candle-arrangements-for-your-house/)
+- [extended kitchen island](https://diy.allwomenstalk.com/kitchen-islands-that-must-be-part-of-your-remodel/)
+- [drift wood design](https://diy.allwomenstalk.com/driftwood-crafts-to-give-a-beachy-feel-to-your-home/)
+- [peacock themed](https://lifestyle.allwomenstalk.com/awesome-peacock-theme-items-to-inspire-your-life/)
+- [vintage retro kitchen](https://lifestyle.allwomenstalk.com/retro-kitchens-you-can-copy-in-your-home/)
+- [3 way mirror in store](https://diy.allwomenstalk.com/diy-mirrors-that-deserve-more-than-a-second-look/)
+- [best storage for playroom](https://parenting.allwomenstalk.com/perfect-playroom-storage-ideas/)
 - [spiraling up just like a rich staircase](https://lifestyle.allwomenstalk.com/awe-inspiring-staircases-youll-want-to-copy-in-your-house/)
-- [10 Beautiful Bookcases to Add to Your Home ...](https://allwomenstalk.com/10-beautiful-bookcases-to-add-to-your-home/)
-- [7 Fabulous Coffee Tables by Anthropologie ...](https://allwomenstalk.com/7-fabulous-coffee-tables-by-anthropologie/)
+- [mermaid house](https://lifestyle.allwomenstalk.com/magnificent-mermaid-inspired-homes/)
+- [10 Beautiful Bookcases to Add to Your Home](https://allwomenstalk.com/10-beautiful-bookcases-to-add-to-your-home/)
+- [7 Fabulous Coffee Tables by Anthropologie](https://allwomenstalk.com/7-fabulous-coffee-tables-by-anthropologie/)
 
 ## Site Information
 

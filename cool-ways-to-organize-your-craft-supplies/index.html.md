@@ -1,9 +1,9 @@
 ---
 title: "7 Creative Ways to Organize Your Craft Supplies and Declutter Your Space"
-description: "Jars; Stack-on Drawer Cabinet; Pegboard; Shower Caddy; Shoe Cubby"
+description: "If you're wondering how to organize my craft supplies and finally clear out the clutter, you're in the right place!"
 url: "https://diy.allwomenstalk.com/cool-ways-to-organize-your-craft-supplies/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2026-05-29"
 ---
 
 # 7 Creative Ways to Organize Your Craft Supplies and Declutter Your Space
@@ -72,18 +72,18 @@ How do you plan to organize your craft supplies this year? Have you used any of 
 
 ## Related Posts
 
-- [scarves](https://fashion.allwomenstalk.com/awesome-things-to-do-with-a-scarf/)
-- [projects with old books](https://diy.allwomenstalk.com/amazing-projects-to-make-from-old-books/)
-- [make a throw](https://diy.allwomenstalk.com/beautiful-diy-throws-for-you-to-make/)
-- [how to make mod podge](https://diy.allwomenstalk.com/amazing-mod-podge-craft-ideas-for-kids/)
-- [duct tape ring](https://diy.allwomenstalk.com/creative-duct-tape-crafts-for-kids-to-try/)
 - [jar craft](https://diy.allwomenstalk.com/creative-mason-jar-diy-ideas-for-teens/)
-- [crafts with canvases](https://diy.allwomenstalk.com/creative-diy-canvas-art-projects-to-try/)
-- [movie themed craft](https://diy.allwomenstalk.com/fun-craft-projects-for-a-lovely-movie-night/)
-- [super easy sewing projects](https://diy.allwomenstalk.com/unbelievably-easy-beginners-sewing-projects-youll-love-to-try/)
+- [make a throw](https://diy.allwomenstalk.com/beautiful-diy-throws-for-you-to-make/)
 - [valentine ideas for kids](https://diy.allwomenstalk.com/adorable-diy-valentines-day-ideas-for-kids/)
-- [7 Ways to Organize Your Child's Toys ...](https://parenting.allwomenstalk.com/7-ways-to-organize-your-childs-toys/)
-- [10 Things for Your Kid's Craft Bin ...](https://allwomenstalk.com/10-things-for-your-kids-craft-bin/)
+- [projects with old books](https://diy.allwomenstalk.com/amazing-projects-to-make-from-old-books/)
+- [super easy sewing projects](https://diy.allwomenstalk.com/unbelievably-easy-beginners-sewing-projects-youll-love-to-try/)
+- [crafts with canvases](https://diy.allwomenstalk.com/creative-diy-canvas-art-projects-to-try/)
+- [how to make mod podge](https://diy.allwomenstalk.com/amazing-mod-podge-craft-ideas-for-kids/)
+- [movie themed craft](https://diy.allwomenstalk.com/fun-craft-projects-for-a-lovely-movie-night/)
+- [scarves](https://fashion.allwomenstalk.com/awesome-things-to-do-with-a-scarf/)
+- [duct tape ring](https://diy.allwomenstalk.com/creative-duct-tape-crafts-for-kids-to-try/)
+- [7 Ways to Organize Your Child's Toys](https://parenting.allwomenstalk.com/7-ways-to-organize-your-childs-toys/)
+- [10 Things for Your Kid's Craft Bin](https://allwomenstalk.com/10-things-for-your-kids-craft-bin/)
 
 ## Site Information
 

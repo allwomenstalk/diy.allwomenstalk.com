@@ -1,12 +1,12 @@
 ---
-title: "8 Cute DIY Projects for Your Dorm Room ..."
-description: "Bucket Organiser; Photo Frame Organiser; Wall Filing; Whiteboard Frame; Cord Organizer"
+title: "8 Cute DIY Projects for Your Dorm Room"
+description: "This year is all about cute DIY projects for your dorm room."
 url: "https://diy.allwomenstalk.com/cute-diy-projects-for-your-dorm-room/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 8 Cute DIY Projects for Your Dorm Room ...
+# 8 Cute DIY Projects for Your Dorm Room
 
 This year is all about cute DIY projects for your dorm room. Not only will they help you to save some cash, which is always a good thing, but they give your room a unique look, and they are great for quickly updating your décor if you get bored easily like me. I’ve been searching out some of the best DIY dorm room projects, and here are the ones that I’d definitely recommend!
 
@@ -62,18 +62,18 @@ I totally love these cute DIY dorm projects. They are a great way to make the ro
 
 ## Related Posts
 
-- [solo cup fence art](https://diy.allwomenstalk.com/fun-valentines-day-crafts-you-can-use-to-show-your-love/)
+- [what are ping pong balls made of](https://diy.allwomenstalk.com/positively-fantastic-ping-pong-ball-crafts/)
 - [what are the paint sample cards called](https://diy.allwomenstalk.com/crafty-things-to-do-with-paint-chips/)
-- [bead lamp shade](https://diy.allwomenstalk.com/diy-lampshades-you-can-make-at-home/)
+- [solo cup fence art](https://diy.allwomenstalk.com/fun-valentines-day-crafts-you-can-use-to-show-your-love/)
+- [kitchen art printables](https://diy.allwomenstalk.com/whimsical-kitchen-chalkboard-printables-to-download-for-free/)
 - [best gift for tea lovers](https://diy.allwomenstalk.com/sweet-and-lovely-diy-gifts-to-make-for-a-tea-lover/)
+- [wagon ideas](https://diy.allwomenstalk.com/wonderfully-clever-ways-to-repurpose-wagons/)
 - [handmade baby shoes](https://diy.allwomenstalk.com/insanely-adorable-diy-baby-shoes-you-have-to-make/)
+- [bead lamp shade](https://diy.allwomenstalk.com/diy-lampshades-you-can-make-at-home/)
 - [sharpie mugs](https://diy.allwomenstalk.com/get-your-doodle-on-sharpie-crafts-to-try-today/)
 - [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
-- [what are ping pong balls made of](https://diy.allwomenstalk.com/positively-fantastic-ping-pong-ball-crafts/)
-- [kitchen art printables](https://diy.allwomenstalk.com/whimsical-kitchen-chalkboard-printables-to-download-for-free/)
-- [wagon ideas](https://diy.allwomenstalk.com/wonderfully-clever-ways-to-repurpose-wagons/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Easy DIY Projects for Teens ...](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Easy DIY Projects for Teens](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
 
 ## Site Information
 

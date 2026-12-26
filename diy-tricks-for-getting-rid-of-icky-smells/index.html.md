@@ -1,12 +1,12 @@
 ---
-title: "9 DIY Tricks for Getting Rid of Icky Smells ..."
-description: "Stinky Trash; Stinky Microwave; A Pungent Kitchen; Smelly Rugs; Smelly Pet"
+title: "9 DIY Tricks for Getting Rid of Icky Smells"
+description: "Being plagued by an unpleasant aroma is just eww."
 url: "https://diy.allwomenstalk.com/diy-tricks-for-getting-rid-of-icky-smells/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 9 DIY Tricks for Getting Rid of Icky Smells ...
+# 9 DIY Tricks for Getting Rid of Icky Smells
 
 Being plagued by an unpleasant aroma is just eww. There’s something about unpleasant odors that makes them seem so much more pervasive than something that smells nice. It’s always hand to know some best DIY tricks for getting rid of icky smells.
 
@@ -50,18 +50,18 @@ Don’t put up with yucky smells. It might be easier to get rid of them than you
 
 ## Related Posts
 
-- [Don't Forget to Keep These 7 Things in Your Bathro...](https://beauty.allwomenstalk.com/dont-forget-to-keep-these-things-in-your-bathroom-cabinet/)
-- [Cleverly Fun Ways to Use Essential Oils All around...](https://diy.allwomenstalk.com/clever-ways-to-use-essential-oils-around-the-house/)
+- [Time to Come Clean! 9 Ways to Control Body Odor](https://beauty.allwomenstalk.com/time-to-come-clean-ways-to-control-body-odor/)
 - [spring cleaning closet](https://fashion.allwomenstalk.com/the-best-tips-for-spring-cleaning-your-closet/)
-- [hacks for decluttering your life and simple living](https://lifestyle.allwomenstalk.com/how-to-live-a-decluttered-life/)
-- [Don't Forget to Clean These 7 Areas of Your Home ....](https://lifestyle.allwomenstalk.com/dont-forget-to-clean-these-areas-of-your-home/)
-- [Use These 7 Timeless Tips to Keep Your Closet Orga...](https://fashion.allwomenstalk.com/use-these-timeless-tips-to-keep-your-closet-organized/)
-- [Seven Spring Cleaning Hacks You Need to Know Now ....](https://diy.allwomenstalk.com/seven-spring-cleaning-hacks-you-need-to-know-now/)
-- [Time to Come Clean! 9 Ways to Control Body Odor .....](https://beauty.allwomenstalk.com/time-to-come-clean-ways-to-control-body-odor/)
-- [Do These 7 Things Every Morning to Keep Your Home ...](https://lifestyle.allwomenstalk.com/do-these-things-every-morning-to-keep-your-home-clean/)
+- [Seven Spring Cleaning Hacks You Need to Know Now](https://diy.allwomenstalk.com/seven-spring-cleaning-hacks-you-need-to-know-now/)
+- [Don't Forget to Keep These 7 Things in Your Bathroom Cabinet!](https://beauty.allwomenstalk.com/dont-forget-to-keep-these-things-in-your-bathroom-cabinet/)
+- [Use These 7 Timeless Tips to Keep Your Closet Organized](https://fashion.allwomenstalk.com/use-these-timeless-tips-to-keep-your-closet-organized/)
+- [Do These 7 Things Every Morning to Keep Your Home Clean](https://lifestyle.allwomenstalk.com/do-these-things-every-morning-to-keep-your-home-clean/)
 - [what emergency supplies should i have at home](https://lifestyle.allwomenstalk.com/what-every-home-should-have-in-an-emergency-kit/)
-- [9 Unique Ways to Use Baking Soda ...](https://cooking.allwomenstalk.com/unique-ways-to-use-baking-soda/)
-- [7 Ways to Scent Your Home ...](https://lifestyle.allwomenstalk.com/ways-to-scent-your-home/)
+- [Don't Forget to Clean These 7 Areas of Your Home](https://lifestyle.allwomenstalk.com/dont-forget-to-clean-these-areas-of-your-home/)
+- [Cleverly Fun Ways to Use Essential Oils All around the House](https://diy.allwomenstalk.com/clever-ways-to-use-essential-oils-around-the-house/)
+- [hacks for decluttering your life and simple living](https://lifestyle.allwomenstalk.com/how-to-live-a-decluttered-life/)
+- [9 Unique Ways to Use Baking Soda](https://cooking.allwomenstalk.com/unique-ways-to-use-baking-soda/)
+- [7 Ways to Scent Your Home](https://lifestyle.allwomenstalk.com/ways-to-scent-your-home/)
 
 ## Site Information
 

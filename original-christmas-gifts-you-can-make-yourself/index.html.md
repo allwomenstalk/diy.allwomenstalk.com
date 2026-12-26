@@ -1,12 +1,12 @@
 ---
-title: "7 Original Christmas Gifts You Can Make Yourself ..."
-description: "Snow Day Survival Kit; Your Own Artwork; Cup Sleeves; Snow Globe Necklace; Bath Bombs and Melts"
+title: "7 Original Christmas Gifts You Can Make Yourself"
+description: "When you’re looking to make original Christmas gifts in this Internet age, it can seem like nothing is truly original."
 url: "https://diy.allwomenstalk.com/original-christmas-gifts-you-can-make-yourself/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-12-15"
 ---
 
-# 7 Original Christmas Gifts You Can Make Yourself ...
+# 7 Original Christmas Gifts You Can Make Yourself
 
 When you’re looking to make original Christmas gifts in this Internet age, it can seem like nothing is truly original. Everything’s been pinned and re-pinned a few hundred times on Pinterest, making it hard to find any handmade gifts that your recipient hasn’t already pinned to their own boards. These quick and easy original Christmas gifts, though, are sure to impress everyone you give them to, and you will have a blast making them!
 
@@ -56,18 +56,18 @@ What are you making this holiday season? Will you try any of these gifts out?
 
 ## Related Posts
 
-- [Holiday Gift Guide: 7 Cute Texting Gloves for Tech...](https://fashion.allwomenstalk.com/holiday-gift-guide-cute-texting-gloves-for-tech-lovers/)
-- [The Nicest Naughty Bits You'll Ever Find in Your S...](https://fashion.allwomenstalk.com/the-nicest-naughty-bits-youll-ever-find-in-your-stocking/)
-- [Snag a Great Gift for Your Mom for under $25 ...](https://gifts.allwomenstalk.com/great-christmas-gifts-for-your-mom-under-25/)
-- [7 Creative Photo Ideas for Holiday Cards ...](https://diy.allwomenstalk.com/creative-photo-ideas-for-holiday-cards/)
-- [7 Great Gifts for Soon-to-be Grads ...](https://gifts.allwomenstalk.com/great-gifts-for-soon-to-be-grads/)
-- [46 Funny Christmas T Shirts for Some Festive Giggl...](https://funny.allwomenstalk.com/funny-christmas-t-shirts-for-some-festive-giggles/)
-- [The Lowdown: How to Return Christmas Gifts ...](https://money.allwomenstalk.com/the-lowdown-how-to-return-christmas-gifts/)
+- [7 Creative Photo Ideas for Holiday Cards](https://diy.allwomenstalk.com/creative-photo-ideas-for-holiday-cards/)
+- [The Nicest Naughty Bits You'll Ever Find in Your Stocking](https://fashion.allwomenstalk.com/the-nicest-naughty-bits-youll-ever-find-in-your-stocking/)
+- [#JustGotJingled: Shoppers Give Back to Strangers in a Beautiful Way](https://inspiration.allwomenstalk.com/justgotjingled-shoppers-surprise-strangers-with-gifts/)
+- [Snag a Great Gift for Your Mom for under $25](https://gifts.allwomenstalk.com/great-christmas-gifts-for-your-mom-under-25/)
+- [46 Funny Christmas T Shirts for Some Festive Giggles](https://funny.allwomenstalk.com/funny-christmas-t-shirts-for-some-festive-giggles/)
 - [gift wrapping tutorials](https://diy.allwomenstalk.com/fabulous-gift-wrapping-tutorials-for-the-holidays/)
-- [15 Pairs of Christmas Socks to Make You Smile ...](https://fashion.allwomenstalk.com/pairs-of-christmas-socks-to-make-you-smile/)
-- [#JustGotJingled: Shoppers Give Back to Strangers i...](https://inspiration.allwomenstalk.com/justgotjingled-shoppers-surprise-strangers-with-gifts/)
-- [7 Ideas for Homemade Christmas Ornaments Everyone ...](https://lifestyle.allwomenstalk.com/ideas-for-homemade-christmas-ornaments-everyone-will-be-complementing-on/)
-- [7 Easy and Affordable Christmas Crafts to Make ...](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
+- [15 Pairs of Christmas Socks to Make You Smile](https://fashion.allwomenstalk.com/pairs-of-christmas-socks-to-make-you-smile/)
+- [The Lowdown: How to Return Christmas Gifts](https://money.allwomenstalk.com/the-lowdown-how-to-return-christmas-gifts/)
+- [Holiday Gift Guide: 7 Cute Texting Gloves for Tech Lovers](https://fashion.allwomenstalk.com/holiday-gift-guide-cute-texting-gloves-for-tech-lovers/)
+- [7 Great Gifts for Soon-to-be Grads](https://gifts.allwomenstalk.com/great-gifts-for-soon-to-be-grads/)
+- [7 Ideas for Homemade Christmas Ornaments Everyone Will Be Complimenting on](https://lifestyle.allwomenstalk.com/ideas-for-homemade-christmas-ornaments-everyone-will-be-complementing-on/)
+- [7 Easy and Affordable Christmas Crafts to Make](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
 
 ## Site Information
 

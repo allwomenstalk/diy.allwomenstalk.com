@@ -1,12 +1,12 @@
 ---
-title: "10 Super Adorable DIY Puppets ..."
-description: "Sock Monster; Stuffed Animal; Chewbacca; Washcloth; Tiny Bunnies"
+title: "10 Super Adorable DIY Puppets"
+description: "Our post on handmade sock toys was popular so we are giving you a list of equally adorable creatures: DIY Puppets!"
 url: "https://diy.allwomenstalk.com/super-adorable-diy-puppets/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 10 Super Adorable DIY Puppets ...
+# 10 Super Adorable DIY Puppets
 
 Our post on [handmade sock toys](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/) was popular so we are giving you a list of equally adorable creatures: DIY Puppets! Some of these** DIY puppets** will actually require the use of socks. Others, however, can be made using felt, scrap fabrics, and other materials. These** DIY puppets** have one thing in common, though. They are all stinkin' cute!
 
@@ -87,17 +87,17 @@ So there you have 10 **wonderful DIY puppets.** I'll try to come up with a list 
 ## Related Posts
 
 - [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
-- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
 - [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
-- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
 - [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
 - [holiday garlands](https://diy.allwomenstalk.com/beautiful-diy-holiday-garlands/)
-- [winter snow scene](https://diy.allwomenstalk.com/super-cute-diy-snow-scenes/)
 - [www.katescreativespace.com+](https://diy.allwomenstalk.com/christmas-diy-projects-that-will-have-you-singing-deck-the-halls/)
+- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
+- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
 - [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [Top 10 Crafts for Your Child ...](https://allwomenstalk.com/top-10-crafts-for-your-child/)
+- [winter snow scene](https://diy.allwomenstalk.com/super-cute-diy-snow-scenes/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [Top 10 Crafts for Your Child](https://allwomenstalk.com/top-10-crafts-for-your-child/)
 
 ## Site Information
 

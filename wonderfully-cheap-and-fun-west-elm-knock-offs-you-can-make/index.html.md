@@ -1,12 +1,12 @@
 ---
-title: "9 Wonderfully Cheap and Fun West Elm Knock-offs You Can Make ..."
-description: "Dipped Side Table; Hoop Orbs; Herringbone Mirror; Tripod Lamp; Metallic Glasses"
+title: "9 Wonderfully Cheap and Fun West Elm Knock-offs You Can Make"
+description: "West Elm is a haven of beautiful items for your home. But since we advocate DIY, we give you here fun tutorials on how to make some of their products."
 url: "https://diy.allwomenstalk.com/wonderfully-cheap-and-fun-west-elm-knock-offs-you-can-make/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 9 Wonderfully Cheap and Fun West Elm Knock\-offs You Can Make ...
+# 9 Wonderfully Cheap and Fun West Elm Knock\-offs You Can Make
 
 West Elm is a haven of beautiful items for your home. But since we advocate DIY, we give you here fun tutorials on how to make some of their products. The following West Elm DIY knock-offs range from simple to a bit complicated. They are all fun projects, though, so give them a try.
 
@@ -84,18 +84,18 @@ Have you ever made something inspired by a West Elm product? Tell us about it!
 
 ## Related Posts
 
-- [tree ring concrete mold](https://diy.allwomenstalk.com/pour-some-concrete-into-a-mold-and-make-these-gorgeous-diy-projects-for-your-home/)
-- [air dry clay dishes](https://diy.allwomenstalk.com/gorgeous-bowls-that-you-can-make-using-air-dry-clay/)
-- [watermelon craft](https://diy.allwomenstalk.com/wonderfully-fun-watermelon-craft-projects/)
-- [diy wooden bracelets](https://diy.allwomenstalk.com/simply-amazing-ways-to-give-wooden-bangles-a-crafty-makeover-2/)
-- [make your own tea towels](https://diy.allwomenstalk.com/sewing-methods-to-make-your-tea-towels-look-terrific/)
 - [crafty clothes](https://diy.allwomenstalk.com/ways-to-get-crafty-with-clothespins/)
-- [cool drawer handles](https://diy.allwomenstalk.com/beautiful-and-unique-drawer-pulls-and-cabinet-handles-that-you-can-diy/)
 - [cute bangles](https://diy.allwomenstalk.com/amazing-ways-you-can-turn-wire-into-beautiful-bangles/)
 - [pillow talk placemats](https://diy.allwomenstalk.com/incredibly-awesome-things-that-you-can-make-using-place-mats/)
+- [cool drawer handles](https://diy.allwomenstalk.com/beautiful-and-unique-drawer-pulls-and-cabinet-handles-that-you-can-diy/)
+- [watermelon craft](https://diy.allwomenstalk.com/wonderfully-fun-watermelon-craft-projects/)
+- [air dry clay dishes](https://diy.allwomenstalk.com/gorgeous-bowls-that-you-can-make-using-air-dry-clay/)
+- [make your own tea towels](https://diy.allwomenstalk.com/sewing-methods-to-make-your-tea-towels-look-terrific/)
+- [tree ring concrete mold](https://diy.allwomenstalk.com/pour-some-concrete-into-a-mold-and-make-these-gorgeous-diy-projects-for-your-home/)
 - [skyline project](https://diy.allwomenstalk.com/spectacular-skyline-diy-projects/)
-- [7 Easy and Affordable Christmas Crafts to Make ...](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
-- [7 Ways to Make Cheap Gifts Look Chic ...](https://allwomenstalk.com/7-ways-to-make-cheap-gifts-look-chic/)
+- [diy wooden bracelets](https://diy.allwomenstalk.com/simply-amazing-ways-to-give-wooden-bangles-a-crafty-makeover-2/)
+- [7 Easy and Affordable Christmas Crafts to Make](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
+- [7 Ways to Make Cheap Gifts Look Chic](https://allwomenstalk.com/7-ways-to-make-cheap-gifts-look-chic/)
 
 ## Site Information
 

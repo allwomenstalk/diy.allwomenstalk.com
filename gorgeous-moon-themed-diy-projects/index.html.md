@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Moon-themed DIY Projects ..."
-description: "Moon Phases Necklace; Moon Backdrop; Moon Magnets; Marbled Moon Phase Mobile; Moon and Stars Coasters"
+title: "7 Gorgeous Moon-themed DIY Projects"
+description: "These is something about the moon that brings out the whimsical side of just about anyone. The same can be said about moon-themed DIY projects."
 url: "https://diy.allwomenstalk.com/gorgeous-moon-themed-diy-projects/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 7 Gorgeous Moon\-themed DIY Projects ...
+# 7 Gorgeous Moon\-themed DIY Projects
 
 These is something about the moon that brings out the whimsical side of just about anyone. The same can be said about moon-themed DIY projects. If you agree and you think that your life is lacking some lunar craft ideas, we give you this ever-so-fantastic list. Enjoy and happy moon crafting!
 
@@ -64,18 +64,18 @@ I absolutely have no idea which of these to tackle first. Maybe the coasters and
 
 ## Related Posts
 
-- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
-- [cool ideas for pallets](https://diy.allwomenstalk.com/amazing-things-you-can-make-out-of-pallets/)
-- [love knitting](https://lifestyle.allwomenstalk.com/knitting-infographics-all-knitting-girls-will-love/)
-- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
-- [pottery barn puff](https://diy.allwomenstalk.com/gorgeous-pottery-barn-inspired-diy-projects-that-are-easy-to-do/)
+- [dua lipa body pillow](https://diy.allwomenstalk.com/diy-unique-and-quirky-cushions-to-make-for-your-home/)
 - [craftsy](https://diy.allwomenstalk.com/crafting-hacks-to-up-your-craftsy-game/)
+- [pottery barn puff](https://diy.allwomenstalk.com/gorgeous-pottery-barn-inspired-diy-projects-that-are-easy-to-do/)
+- [love knitting](https://lifestyle.allwomenstalk.com/knitting-infographics-all-knitting-girls-will-love/)
+- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
+- [cool ideas for pallets](https://diy.allwomenstalk.com/amazing-things-you-can-make-out-of-pallets/)
+- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
+- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
 - [black and gold](https://diy.allwomenstalk.com/use-these-diy-ideas-to-transform-your-old-heels/)
 - [bath bomb embed recipe](https://diy.allwomenstalk.com/bath-bombs-that-you-can-make-all-on-your-own/)
-- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
-- [dua lipa body pillow](https://diy.allwomenstalk.com/diy-unique-and-quirky-cushions-to-make-for-your-home/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
-- [8 Beach-Themed Projects for the Home ...](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [8 Beach-Themed Projects for the Home](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
 
 ## Site Information
 

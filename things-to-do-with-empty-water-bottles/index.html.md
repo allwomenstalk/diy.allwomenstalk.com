@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Things to do with Empty Water Bottles ..."
-description: "Bird Feeder; Desk Organization; Pretty Vases; Homemade Funnel; Candy Dish"
+title: "7 Amazing Things to do with Empty Water Bottles"
+description: "Looking for some things to do with empty water bottles?"
 url: "https://diy.allwomenstalk.com/things-to-do-with-empty-water-bottles/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 7 Amazing Things to do with Empty Water Bottles ...
+# 7 Amazing Things to do with Empty Water Bottles
 
 Looking for some things to do with empty water bottles? Recycling is always the best thing to do, but if you have a few empty water bottles floating around that you hate to just toss, here are some nifty ideas you can try out on a rainy day! Many of these ideas are perfect for crafting with kids or even making party favors or small gifts. Keep reading if you want to learn some things to do with empty water bottles!
 
@@ -42,18 +42,18 @@ With these top-notch ideas, you could whip out a unique craft that can be put to
 
 ## Related Posts
 
-- [sew on name tags](https://diy.allwomenstalk.com/lovely-diy-luggage-tags-to-make-before-your-next-adventure/)
-- [totoro decoration ideas](https://diy.allwomenstalk.com/totoro-diy-projects-that-are-insanely-adorable/)
-- [felt kindle sleeve](https://diy.allwomenstalk.com/lovely-diy-kindle-cases-that-will-keep-your-e-reader-safe/)
-- [leather accessories diy](https://diy.allwomenstalk.com/fabulous-diy-leather-accessories-you-will-want-to-make/)
-- [can you recycle crayons](https://diy.allwomenstalk.com/ways-to-recycle-crayons/)
-- [doily](https://diy.allwomenstalk.com/adorable-ways-to-craft-with-doily-stencils/)
-- [cute easy yarn crafts](https://parenting.allwomenstalk.com/super-fun-yarn-crafts-for-kids/)
-- [what kind of paint to use on wine bottles](https://diy.allwomenstalk.com/fun-ways-to-recycle-and-craft-with-wine-bottles/)
-- [where can i sell handmade items online](https://diy.allwomenstalk.com/websites-to-sell-handmade-goods-on/)
 - [diy leather ring](https://diy.allwomenstalk.com/lovely-diy-leather-rings-that-are-easy-to-make/)
-- [7 Unique Things to do at the Beach ...](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
-- [7 Crafts to do at Home ...](https://allwomenstalk.com/7-crafts-to-do-at-home/)
+- [cute easy yarn crafts](https://parenting.allwomenstalk.com/super-fun-yarn-crafts-for-kids/)
+- [doily](https://diy.allwomenstalk.com/adorable-ways-to-craft-with-doily-stencils/)
+- [sew on name tags](https://diy.allwomenstalk.com/lovely-diy-luggage-tags-to-make-before-your-next-adventure/)
+- [felt kindle sleeve](https://diy.allwomenstalk.com/lovely-diy-kindle-cases-that-will-keep-your-e-reader-safe/)
+- [can you recycle crayons](https://diy.allwomenstalk.com/ways-to-recycle-crayons/)
+- [totoro decoration ideas](https://diy.allwomenstalk.com/totoro-diy-projects-that-are-insanely-adorable/)
+- [where can i sell handmade items online](https://diy.allwomenstalk.com/websites-to-sell-handmade-goods-on/)
+- [what kind of paint to use on wine bottles](https://diy.allwomenstalk.com/fun-ways-to-recycle-and-craft-with-wine-bottles/)
+- [leather accessories diy](https://diy.allwomenstalk.com/fabulous-diy-leather-accessories-you-will-want-to-make/)
+- [7 Unique Things to do at the Beach](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
+- [7 Crafts to do at Home](https://allwomenstalk.com/7-crafts-to-do-at-home/)
 
 ## Site Information
 

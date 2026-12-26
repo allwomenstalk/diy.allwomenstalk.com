@@ -1,12 +1,12 @@
 ---
-title: "A DIY Soup Gift Bowl for a Unique Twist ..."
-description: "Do you ever go to the dollar store and see cute soup bowls and cups? Well, they are not just for chicken soup! In this YouTube video, learn how to make a gift…"
+title: "A DIY Soup Gift Bowl for a Unique Twist"
+description: "Do you ever go to the dollar store and see cute soup bowls and cups? Well, they are not just for chicken soup!"
 url: "https://diy.allwomenstalk.com/a-souper-diy/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-02"
 ---
 
-# A DIY Soup Gift Bowl for a Unique Twist ...
+# A DIY Soup Gift Bowl for a Unique Twist
 
 Do you ever go to the dollar store and see cute soup bowls and cups? Well, they are not just for chicken soup! In this YouTube video, learn **how to make a gift out of a soup bowl** and/ or soup cup.
 
@@ -22,18 +22,18 @@ I hope you like the video!
 
 ## Related Posts
 
-- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
+- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
 - [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
-- [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
-- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
-- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
 - [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
+- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
 - [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
 - [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
-- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
-- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
-- [9 Amazing DIY Centerpieces for Thanksgiving ...](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
-- [10 Delightful DIY Gift Boxes ...](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
+- [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
+- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [diy woodworking christmas gifts](https://diy.allwomenstalk.com/diy-wooden-christmas-gifts/)
+- [9 Amazing DIY Centerpieces for Thanksgiving](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
+- [10 Delightful DIY Gift Boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
 
 ## Site Information
 

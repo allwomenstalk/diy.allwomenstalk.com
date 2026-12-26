@@ -1,12 +1,12 @@
 ---
-title: "7 Cool State Art DIY Projects to Try ..."
-description: "String Art; Glitter; Rustic; Canvas; Map It"
+title: "7 Cool State Art DIY Projects to Try"
+description: "I love state art; it’s a great way to show love for your own state, one you moved away from, or to give as a gift to a long distance friend or loved one."
 url: "https://diy.allwomenstalk.com/cool-state-art-diy-projects-to-try/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 7 Cool State Art DIY Projects to Try ...
+# 7 Cool State Art DIY Projects to Try
 
 I love state art; it’s a great way to show love for your own state, one you moved away from, or to give as a gift to a long distance friend or loved one. There are so many unique state art DIY projects that use different mediums to create the state; from maps and silhouettes, to string art and glitter ... well you know my favorite saying, the possibilities are endless! Whether you are looking for something rustic, chic, or girly, I have some great state art DIY projects you are going to love.
 
@@ -56,18 +56,18 @@ So there you have it, some of my favorite State art DIY projects. Which one is y
 
 ## Related Posts
 
-- [ombre paper mobile](https://diy.allwomenstalk.com/fun-embroidery-hoop-art-crafts/)
-- [things to make with toothpicks](https://diy.allwomenstalk.com/creative-uses-for-toothpicks/)
-- [easter wreaths to make](https://diy.allwomenstalk.com/gorgeous-easter-wreaths-to-diy-for-your-door-this-spring/)
-- [woodland book ends](https://diy.allwomenstalk.com/cute-woodland-diy-craft-ideas/)
 - [nrg arena tickets](https://diy.allwomenstalk.com/cute-ways-to-display-old-concert-tickets/)
+- [adorable mugs](https://lifestyle.allwomenstalk.com/cute-mugs-to-make-your-monday-morning-happy/)
+- [easter wreaths to make](https://diy.allwomenstalk.com/gorgeous-easter-wreaths-to-diy-for-your-door-this-spring/)
+- [ombre paper mobile](https://diy.allwomenstalk.com/fun-embroidery-hoop-art-crafts/)
 - [easter chick ideas](https://diy.allwomenstalk.com/wildly-cute-diy-easter-chick-crafts/)
+- [diy easter bags](https://diy.allwomenstalk.com/absolutely-adorable-easter-bags-and-baskets-to-make-this-spring/)
+- [woodland book ends](https://diy.allwomenstalk.com/cute-woodland-diy-craft-ideas/)
 - [diy projects with yarn](https://diy.allwomenstalk.com/things-you-can-make-with-yarn/)
 - [industrial shelf ideas](https://diy.allwomenstalk.com/awesome-industrial-diy-projects-to-try/)
-- [adorable mugs](https://lifestyle.allwomenstalk.com/cute-mugs-to-make-your-monday-morning-happy/)
-- [diy easter bags](https://diy.allwomenstalk.com/absolutely-adorable-easter-bags-and-baskets-to-make-this-spring/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [things to make with toothpicks](https://diy.allwomenstalk.com/creative-uses-for-toothpicks/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
 
 ## Site Information
 

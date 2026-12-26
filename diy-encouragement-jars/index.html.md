@@ -1,12 +1,12 @@
 ---
-title: "DIY Encouragement Jars ..."
-description: "Do you want to show that you care, no matter the occasion? Why not learn how to make an encouragement jar ? As for decoration, why go through the trouble of…"
+title: "DIY Encouragement Jars"
+description: "Do you want to show that you care, no matter the occasion? Why not learn how to make an encouragement jar ?"
 url: "https://diy.allwomenstalk.com/diy-encouragement-jars/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-29"
 ---
 
-# DIY Encouragement Jars ...
+# DIY Encouragement Jars
 
 Do you want to show that you care, no matter the occasion? Why not learn **how to make an encouragement jar**?
 
@@ -22,18 +22,18 @@ Have a wonderful time creating!
 
 ## Related Posts
 
-- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
 - [unique soup bowls](https://diy.allwomenstalk.com/a-souper-diy/)
-- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
-- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
-- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
-- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
+- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
 - [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
 - [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
-- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
+- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
+- [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
+- [making easter baskets](https://diy.allwomenstalk.com/how-to-make-easter-gift-baskets/)
 - [best camp crafts](https://parenting.allwomenstalk.com/maplewood-country-day-camps-best-crafts-for-kids/)
-- [8 Creative DIY Cloche Jars ...](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
-- [10 Delightful DIY Gift Boxes ...](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
+- [christmas projects for adults](https://diy.allwomenstalk.com/christmas-crafts-for-adults/)
+- [8 Creative DIY Cloche Jars](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
+- [10 Delightful DIY Gift Boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
 
 ## Site Information
 

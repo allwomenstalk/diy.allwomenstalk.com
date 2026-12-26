@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome DIY Planters That Will Breathe Life into Your Home ..."
-description: "Can Planters; Mini Greenhouse; Dresser Planters; Tire Planters; Book Planters"
+title: "7 Awesome DIY Planters That Will Breathe Life into Your Home"
+description: "Planters are an easy way to add some color and jazz to your home. Guest contributor Jessica Snow shares some of her favorite DIY planters."
 url: "https://diy.allwomenstalk.com/awesome-diy-planters-that-will-breathe-life-into-your-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 7 Awesome DIY Planters That Will Breathe Life into Your Home ...
+# 7 Awesome DIY Planters That Will Breathe Life into Your Home
 
 Planters are an easy way to add some color and jazz to your home. Guest contributor Jessica Snow shares some of her favorite DIY planters. Thanks Jessica!
 
@@ -58,18 +58,18 @@ All of these planters would look great in your home, give it a try!
 
 ## Related Posts
 
-- [thanksgiving day crafts for kids](https://parenting.allwomenstalk.com/creative-thanksgiving-day-crafts-for-kids/)
 - [utterly magical](https://diy.allwomenstalk.com/miniature-faerie-crafts-that-are-utterly-magical/)
-- [how to make a care package](https://diy.allwomenstalk.com/diy-steps-to-creating-a-care-package-for-someone-you-know/)
 - [make your own boyfriend game](https://love.allwomenstalk.com/crafty-games-to-create-for-your-man/)
 - [diy fabric baskets](https://diy.allwomenstalk.com/diy-fabric-baskets-for-keeping-your-home-beautifully-organized/)
-- [toys from cardboard](https://diy.allwomenstalk.com/incredibly-cool-toys-you-can-make-using-cardboard/)
+- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
 - [how to make your backpack look cute](https://diy.allwomenstalk.com/diy-college-backpack-projects-that-youll-love/)
+- [toys from cardboard](https://diy.allwomenstalk.com/incredibly-cool-toys-you-can-make-using-cardboard/)
+- [thanksgiving day crafts for kids](https://parenting.allwomenstalk.com/creative-thanksgiving-day-crafts-for-kids/)
 - [mother daughter activites](https://parenting.allwomenstalk.com/awesome-mother-and-daughter-projects-to-start-today/)
 - [lampshade ideas](https://diy.allwomenstalk.com/extremely-simple-diy-lampshade-ideas-to-try-today/)
-- [pinterest diys](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
-- [5 Awesome Ideas on Decorating with Plants ...](https://gardening.allwomenstalk.com/5-awesome-ideas-on-decorating-with-plants/)
-- [7 Spring Plants to Grow in Your Garden ...](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
+- [how to make a care package](https://diy.allwomenstalk.com/diy-steps-to-creating-a-care-package-for-someone-you-know/)
+- [5 Awesome Ideas on Decorating with Plants](https://gardening.allwomenstalk.com/5-awesome-ideas-on-decorating-with-plants/)
+- [7 Spring Plants to Grow in Your Garden](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
 
 ## Site Information
 

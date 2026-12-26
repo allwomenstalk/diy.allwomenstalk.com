@@ -1,12 +1,12 @@
 ---
-title: "7 Savvy Ways to Spruce up Your Dorm Room ..."
-description: "Plants in Cute Pots - a Perfect Combo of Savvy and Spruce; Beautiful Tapestry; Photo and Quotes Wall; Weekly Wall Planners; A Big Map"
+title: "7 Savvy Ways to Spruce up Your Dorm Room"
+description: "Most college girls ask what are the easiest and most inspiring ways to spruce up your dorm room ? Me too!"
 url: "https://diy.allwomenstalk.com/ways-to-spruce-up-your-dorm-room/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-08-23"
 ---
 
-# 7 Savvy Ways to Spruce up Your Dorm Room ...
+# 7 Savvy Ways to Spruce up Your Dorm Room
 
 Most college girls ask what are the easiest and most inspiring **ways to spruce up your dorm room**? Me too! When I had to buy stuff for college, I was so confused as to what I should get. My college was in another country and I could not take everything back. Also, being a minimal packer, I had to think about it strategically. In most colleges, you need to move your stuff every year to a new room which can be a hassle too! So I would recommend investing in little practical things that don’t take up much space whilst still looking adorable!
 
@@ -56,18 +56,18 @@ I hope these tips help you, and I wish all the best to girls joining college thi
 
 ## Related Posts
 
+- [10 Chic Decor Ideas for Your Backyard](https://diy.allwomenstalk.com/chic-decor-ideas-for-your-backyard/)
+- [8 Fab Ways on How to Decorate like an Interior Designer](https://interior.allwomenstalk.com/how-to-decorate-like-an-interior-designer/)
+- [10 Sustainable Products for Your Home That You'll Love](https://lifestyle.allwomenstalk.com/sustainable-products-for-every-home/)
+- [Fab Ways to Re-Energize Your Home for Ladies Feeling Blah](https://diy.allwomenstalk.com/ways-to-re-energise-your-home/)
+- [Feng Shui Your Home for a Happier Living Space](https://diy.allwomenstalk.com/ways-to-use-feng-shui-to-make-your-home-happier/)
+- [The Hottest Home Décor Trends You'll Find in 2018](https://interior.allwomenstalk.com/hottest-home-decor-trends-in/)
+- [Most Stylish Countertop Materials for Girls Making a Statement in the Kitchen](https://diy.allwomenstalk.com/most-stylish-materials-for-kitchen-countertops/)
 - [futuristic home ideas](https://diy.allwomenstalk.com/ways-to-make-your-home-look-futuristic/)
-- [10 Chic Decor Ideas for Your Backyard ...](https://diy.allwomenstalk.com/chic-decor-ideas-for-your-backyard/)
-- [Great Inspo for Throwing a Large Party in a Small ...](https://lifestyle.allwomenstalk.com/how-to-throw-a-large-party-in-a-small-space/)
-- [Feng Shui Your Home for a Happier Living Space ...](https://diy.allwomenstalk.com/ways-to-use-feng-shui-to-make-your-home-happier/)
-- [10 Sustainable Products for Your Home That You'll ...](https://lifestyle.allwomenstalk.com/sustainable-products-for-every-home/)
-- [Most Stylish Countertop Materials for Girls Making...](https://diy.allwomenstalk.com/most-stylish-materials-for-kitchen-countertops/)
-- [The Hottest Home Décor Trends You'll Find in 2018 ...](https://interior.allwomenstalk.com/hottest-home-decor-trends-in/)
-- [8 Fab Ways on How to Decorate like an Interior Des...](https://interior.allwomenstalk.com/how-to-decorate-like-an-interior-designer/)
-- [Awesome Inspo to Make Your Yard More Inviting 🤗 ....](https://gardening.allwomenstalk.com/ways-to-make-your-yard-more-inviting/)
-- [Fab Ways to Re-Energize Your Home for Ladies Feeli...](https://diy.allwomenstalk.com/ways-to-re-energise-your-home/)
-- [7 Ways to Make Your Bedroom Chic for Less ...](https://allwomenstalk.com/7-ways-to-make-your-bedroom-chic-for-less/)
-- [7 Ways to Give Any Room a Quick Makeover ...](https://diy.allwomenstalk.com/ways-to-give-any-room-a-quick-makeover/)
+- [Great Inspo for Throwing a Large Party in a Small Space](https://lifestyle.allwomenstalk.com/how-to-throw-a-large-party-in-a-small-space/)
+- [Awesome Inspo to Make Your Yard More Inviting 🤗](https://gardening.allwomenstalk.com/ways-to-make-your-yard-more-inviting/)
+- [7 Ways to Make Your Bedroom Chic for Less](https://allwomenstalk.com/7-ways-to-make-your-bedroom-chic-for-less/)
+- [7 Ways to Give Any Room a Quick Makeover](https://diy.allwomenstalk.com/ways-to-give-any-room-a-quick-makeover/)
 
 ## Site Information
 

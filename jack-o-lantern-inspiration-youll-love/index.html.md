@@ -1,12 +1,12 @@
 ---
-title: "Jack-o-lantern Inspiration You'll Love ..."
-description: "Hooting Owl; Vincent Van Gogh; Lots of Spooky Detail; Dinosaur Pumpkins; Your Favorite Mascot"
+title: "Jack-o-lantern Inspiration You'll Love"
+description: "It's fall, which means you might be considering what kind of jack-o-lantern you want to create this year."
 url: "https://diy.allwomenstalk.com/jack-o-lantern-inspiration-youll-love/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-06"
 ---
 
-# Jack\-o\-lantern Inspiration You'll Love ...
+# Jack\-o\-lantern Inspiration You'll Love
 
 It's fall, which means you might be considering what kind of jack-o-lantern you want to create this year. If you don't want to go the way of triangle eyes and a toothy grin, you probably want some inspiration. Here's everything you need to create the best looking jack-o-lanterns on the block. Have fun!
 
@@ -100,16 +100,16 @@ Think you could do any of these? What other ideas do you have?
 
 - [tv shows to dress up as group](https://fashion.allwomenstalk.com/halloween-costumes-to-wear-with-your-bffs/)
 - [husband and wife costume](https://diy.allwomenstalk.com/rock-one-of-these-fantastic-couples-costumes-this-halloween/)
-- [halloween student costume](https://lifestyle.allwomenstalk.com/cute-halloween-costume-ideas-for-college-students/)
-- [harley quinn sminkning](https://makeup.allwomenstalk.com/halloween-makeup-tutorials-to-test-out-on-the-31st/)
 - [crows decor](https://diy.allwomenstalk.com/delightfully-creepy-raven-or-crow-diy-decor-for-halloween/)
 - [stitched mouth face paint](https://makeup.allwomenstalk.com/halloween-makeup-101-how-to-create-a-stitched-mouth/)
 - [tattoos edgy](https://beauty.allwomenstalk.com/wear-these-temporary-tattoos-for-halloween/)
 - [halloween unicorn makeup](https://makeup.allwomenstalk.com/look-either-spooky-or-sweet-with-these-halloween-makeup-ideas/)
 - [sweet candy corn](https://food.allwomenstalk.com/candy-corn-recipes-to-make-halloween-a-scream/)
+- [harley quinn sminkning](https://makeup.allwomenstalk.com/halloween-makeup-tutorials-to-test-out-on-the-31st/)
 - [halloween kostüm schwanger](https://parenting.allwomenstalk.com/the-best-halloween-costumes-for-pregnant-ladies/)
-- [5 Cool Pumpkin Decorating Ideas ...](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
-- [5 Spooky Pumpkin Designs ...](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
+- [halloween student costume](https://lifestyle.allwomenstalk.com/cute-halloween-costume-ideas-for-college-students/)
+- [5 Cool Pumpkin Decorating Ideas](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
+- [5 Spooky Pumpkin Designs](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
 
 ## Site Information
 

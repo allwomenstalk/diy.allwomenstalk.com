@@ -1,12 +1,12 @@
 ---
-title: "Perfect DIY Tutorial for a Bookshelf Using Dollar Store Kitchen Supplies ..."
-description: "Who would have thought of using rolling pins and cookie trays to make a bookshelf? If you are the kind-of gal that likes to do things on her own, this is a…"
+title: "Perfect DIY Tutorial for a Bookshelf Using Dollar Store Kitchen Supplies"
+description: "Who would have thought of using rolling pins and cookie trays to make a bookshelf?"
 url: "https://diy.allwomenstalk.com/perfect-diy-tutorial-for-a-bookshelf-using-dollar-store-kitchen-supplies/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2019-02-19"
 ---
 
-# Perfect DIY Tutorial for a Bookshelf Using Dollar Store Kitchen Supplies ...
+# Perfect DIY Tutorial for a Bookshelf Using Dollar Store Kitchen Supplies
 
 Who would have thought of using rolling pins and cookie trays to make a bookshelf?
 
@@ -24,18 +24,18 @@ I hope you found the video useful and inspiring!
 
 ## Related Posts
 
-- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
-- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
-- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
 - [garbage bag wreath instructions](https://diy.allwomenstalk.com/diy-seasonal-wreaths-made-from-trash-bags/)
-- [unique soup bowls](https://diy.allwomenstalk.com/a-souper-diy/)
 - [how to wrap wine bottle with tea towel](https://diy.allwomenstalk.com/how-to-gift-wrap-a-bottle-with-a-tea-towel/)
 - [jar of encouragement](https://diy.allwomenstalk.com/diy-encouragement-jars/)
+- [unique soup bowls](https://diy.allwomenstalk.com/a-souper-diy/)
 - [candy cane costume diy](https://diy.allwomenstalk.com/cristina-ferrares-diy-candy-cane-vase/)
+- [candy basket diy](https://diy.allwomenstalk.com/diy-candy-bouquet/)
+- [shaving cream art](https://diy.allwomenstalk.com/how-to-make-shaving-cream-art/)
 - [goodie gifts](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift/)
+- [homemade mothers day cards](https://diy.allwomenstalk.com/tutorials-for-homemade-cards-for-mothers-day/)
 - [easter door wreaths](https://diy.allwomenstalk.com/umbrella-door-wreaths-are-the-cute-easter-decor-you-need/)
-- [15 Simple but Awesome DIY Shelf Ideas ...](https://lifestyle.allwomenstalk.com/simple-but-awesome-diy-shelf-ideas/)
-- [8 Awesome DIY Pot Racks ...](https://lifestyle.allwomenstalk.com/awesome-diy-pot-racks/)
+- [15 Simple but Awesome DIY Shelf Ideas](https://lifestyle.allwomenstalk.com/simple-but-awesome-diy-shelf-ideas/)
+- [8 Awesome DIY Pot Racks](https://lifestyle.allwomenstalk.com/awesome-diy-pot-racks/)
 
 ## Site Information
 

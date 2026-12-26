@@ -1,12 +1,12 @@
 ---
-title: "9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock ..."
-description: "Materials; Honeycomb; Base; Center; Washi"
+title: "9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock"
+description: "A DIY washi tape honeycomb wall clock is just the right décor to give your home a jolt of color."
 url: "https://diy.allwomenstalk.com/steps-to-making-your-own-diy-washi-tape-honeycomb-wall-clock/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock ...
+# 9 Steps to Making Your Own DIY Washi Tape Honeycomb Wall Clock
 
 A DIY washi tape honeycomb wall clock is just the right décor to give your home a jolt of color. The great thing about this project is that it can be accomplished using materials that you probably already have in your home. If you can't find washi tape, any decorative tape will do, too. In fact, for this DIY honeycomb wall clock, I used fabric tape. Let's take a look at the steps below:
 
@@ -68,18 +68,18 @@ How easy was that? This DIY washi tape honeycomb wall clock is one of my favorit
 
 ## Related Posts
 
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
-- [9 Gorgeous DIY Watches to Make ...](https://jewelry.allwomenstalk.com/gorgeous-diy-watches-to-make/)
-- [15 Chic and Cool DIY Clocks ...](https://lifestyle.allwomenstalk.com/chic-and-cool-diy-clocks/)
-- [10 Awesome DIY Wallpapers ...](https://lifestyle.allwomenstalk.com/awesome-diy-wallpapers/)
-- [10 Fun DIY Desk Organizers ...](https://lifestyle.allwomenstalk.com/fun-diy-desk-organizers/)
-- [10 DIY Memo Boards to Make ...](https://lifestyle.allwomenstalk.com/diy-memo-boards-to-make/)
-- [8 Creative DIY Cloche Jars ...](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
-- [9 Pretty DIY Wreaths You Can Easily Make Yourself ...](https://diy.allwomenstalk.com/pretty-diy-wreaths-you-can-easily-make-yourself/)
-- [8 Easy DIY Home Decorations ...](https://diy.allwomenstalk.com/easy-diy-home-decorations/)
-- [9 Pretty DIY Paper Flowers ...](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
-- [9 Wonderful DIY Winter Wreaths ...](https://diy.allwomenstalk.com/wonderful-diy-winter-wreaths/)
-- [7 DIY Wall Art Tutorials ...](https://diy.allwomenstalk.com/diy-wall-art-tutorials/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [9 Gorgeous DIY Watches to Make](https://jewelry.allwomenstalk.com/gorgeous-diy-watches-to-make/)
+- [15 Chic and Cool DIY Clocks](https://lifestyle.allwomenstalk.com/chic-and-cool-diy-clocks/)
+- [10 Awesome DIY Wallpapers](https://lifestyle.allwomenstalk.com/awesome-diy-wallpapers/)
+- [10 Fun DIY Desk Organizers](https://lifestyle.allwomenstalk.com/fun-diy-desk-organizers/)
+- [10 DIY Memo Boards to Make](https://lifestyle.allwomenstalk.com/diy-memo-boards-to-make/)
+- [8 Creative DIY Cloche Jars](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
+- [9 Pretty DIY Wreaths You Can Easily Make Yourself](https://diy.allwomenstalk.com/pretty-diy-wreaths-you-can-easily-make-yourself/)
+- [8 Easy DIY Home Decorations](https://diy.allwomenstalk.com/easy-diy-home-decorations/)
+- [9 Pretty DIY Paper Flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
+- [9 Wonderful DIY Winter Wreaths](https://diy.allwomenstalk.com/wonderful-diy-winter-wreaths/)
+- [7 DIY Wall Art Tutorials](https://diy.allwomenstalk.com/diy-wall-art-tutorials/)
 
 ## Site Information
 

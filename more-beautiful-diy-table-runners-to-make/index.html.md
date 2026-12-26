@@ -1,12 +1,12 @@
 ---
-title: "11 More Beautiful DIY Table Runners to Make ..."
-description: "Hanky; Bias Tape; Rainbow Felt; Quilted Carrot; Painted Stripes"
+title: "11 More Beautiful DIY Table Runners to Make"
+description: "Continuing our table decor craft ideas, I give you here our 2nd set of DIY Table Runners to make."
 url: "https://diy.allwomenstalk.com/more-beautiful-diy-table-runners-to-make/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 11 More Beautiful DIY Table Runners to Make ...
+# 11 More Beautiful DIY Table Runners to Make
 
 Continuing our [table decor](https://diy.allwomenstalk.com/coffee-table-decor-ideas-that-dont-require-a-home-stylist/) craft ideas, I give you here our 2nd set of DIY Table Runners to make. These **handmade table runners** will be perfect for making your dining area look pretty for the coming holidays. While some of these are holiday or occasion-specific, there are also a few **DIY table runners** here that you can make for any time of the year. Enjoy!
 
@@ -103,17 +103,17 @@ Got other ideas on how to beautify a dinner or buffet table? Share, share!
 ## Related Posts
 
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/cute-diy-cardigans/)
-- [easy halloween wreaths](https://diy.allwomenstalk.com/fabulously-creative-diy-halloween-wreaths/)
-- [use of old cd](https://diy.allwomenstalk.com/amazing-uses-for-old-cds/)
-- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
-- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
 - [centerpieces for fall](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
+- [easy halloween wreaths](https://diy.allwomenstalk.com/fabulously-creative-diy-halloween-wreaths/)
 - [diy outdoor fall garland](https://diy.allwomenstalk.com/stunning-diy-fall-garlands/)
 - [diy sweatshirt ideas](https://diy.allwomenstalk.com/crafty-diy-hoodie-makeovers/)
-- [diy frosted glass window](https://diy.allwomenstalk.com/gorgeous-diy-frosted-glass-projects/)
+- [use of old cd](https://diy.allwomenstalk.com/amazing-uses-for-old-cds/)
+- [hand made crown](https://diy.allwomenstalk.com/totally-cute-diy-crowns/)
 - [diy trophy case](https://diy.allwomenstalk.com/clever-ways-to-upcycle-trophies/)
-- [7 Fabulous Ideas to Dress up Your Dinner Table ...](https://cooking.allwomenstalk.com/7-fabulous-ideas-to-dress-up-your-dinner-table/)
-- [10 Tips for Setting a Lovely Table ...](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
+- [cake bell jar](https://diy.allwomenstalk.com/creative-diy-cloche-jars/)
+- [diy frosted glass window](https://diy.allwomenstalk.com/gorgeous-diy-frosted-glass-projects/)
+- [7 Fabulous Ideas to Dress up Your Dinner Table](https://cooking.allwomenstalk.com/7-fabulous-ideas-to-dress-up-your-dinner-table/)
+- [10 Tips for Setting a Lovely Table](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 
 ## Site Information
 

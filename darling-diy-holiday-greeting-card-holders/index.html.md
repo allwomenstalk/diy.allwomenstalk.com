@@ -1,12 +1,12 @@
 ---
-title: "9 Darling DIY Holiday Greeting Card Holders ..."
-description: "Ribbon; Wood Pallet + Twine Star; Wire Frame; Patchwork Tree; Painted Canvas"
+title: "9 Darling DIY Holiday Greeting Card Holders"
+description: "I'm sure you have received several holiday greeting cards by now. To help you keep your home organized, we have here DIY Holiday Greeting Card Holders."
 url: "https://diy.allwomenstalk.com/darling-diy-holiday-greeting-card-holders/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 9 Darling DIY Holiday Greeting Card Holders ...
+# 9 Darling DIY Holiday Greeting Card Holders
 
 I'm sure you have received several holiday greeting cards by now. To help you keep your home organized, we have here DIY Holiday Greeting Card Holders. Just like many DIYs I like to feature, most of these DIY greeting card holders are fantastic recycling projects. And yes, they're very easy to make, too. Happy crafting!
 
@@ -82,18 +82,18 @@ Top Photo Credit: [weheartit](https://weheartit.com/entry/5559845/via/lisamanuel
 
 ## Related Posts
 
+- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
+- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
 - [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
 - [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
-- [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
-- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [decorating with paper flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
+- [diy booths](https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/)
 - [how to make monster sock puppets](https://diy.allwomenstalk.com/super-adorable-diy-puppets/)
 - [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
-- [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
-- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
-- [diy booths](https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/)
-- [4 DIY Wedding Card Ideas ...](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
-- [6 Ideas for Making Lovely Homemade Cards ...](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
+- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
+- [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
+- [4 DIY Wedding Card Ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
+- [6 Ideas for Making Lovely Homemade Cards](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
 
 ## Site Information
 

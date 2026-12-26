@@ -1,12 +1,12 @@
 ---
-title: "7 Sweet and Lovely DIY Gifts to Make for a Tea Lover ..."
-description: "Tea Bag Holders; Valentine Tea Bags; Tea Wallet; Tea Envelopes; Butterfly Tea Tag"
+title: "7 Sweet and Lovely DIY Gifts to Make for a Tea Lover"
+description: "So you have a tea lover friend and you're thinking of DIY gifts to make for him or her."
 url: "https://diy.allwomenstalk.com/sweet-and-lovely-diy-gifts-to-make-for-a-tea-lover/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-04-10"
 ---
 
-# 7 Sweet and Lovely DIY Gifts to Make for a Tea Lover ...
+# 7 Sweet and Lovely DIY Gifts to Make for a Tea Lover
 
 So you have a tea lover friend and you're thinking of DIY gifts to make for him or her. Your search ends here because we have a list of fantastic gift ideas that you can make for said friend. Not only are these tea lover craft projects easy to make, they will give you sweet and cute handmade items as well. Let's check them out.
 
@@ -68,18 +68,18 @@ Even if the only tea lover you know is yourself, I still recommend some of these
 
 ## Related Posts
 
-- [christmas pinata ideas](https://diy.allwomenstalk.com/unique-and-diy-pinatas-for-your-next-party/)
-- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
-- [mini bar stools](https://diy.allwomenstalk.com/gorgeous-diy-bar-stools/)
 - [wagon ideas](https://diy.allwomenstalk.com/wonderfully-clever-ways-to-repurpose-wagons/)
-- [cheap mardi gras beads by the case](https://lifestyle.allwomenstalk.com/cool-things-to-do-with-your-mardi-gras-beads/)
-- [easy diy floral centerpieces](https://diy.allwomenstalk.com/beautiful-and-easy-diy-floral-centerpieces/)
-- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
 - [handmade baby shoes](https://diy.allwomenstalk.com/insanely-adorable-diy-baby-shoes-you-have-to-make/)
 - [bead lamp shade](https://diy.allwomenstalk.com/diy-lampshades-you-can-make-at-home/)
 - [sharpie mugs](https://diy.allwomenstalk.com/get-your-doodle-on-sharpie-crafts-to-try-today/)
-- [6 Ideas for Making Lovely Homemade Cards ...](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
+- [christmas pinata ideas](https://diy.allwomenstalk.com/unique-and-diy-pinatas-for-your-next-party/)
+- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
+- [easy diy floral centerpieces](https://diy.allwomenstalk.com/beautiful-and-easy-diy-floral-centerpieces/)
+- [cheap mardi gras beads by the case](https://lifestyle.allwomenstalk.com/cool-things-to-do-with-your-mardi-gras-beads/)
+- [mini bar stools](https://diy.allwomenstalk.com/gorgeous-diy-bar-stools/)
+- [6 Ideas for Making Lovely Homemade Cards](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
 
 ## Site Information
 

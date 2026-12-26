@@ -1,12 +1,12 @@
 ---
-title: "Simply Genius DIY Christmas Jar Gifts ..."
-description: "I apologize for the numerous jar crafts I post, but I just cannot get enough of them! I dream of the variations that DIY mason jar gifts can be ... and how…"
+title: "Simply Genius DIY Christmas Jar Gifts"
+description: "I apologize for the numerous jar crafts I post, but I just cannot get enough of them! I dream of the variations that DIY mason jar gifts can be ..."
 url: "https://diy.allwomenstalk.com/simply-genius-diy-christmas-jar-gifts/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-10-19"
 ---
 
-# Simply Genius DIY Christmas Jar Gifts ...
+# Simply Genius DIY Christmas Jar Gifts
 
 I apologize for the numerous jar crafts I post, but I just cannot get enough of them! I dream of the variations that **DIY mason jar gifts** can be ... and how pleased a person might be to receive one! Of course, perfect for Christmas, but also appropriate for year-round gift giving.
 
@@ -23,18 +23,18 @@ I hope you found this review helpful! Merry Christmas and thank you for watching
 
 ## Related Posts
 
-- [fall tree diy](https://diy.allwomenstalk.com/how-to-do-a-fall-tree-diy-decor-in-your-home/)
+- [over the door stocking hanger](https://diy.allwomenstalk.com/festive-floral-christmas-stocking-door-hanger-tutorial/)
+- [rachhloves green juice](https://diy.allwomenstalk.com/unique-diy-gifts-for-christmas-from-the-dollar-store/)
 - [water bottles dollar tree](https://diy.allwomenstalk.com/dollar-store-diy-water-bottle-gifts-that-are-cheap-cute/)
+- [fall tree diy](https://diy.allwomenstalk.com/how-to-do-a-fall-tree-diy-decor-in-your-home/)
+- [koolaid lips](https://beauty.allwomenstalk.com/easy-diy-lip-balm-made-out-of-kool-aid/)
 - [color stylo blinged and brilliant](https://diy.allwomenstalk.com/video-tutorial-to-create-a-lemon-jar-centerpiece/)
 - [diy christmas mugs](https://diy.allwomenstalk.com/diy-christmas-gift-mugs-on-the-cheap/)
 - [whimsical snowman](https://diy.allwomenstalk.com/how-to-make-a-cute-snowman-wreath/)
-- [koolaid lips](https://beauty.allwomenstalk.com/easy-diy-lip-balm-made-out-of-kool-aid/)
-- [rachhloves green juice](https://diy.allwomenstalk.com/unique-diy-gifts-for-christmas-from-the-dollar-store/)
-- [over the door stocking hanger](https://diy.allwomenstalk.com/festive-floral-christmas-stocking-door-hanger-tutorial/)
-- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
 - [diy christmas candy jar ideas](https://diy.allwomenstalk.com/how-to-make-a-festive-christmas-candy-jar/)
-- [10 Delightful DIY Gift Boxes ...](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
-- [9 Cute DIY Gift Jars to Make Your Loved Ones ...](https://diy.allwomenstalk.com/cute-diy-gift-jars-to-make-your-loved-ones/)
+- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
+- [10 Delightful DIY Gift Boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
+- [9 Cute DIY Gift Jars to Make Your Loved Ones](https://diy.allwomenstalk.com/cute-diy-gift-jars-to-make-your-loved-ones/)
 
 ## Site Information
 

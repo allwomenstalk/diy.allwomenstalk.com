@@ -1,12 +1,12 @@
 ---
-title: "7 Simple DIY Wedding Centerpieces ..."
-description: "Photo Bouquet; Fruit Filled Vase; Floating Flora; Ornamental Beauty; Pumpkin Patch"
+title: "7 Simple DIY Wedding Centerpieces"
+description: "Weddings are incredibly expensive; making DIY wedding centerpieces is one of the quickest ways to cut costs."
 url: "https://diy.allwomenstalk.com/simple-diy-wedding-centerpieces/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 7 Simple DIY Wedding Centerpieces ...
+# 7 Simple DIY Wedding Centerpieces
 
 Weddings are incredibly expensive; making DIY wedding centerpieces is one of the quickest ways to cut costs. You may think that renting or buying already put together decor will save you time and be less expensive than buying each individual piece and putting them together yourself, but in most cases that is incorrect. While putting together my DIY wedding centerpieces, I attempted to rent glass vases from a rental company near me. I had 25 tables and the thought of having to buy 25 vases seemed ridiculous and pricey. By chance, my mom and I happened to stop into Hobby Lobby and found that their glass vases were each $1.50 cheaper to buy than it would have been to rent them from the company I had been looking into. If you have help (bridesmaids, friends, family) it takes a surprisingly little amount of time to throw these centerpieces together.
 
@@ -56,18 +56,18 @@ All of these DIY wedding centerpieces are designed to be easy to make and relati
 
 ## Related Posts
 
-- [arrow ideas](https://diy.allwomenstalk.com/super-adorable-arrow-diy-ideas/)
-- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
-- [hula hoop chandelier](https://diy.allwomenstalk.com/clever-ways-to-reuse-hula-hoops/)
-- [awesome iphone cases](https://diy.allwomenstalk.com/cute-diy-iphone-cases/)
-- [old scrabble tiles](https://diy.allwomenstalk.com/creative-ways-to-upcycle-scrabble-tiles/)
-- [diy bib necklace](https://jewelry.allwomenstalk.com/awesome-bib-necklace-tutorials/)
 - [do it yourself drawer organizers](https://diy.allwomenstalk.com/awesome-diy-drawer-organizers/)
-- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
+- [old scrabble tiles](https://diy.allwomenstalk.com/creative-ways-to-upcycle-scrabble-tiles/)
+- [hula hoop chandelier](https://diy.allwomenstalk.com/clever-ways-to-reuse-hula-hoops/)
+- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
+- [awesome iphone cases](https://diy.allwomenstalk.com/cute-diy-iphone-cases/)
 - [ways to use magnets](https://diy.allwomenstalk.com/creative-ways-to-use-magnets/)
+- [arrow ideas](https://diy.allwomenstalk.com/super-adorable-arrow-diy-ideas/)
+- [diy bib necklace](https://jewelry.allwomenstalk.com/awesome-bib-necklace-tutorials/)
+- [wall basket ideas](https://diy.allwomenstalk.com/clever-ways-to-upcycle-baskets/)
 - [valentine animal crafts](https://parenting.allwomenstalk.com/valentine-themed-animal-crafts-for-kids/)
-- [5 Unique Vases for Your Wedding Centerpieces ...](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
-- [4 DIY Wedding Card Ideas ...](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
+- [5 Unique Vases for Your Wedding Centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
+- [4 DIY Wedding Card Ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Here's How to Make Something Fabulous out of the Sea Glass You Collected on Your Beach Vacay ..."
-description: "How to Drill Sea Glass for a Pendant; A Sea Glass Counter Top is Unique; Add an Aqua Sea Glass Bracelet to Your Wardrobe"
+title: "Here's How to Make Something Fabulous out of the Sea Glass You Collected on Your Beach Vacay"
+description: "Beach vacations are all about collecting shells and sea glass. But what to do with it all when you get home?"
 url: "https://diy.allwomenstalk.com/heres-how-to-make-something-fabulous-out-of-the-sea-glass-you-collected-on-your-beach-vacay/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# Here's How to Make Something Fabulous out of the Sea Glass You Collected on Your Beach Vacay ...
+# Here's How to Make Something Fabulous out of the Sea Glass You Collected on Your Beach Vacay
 
 Beach vacations are all about collecting shells and sea glass. But what to do with it all when you get home? Instead of squirrelling it away somewhere to be forgotten, think about making something great with it.These cool crafts let you showcase your finds so you can always remember your vacation with fond memories.
 
@@ -221,18 +221,18 @@ Are you dreaming of making one of these? Where did you collect all your sea glas
 
 ## Related Posts
 
-- [flower wine stoppers](https://diy.allwomenstalk.com/diy-bottle-stoppers-for-all-kinds-of-party-hosts-and-parties/)
-- [memo boards for girls](https://diy.allwomenstalk.com/delightfully-unique-memo-boards-that-you-can-make-for-cheap/)
 - [3d camera perler beads](https://diy.allwomenstalk.com/perler-beads-diy-you-are-going-to-love/)
-- [polka dot face paint](https://diy.allwomenstalk.com/absolutely-adorable-polka-dot-diy-ideas-for-the-home/)
-- [place mat ideas](https://diy.allwomenstalk.com/gorgeous-place-mats-to-diy-for-your-summer-party/)
+- [memo boards for girls](https://diy.allwomenstalk.com/delightfully-unique-memo-boards-that-you-can-make-for-cheap/)
 - [fairy garden names](https://diy.allwomenstalk.com/amazingly-magical-diy-fairy-gardens-you-have-to-make/)
 - [make a tent](https://diy.allwomenstalk.com/adorable-diy-tents-to-make-for-your-kids-this-summer/)
-- [evil eye cover up](https://diy.allwomenstalk.com/cute-and-trendy-evil-eye-design-craft-projects/)
-- [shallow glass bowl](https://diy.allwomenstalk.com/mind-blowing-bowls-you-can-make-yourself/)
+- [place mat ideas](https://diy.allwomenstalk.com/gorgeous-place-mats-to-diy-for-your-summer-party/)
+- [polka dot face paint](https://diy.allwomenstalk.com/absolutely-adorable-polka-dot-diy-ideas-for-the-home/)
 - [adorable home garden ideas](https://diy.allwomenstalk.com/adorable-diy-ideas-to-give-your-garden-a-touch-of-whimsy/)
-- [9 Charming Craft Projects for a Beach Holiday ...](https://lifestyle.allwomenstalk.com/charming-craft-projects-for-a-beach-holiday/)
-- [UpCycle Old Wine Bottles for Creative Home Decor ....](https://diy.allwomenstalk.com/creative-ways-to-reuse-wine-bottles/)
+- [flower wine stoppers](https://diy.allwomenstalk.com/diy-bottle-stoppers-for-all-kinds-of-party-hosts-and-parties/)
+- [shallow glass bowl](https://diy.allwomenstalk.com/mind-blowing-bowls-you-can-make-yourself/)
+- [evil eye cover up](https://diy.allwomenstalk.com/cute-and-trendy-evil-eye-design-craft-projects/)
+- [9 Charming Craft Projects for a Beach Holiday](https://lifestyle.allwomenstalk.com/charming-craft-projects-for-a-beach-holiday/)
+- [UpCycle Old Wine Bottles for Creative Home Decor](https://diy.allwomenstalk.com/creative-ways-to-reuse-wine-bottles/)
 
 ## Site Information
 

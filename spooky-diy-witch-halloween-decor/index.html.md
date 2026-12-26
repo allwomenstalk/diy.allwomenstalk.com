@@ -1,12 +1,12 @@
 ---
-title: "10 Spooky DIY Witch Halloween Decor ..."
-description: "Crash Site; Pumpkin Cauldron; Mantel Silhouettes; Witch Legs; Vellum Lanterns"
+title: "10 Spooky DIY Witch Halloween Decor"
+description: "We continue with our spooky crafts with this list of DIY Witch Halloween Decor."
 url: "https://diy.allwomenstalk.com/spooky-diy-witch-halloween-decor/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 10 Spooky DIY Witch Halloween Decor ...
+# 10 Spooky DIY Witch Halloween Decor
 
 We continue with our spooky crafts with this list of DIY Witch Halloween Decor. While I enjoyed the crow-inspired DIYs I wrote about a few days ago, I have to admit that these **witch-themed Halloween crafts** have truly stolen my heart. They are the perfect blend of whimsical, hilarious, and scary. Of course, I also love these **DIY witch Halloween crafts** because they have stories to tell.
 
@@ -92,18 +92,18 @@ Ready for some witchy Halloween fun? Give some of these **witch-inspired Hallowe
 
 ## Related Posts
 
+- [diy halloween decorations ghost](https://diy.allwomenstalk.com/cute-and-creepy-diy-ghost-halloween-decor/)
+- [scary cleopatra makeup](https://beauty.allwomenstalk.com/hauntingly-good-halloween-makeup-tutorials/)
+- [what is the most popular halloween costume](https://parenting.allwomenstalk.com/perfectly-classic-halloween-costumes-for-kids/)
+- [diy halloween mask](https://diy.allwomenstalk.com/diy-halloween-masks-to-make/)
 - [printable halloween treat boxes](https://diy.allwomenstalk.com/delightful-diy-halloween-treat-boxes-and-wrappers/)
 - [positively glittered](https://diy.allwomenstalk.com/wonderful-glittered-halloween-crafts/)
-- [tinker bell inspired outfit](https://fashion.allwomenstalk.com/disney-inspired-outfits/)
-- [diy halloween mask](https://diy.allwomenstalk.com/diy-halloween-masks-to-make/)
-- [what is the most popular halloween costume](https://parenting.allwomenstalk.com/perfectly-classic-halloween-costumes-for-kids/)
-- [diy headgear](https://diy.allwomenstalk.com/diy-halloween-headpieces-to-make/)
-- [scary cleopatra makeup](https://beauty.allwomenstalk.com/hauntingly-good-halloween-makeup-tutorials/)
-- [diy halloween decorations ghost](https://diy.allwomenstalk.com/cute-and-creepy-diy-ghost-halloween-decor/)
-- [funny hat ideas to make](https://diy.allwomenstalk.com/cute-and-creative-diy-party-hats/)
 - [diy outdoor tombstones](https://diy.allwomenstalk.com/awesome-diy-tombstones-for-halloween/)
-- [9 Great Halloween Decorations ...](https://allwomenstalk.com/9-great-halloween-decorations/)
-- [7 Cool Ideas for Pumpkin Decorating This Halloween...](https://allwomenstalk.com/7-cool-ideas-for-pumpkins-this-halloween/)
+- [diy headgear](https://diy.allwomenstalk.com/diy-halloween-headpieces-to-make/)
+- [tinker bell inspired outfit](https://fashion.allwomenstalk.com/disney-inspired-outfits/)
+- [funny hat ideas to make](https://diy.allwomenstalk.com/cute-and-creative-diy-party-hats/)
+- [9 Great Halloween Decorations](https://allwomenstalk.com/9-great-halloween-decorations/)
+- [7 Cool Ideas for Pumpkin Decorating This Halloween](https://allwomenstalk.com/7-cool-ideas-for-pumpkins-this-halloween/)
 
 ## Site Information
 

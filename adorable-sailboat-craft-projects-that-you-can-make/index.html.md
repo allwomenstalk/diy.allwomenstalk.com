@@ -1,12 +1,12 @@
 ---
-title: "7 Adorable Sailboat Craft Projects That You Can Make ..."
-description: "Twig & Branch; Paper Boat Decorations; Cork Sailboats; String Sailboat; Raft Style"
+title: "7 Adorable Sailboat Craft Projects That You Can Make"
+description: "It may still be the middle of winter where you are but it's never too early to think of warm weather DIYs, such as sailboat-themed craft projects."
 url: "https://diy.allwomenstalk.com/adorable-sailboat-craft-projects-that-you-can-make/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-29"
 ---
 
-# 7 Adorable Sailboat Craft Projects That You Can Make ...
+# 7 Adorable Sailboat Craft Projects That You Can Make
 
 It may still be the middle of winter where you are but it's never too early to think of warm weather DIYs, such as sailboat-themed craft projects. We have here a list of said sailboat projects for toys and home décor. They will not teach you how to make an actual sea vessel, sure, but they are not lacking in terms of cuteness. And when it comes to DIY, sometimes, cute goes a long way. Especially when it feels like that summer is still a lifetime away.
 
@@ -70,18 +70,18 @@ Give your home that rustic beach cottage vibe by doing one of the DIY sailboat p
 
 ## Related Posts
 
-- [sassy license plate ideas](https://diy.allwomenstalk.com/if-you-like-it-put-a-monogram-on-it-awesome-ideas/)
 - [diy birds nest craft](https://diy.allwomenstalk.com/absolutely-adorable-birds-nest-craft-projects-you-have-to-make/)
-- [vintage kitchen bookends](https://diy.allwomenstalk.com/stand-up-straight-brilliant-diy-bookends/)
 - [easter blook](https://diy.allwomenstalk.com/dozens-of-easter-eggs-and-not-a-bit-of-chocolate-in-sight/)
-- [unicorn art projects](https://diy.allwomenstalk.com/unicorn-themed-crafts-to-make-your-life-colorful-and-happy/)
 - [diy fleece dog toys](https://diy.allwomenstalk.com/easy-and-cheap-toys-to-make-for-your-dogs/)
 - [build your own headboard](https://diy.allwomenstalk.com/dreamy-diy-headboards-you-can-make-by-bedtime/)
+- [unicorn art projects](https://diy.allwomenstalk.com/unicorn-themed-crafts-to-make-your-life-colorful-and-happy/)
 - [plain wooden bangles](https://diy.allwomenstalk.com/simply-amazing-ways-to-give-wooden-bangles-a-crafty-makeover/)
+- [vintage kitchen bookends](https://diy.allwomenstalk.com/stand-up-straight-brilliant-diy-bookends/)
 - [eiffel tower ideas](https://diy.allwomenstalk.com/eiffel-tower-craft-projects-to-make-for-your-home/)
 - [old door corner shelf](https://diy.allwomenstalk.com/shelfies-the-best-diy-shelves/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [sassy license plate ideas](https://diy.allwomenstalk.com/if-you-like-it-put-a-monogram-on-it-awesome-ideas/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
 
 ## Site Information
 

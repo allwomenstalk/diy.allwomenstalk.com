@@ -1,12 +1,12 @@
 ---
-title: "Fun DIYs to Bring Color to Your Life ..."
-description: "DIY Floral Macarons; Fruit Necklaces; Confetti-Pattern Plates; Glam Camera Strap; Injectable Donut Holes"
+title: "Fun DIYs to Bring Color to Your Life"
+description: "Since September 2011, Houstonian Ashley Rose has been giving me major life envy, so I'm thrilled that she's shared exactly how she's made all of her…"
 url: "https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-10-01"
 ---
 
-# Fun DIYs to Bring Color to Your Life ...
+# Fun DIYs to Bring Color to Your Life
 
 Since September 2011, Houstonian Ashley Rose has been giving me major life envy, so I'm thrilled that she's shared exactly how she's made all of her ultra-gorgeous, bright and colorful DIY projects... so I can have a tiny bit of her style, and you can too! Here are a few of my all-time fave Sugar & Cloth DIY projects.
 
@@ -226,18 +226,18 @@ To see more Sugar & Cloth DIY projects, follow @sugarandcloth on Instagram.
 
 ## Related Posts
 
-- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
-- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
-- [hobbies.for.women](https://diy.allwomenstalk.com/empowering-hobbies-for-women/)
 - [marni grinch sweater](https://diy.allwomenstalk.com/diy-your-own-chic-holiday-sweater/)
-- [grace tkor](https://diy.allwomenstalk.com/christmas-diy/)
-- [wiltshire egg timer](https://lifestyle.allwomenstalk.com/matryoshka-kitchenware-items/)
+- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
+- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
 - [failed highlights hair](https://hair.allwomenstalk.com/fab-diy-fixes-for-when-your-dye-job-goes-awry/)
-- [hamper pamper](https://diy.allwomenstalk.com/how-to-make-a-diy-pamper-hamper/)
-- [simple to make christmas cards](https://diy.allwomenstalk.com/simple-diy-christmas-cards-that-are-cheap-and-personal/)
 - [adult rosie the riveter halloween costume](https://diy.allwomenstalk.com/cute-halloween-costumes-that-are-easy-to-put-together/)
-- [5 Great DIY Projects to Bring Spring to Your Home ...](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
-- [10 Cool DIY Dip Dye Craft Projects ...](https://diy.allwomenstalk.com/cool-diy-dip-dye-craft-projects/)
+- [simple to make christmas cards](https://diy.allwomenstalk.com/simple-diy-christmas-cards-that-are-cheap-and-personal/)
+- [grace tkor](https://diy.allwomenstalk.com/christmas-diy/)
+- [hobbies.for.women](https://diy.allwomenstalk.com/empowering-hobbies-for-women/)
+- [wiltshire egg timer](https://lifestyle.allwomenstalk.com/matryoshka-kitchenware-items/)
+- [hamper pamper](https://diy.allwomenstalk.com/how-to-make-a-diy-pamper-hamper/)
+- [5 Great DIY Projects to Bring Spring to Your Home](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
+- [10 Cool DIY Dip Dye Craft Projects](https://diy.allwomenstalk.com/cool-diy-dip-dye-craft-projects/)
 
 ## Site Information
 

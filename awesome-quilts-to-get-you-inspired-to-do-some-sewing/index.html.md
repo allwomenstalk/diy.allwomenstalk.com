@@ -1,12 +1,12 @@
 ---
-title: "54 Awesome Quilts to Get You Inspired to do Some Sewing ..."
-description: "Quilted Monsters; Fancy Stars; Puffy Quilt; Rows of Bricks; Black and White"
+title: "54 Awesome Quilts to Get You Inspired to do Some Sewing"
+description: "I am part way into my first foray into sewing quilts and I am here to tell you that it isn't all that hard."
 url: "https://diy.allwomenstalk.com/awesome-quilts-to-get-you-inspired-to-do-some-sewing/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 54 Awesome Quilts to Get You Inspired to do Some Sewing ...
+# 54 Awesome Quilts to Get You Inspired to do Some Sewing
 
 I am part way into my first foray into sewing quilts and I am here to tell you that it isn't all that hard. Once you get the rhythm of cutting squares you'll be ready to assemble a pattern to make anyone happy. Of course, I'm a beginner, but the quilts on this list inspire me to work toward something super fancy and awe-inspiring. If you are a quilter, you will love these beautiful blankets too.
 
@@ -384,16 +384,16 @@ Are you a quilter? Does this list make you want to be one? What is your favorite
 
 - [uses for ice cube trays](https://food.allwomenstalk.com/brilliant-uses-for-an-ice-cube-tray/)
 - [feather crafts ideas](https://diy.allwomenstalk.com/fantastic-feather-inspired-crafts-for-your-next-crafting-session/)
-- [buttons for christmas crafts](https://diy.allwomenstalk.com/crafts-using-buttons-everyone-can-do/)
-- [pretty afghans](https://diy.allwomenstalk.com/beautiful-afghans-to-inspire-your-next-project/)
-- [pom pom crafts ideas](https://diy.allwomenstalk.com/playful-pom-pom-crafts-for-kids-and-adults/)
-- [sanrio dog bed](https://diy.allwomenstalk.com/diy-pet-beds-for-your-furry-friends/)
-- [sidewalk painting ideas](https://lifestyle.allwomenstalk.com/stunning-examples-of-3d-chalk-drawings/)
 - [cloud backdrop diy](https://diy.allwomenstalk.com/diy-cloud-projects-for-rainy-days/)
 - [monkey crochet pattern](https://diy.allwomenstalk.com/sock-monkey-projects-to-raise-a-smile-or-two/)
+- [sidewalk painting ideas](https://lifestyle.allwomenstalk.com/stunning-examples-of-3d-chalk-drawings/)
+- [sanrio dog bed](https://diy.allwomenstalk.com/diy-pet-beds-for-your-furry-friends/)
+- [buttons for christmas crafts](https://diy.allwomenstalk.com/crafts-using-buttons-everyone-can-do/)
+- [pom pom crafts ideas](https://diy.allwomenstalk.com/playful-pom-pom-crafts-for-kids-and-adults/)
 - [handmade mobiles](https://diy.allwomenstalk.com/diy-mobile-projects-for-nimble-fingers/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Easy Sewing Projects for Beginners ...](https://allwomenstalk.com/5-easy-sewing-projects-for-beginners/)
+- [pretty afghans](https://diy.allwomenstalk.com/beautiful-afghans-to-inspire-your-next-project/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Easy Sewing Projects for Beginners](https://allwomenstalk.com/5-easy-sewing-projects-for-beginners/)
 
 ## Site Information
 

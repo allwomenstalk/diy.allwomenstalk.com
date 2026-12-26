@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Place Mats to DIY for Your Summer Party ..."
-description: "Use Floral Fabric; Paint a Pinwheel Pattern; Dye a Bamboo Placemats; Quilt a Circular Placemat; Stamp Some Cork Tlies"
+title: "7 Gorgeous Place Mats to DIY for Your Summer Party"
+description: "Planning to host a party this summer? We all know that every component of your table must be perfect."
 url: "https://diy.allwomenstalk.com/gorgeous-place-mats-to-diy-for-your-summer-party/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-30"
 ---
 
-# 7 Gorgeous Place Mats to DIY for Your Summer Party ...
+# 7 Gorgeous Place Mats to DIY for Your Summer Party
 
 Planning to host a party this summer? We all know that every component of your table must be perfect. This means that you have to DIY new place mats for the gathering. We have here 7 ideas that are sure to make your get-together perfect. From simple sewing projects to some that will require painting, the following DIY place mats will help you earn that Best Hostess Award you've been coveting.
 
@@ -70,18 +70,18 @@ You're on your way to becoming Best Hostess in your neighborhood once you make t
 
 ## Related Posts
 
+- [polka dot face paint](https://diy.allwomenstalk.com/absolutely-adorable-polka-dot-diy-ideas-for-the-home/)
+- [adorable home garden ideas](https://diy.allwomenstalk.com/adorable-diy-ideas-to-give-your-garden-a-touch-of-whimsy/)
+- [flower wine stoppers](https://diy.allwomenstalk.com/diy-bottle-stoppers-for-all-kinds-of-party-hosts-and-parties/)
+- [shallow glass bowl](https://diy.allwomenstalk.com/mind-blowing-bowls-you-can-make-yourself/)
 - [evil eye cover up](https://diy.allwomenstalk.com/cute-and-trendy-evil-eye-design-craft-projects/)
 - [mid century modern hairpin legs](https://diy.allwomenstalk.com/gorgeous-mid-century-modern-style-furniture-you-can-make-using-hairpin-legs/)
-- [polka dot face paint](https://diy.allwomenstalk.com/absolutely-adorable-polka-dot-diy-ideas-for-the-home/)
-- [diy feather crafts](https://diy.allwomenstalk.com/create-something-whimsical-and-bohemian-with-one-of-these-diy-feather-crafts/)
-- [how to make concrete table top](https://diy.allwomenstalk.com/beautifully-clever-concrete-furniture-that-you-can-make/)
-- [flower wine stoppers](https://diy.allwomenstalk.com/diy-bottle-stoppers-for-all-kinds-of-party-hosts-and-parties/)
-- [adorable home garden ideas](https://diy.allwomenstalk.com/adorable-diy-ideas-to-give-your-garden-a-touch-of-whimsy/)
-- [coolest crafts](https://diy.allwomenstalk.com/of-the-best-pinterest-crafts-youve-ever-seen/)
 - [jar minion](https://diy.allwomenstalk.com/turn-up-the-cute-factor-in-your-kids-room-with-these-fun-minion-diy-projects/)
-- [shallow glass bowl](https://diy.allwomenstalk.com/mind-blowing-bowls-you-can-make-yourself/)
-- [7 Beautifully Charming DIY Wedding Centerpieces .....](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
-- [7 Gorgeous Holiday Table Runners ...](https://allwomenstalk.com/7-gorgeous-holiday-table-runners/)
+- [how to make concrete table top](https://diy.allwomenstalk.com/beautifully-clever-concrete-furniture-that-you-can-make/)
+- [coolest crafts](https://diy.allwomenstalk.com/of-the-best-pinterest-crafts-youve-ever-seen/)
+- [diy feather crafts](https://diy.allwomenstalk.com/create-something-whimsical-and-bohemian-with-one-of-these-diy-feather-crafts/)
+- [7 Beautifully Charming DIY Wedding Centerpieces](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
+- [7 Gorgeous Holiday Table Runners](https://allwomenstalk.com/7-gorgeous-holiday-table-runners/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "21 DIY Gifts to Give out during the Holidays ..."
-description: "Felt Fox Ornament; Paper Poinsettias; Cocktail Napkin Poinsettia; Ombre Trees; 3D Spiral Snowflakes"
+title: "21 DIY Gifts to Give out during the Holidays"
+description: "If you're all about hand-crafting your holiday gifts, have I got some ideas for you, straight from the Pinterest of DIY genius Lia Griffith."
 url: "https://diy.allwomenstalk.com/diy-gifts-to-give-out-during-the-holidays/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2015-12-01"
 ---
 
-# 21 DIY Gifts to Give out during the Holidays ...
+# 21 DIY Gifts to Give out during the Holidays
 
 If you're all about hand-crafting your holiday gifts, have I got some ideas for you, straight from the Pinterest of DIY genius Lia Griffith. Which ones will you make and give? Let's have a look!
 
@@ -138,18 +138,18 @@ Not into feathers? Make this garland instead!
 
 ## Related Posts
 
-- [something playful gift ideas](https://lifestyle.allwomenstalk.com/gifts-for-the-playful-people-in-your-life/)
-- [gift for practical person](https://lifestyle.allwomenstalk.com/stellar-gift-ideas-for-the-practical-person-in-your-life/)
-- [the christmas song](https://music.allwomenstalk.com/christmas-songs-that-have-true-mistletoe-potential/)
-- [teroforma whisky stones](https://lifestyle.allwomenstalk.com/save-your-christmas-budget-with-these-fabulous-gifts-under-20/)
 - [step by step wrapping a gift](https://diy.allwomenstalk.com/a-step-by-step-guide-to-gorgeous-gift-wrapping/)
-- [sweetest holiday](https://lifestyle.allwomenstalk.com/the-sweetest-things-about-the-holiday-season/)
-- [jack black thickening shampoo](https://hair.allwomenstalk.com/gifts-for-guys-who-love-their-hair/)
-- [green thumb and the color blue pizza](https://gardening.allwomenstalk.com/the-complete-gift-list-for-girls-with-green-thumbs/)
 - [creative photo ideas for gifts](https://lifestyle.allwomenstalk.com/personalized-photo-gifts-to-stick-in-someones-stocking/)
+- [green thumb and the color blue pizza](https://gardening.allwomenstalk.com/the-complete-gift-list-for-girls-with-green-thumbs/)
+- [jack black thickening shampoo](https://hair.allwomenstalk.com/gifts-for-guys-who-love-their-hair/)
+- [the christmas song](https://music.allwomenstalk.com/christmas-songs-that-have-true-mistletoe-potential/)
+- [gift for practical person](https://lifestyle.allwomenstalk.com/stellar-gift-ideas-for-the-practical-person-in-your-life/)
+- [something playful gift ideas](https://lifestyle.allwomenstalk.com/gifts-for-the-playful-people-in-your-life/)
+- [teroforma whisky stones](https://lifestyle.allwomenstalk.com/save-your-christmas-budget-with-these-fabulous-gifts-under-20/)
+- [sweetest holiday](https://lifestyle.allwomenstalk.com/the-sweetest-things-about-the-holiday-season/)
 - [once in a lifetime experience gifts](https://love.allwomenstalk.com/once-in-a-lifetime-experiences-to-buy-for-your-boyfriend-this-holiday-season/)
-- [15 Homemade Gift Ideas They'll Love ...](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
-- [13 Tips on Finding the Perfect Christmas Gift ...](https://allwomenstalk.com/8-tips-on-finding-the-perfect-christmas-gift/)
+- [15 Homemade Gift Ideas They'll Love](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
+- [13 Tips on Finding the Perfect Christmas Gift](https://allwomenstalk.com/8-tips-on-finding-the-perfect-christmas-gift/)
 
 ## Site Information
 

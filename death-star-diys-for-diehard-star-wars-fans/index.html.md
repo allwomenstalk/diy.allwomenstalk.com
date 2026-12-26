@@ -1,12 +1,12 @@
 ---
-title: "Death Star DIYs for Diehard Star Wars Fans ..."
-description: "Concrete Death Star Planters and Candle Mold; Death Star Paper Lantern; Death Star LED Art; Death Star Disco Ball; Death Star Ring"
+title: "Death Star DIYs for Diehard Star Wars Fans"
+description: "The Force Awakens has been shown the world all over and we have seen the damage that the Starkiller Base can do."
 url: "https://diy.allwomenstalk.com/death-star-diys-for-diehard-star-wars-fans/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# Death Star DIYs for Diehard Star Wars Fans ...
+# Death Star DIYs for Diehard Star Wars Fans
 
 The Force Awakens has been shown the world all over and we have seen the damage that the Starkiller Base can do. The Death Star, however, will always have our heart. And because of that, we are always on the lookout for crafty Death Star DIY projects. The following are some of the best we've found.
 
@@ -62,18 +62,18 @@ Although you will be crafting the Empire's good-for-nothing space station, we le
 
 ## Related Posts
 
-- [knick-knacks](https://lifestyle.allwomenstalk.com/cute-knick-knacks-that-double-as-conversation-starters/)
-- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
-- [coffee filter peonies](https://diy.allwomenstalk.com/diy-peony-projects-for-women-who-love-floral/)
 - [bracelet for boyfriend diy](https://jewelry.allwomenstalk.com/create-these-diy-bracelets-asap/)
-- [diy birdhouse](https://diy.allwomenstalk.com/diy-birdhouses-thatll-attract-feathered-friends/)
 - [russian doll painting ideas](https://diy.allwomenstalk.com/nesting-doll-diy-projects-to-keep-you-occupied/)
-- [diy plush](https://diy.allwomenstalk.com/simple-plushies-you-can-start-making-today/)
-- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
-- [pillows dollar general](https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/)
 - [decorate for easter](https://diy.allwomenstalk.com/different-ways-to-decorate-your-easter-eggs/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Easy DIY Projects for Teens ...](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
+- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
+- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
+- [knick-knacks](https://lifestyle.allwomenstalk.com/cute-knick-knacks-that-double-as-conversation-starters/)
+- [diy birdhouse](https://diy.allwomenstalk.com/diy-birdhouses-thatll-attract-feathered-friends/)
+- [diy plush](https://diy.allwomenstalk.com/simple-plushies-you-can-start-making-today/)
+- [coffee filter peonies](https://diy.allwomenstalk.com/diy-peony-projects-for-women-who-love-floral/)
+- [pillows dollar general](https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Easy DIY Projects for Teens](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
 
 ## Site Information
 

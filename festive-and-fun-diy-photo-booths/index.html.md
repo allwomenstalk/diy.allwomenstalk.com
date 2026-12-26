@@ -1,12 +1,12 @@
 ---
-title: "9 Festive and Fun DIY Photo Booths ..."
-description: "Holiday; Owl; Yellow Bench; Foam Core; Glittery"
+title: "9 Festive and Fun DIY Photo Booths"
+description: "If you're planning an NYE party, you need to have a DIY Photo Booth. Yes, it has to be DIY."
 url: "https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 9 Festive and Fun DIY Photo Booths ...
+# 9 Festive and Fun DIY Photo Booths
 
 If you're planning an NYE party, you need to have a DIY Photo Booth. Yes, it has to be DIY. Now don't worry if you have no idea where to start about making a** DIY photo booth**, we have here 9 fun ideas. Some of these **DIY photo booth** ideas include making the backdrop. Others, however, are for making the fun and cute props. Let's get crafting!
 
@@ -86,18 +86,18 @@ Feeling less stressed about your NYE party now? I hope we were able to help via 
 
 ## Related Posts
 
-- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
-- [www.katescreativespace.com+](https://diy.allwomenstalk.com/christmas-diy-projects-that-will-have-you-singing-deck-the-halls/)
-- [holiday garlands](https://diy.allwomenstalk.com/beautiful-diy-holiday-garlands/)
-- [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
-- [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
-- [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
-- [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
-- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
-- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
 - [how to make monster sock puppets](https://diy.allwomenstalk.com/super-adorable-diy-puppets/)
-- [10 Great Photo Display Ideas ...](https://allwomenstalk.com/10-great-photo-display-ideas/)
-- [9 Great Halloween Decorations ...](https://allwomenstalk.com/9-great-halloween-decorations/)
+- [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
+- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
+- [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
+- [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
+- [holiday garlands](https://diy.allwomenstalk.com/beautiful-diy-holiday-garlands/)
+- [www.katescreativespace.com+](https://diy.allwomenstalk.com/christmas-diy-projects-that-will-have-you-singing-deck-the-halls/)
+- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
+- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
+- [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
+- [10 Great Photo Display Ideas](https://allwomenstalk.com/10-great-photo-display-ideas/)
+- [9 Great Halloween Decorations](https://allwomenstalk.com/9-great-halloween-decorations/)
 
 ## Site Information
 

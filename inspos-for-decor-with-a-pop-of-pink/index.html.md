@@ -1,12 +1,12 @@
 ---
-title: "49 Decor Inspos for Pops of Pink without Being Overwhelming ..."
-description: "Offset Grey with Soft Candy Pinks; Use a Pop of Pink on a White Palette; Hot Pink with Black and White is a Stunner"
+title: "49 Decor Inspos for Pops of Pink without Being Overwhelming"
+description: "Raspberry ... candy ..."
 url: "https://diy.allwomenstalk.com/inspos-for-decor-with-a-pop-of-pink/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-11-06"
 ---
 
-# 49 Decor Inspos for Pops of Pink without Being Overwhelming ...
+# 49 Decor Inspos for Pops of Pink without Being Overwhelming
 
 Raspberry ... candy ... bubble gum ... baby ... Barbie ... magenta ... soft ... rose ... so many shades of pink and we love them all. However, overdo pink in your decor and your room can end up looking like you've spilt a giant bottle of Pepto-Bismol. Sometimes less is more. Here's how to imbue the hue of pink:
 
@@ -218,8 +218,8 @@ Raspberry ... candy ... bubble gum ... baby ... Barbie ... magenta ... soft ... 
 - [modeled with love movie](https://movies.allwomenstalk.com/model-your-house-after-these-famous-movie-homes/)
 - [diy fixer upper](https://diy.allwomenstalk.com/how-to-decorate-your-house-like-fixer-upper/)
 - [dcor e gift](https://diy.allwomenstalk.com/how-can-you-get-chic-home-decor-for-a-fraction-of-the-price/)
-- [8 Pretty Pink Nail Polishes ...](https://nails.allwomenstalk.com/pretty-pink-nail-polishes/)
-- [10 Pretty Pink Pinterest DIYs ...](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
+- [8 Pretty Pink Nail Polishes](https://nails.allwomenstalk.com/pretty-pink-nail-polishes/)
+- [10 Pretty Pink Pinterest DIYs](https://diy.allwomenstalk.com/pretty-pink-pinterest-diys/)
 
 ## Site Information
 

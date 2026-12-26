@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Ideas for a DIY Sharpie Mug ..."
-description: "Mr. & Mrs. Sharpie Mug; State or Country Sharpie Mug; Character Sharpie Mug; Animal Sharpie Mug; Baby Announcement Sharpie Mug"
+title: "7 Fun Ideas for a DIY Sharpie Mug"
+description: "I have seen these DIY sharpie mugs all over Pinterest and I can’t wait to purchase some white mugs this weekend to get started on some of these fun ideas!"
 url: "https://diy.allwomenstalk.com/fun-ideas-for-a-diy-sharpie-mug/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 7 Fun Ideas for a DIY Sharpie Mug ...
+# 7 Fun Ideas for a DIY Sharpie Mug
 
 I have seen these DIY sharpie mugs all over Pinterest and I can’t wait to purchase some white mugs this weekend to get started on some of these fun ideas! They make great gifts for any holiday. When you're in need of something last minute, is the DIY project you want to try! From quirky and cute, to sweet and romantic, you can make one for yourself, a significant other, your kids, or even your boss! Check out these DIY sharpie mug ideas and share with us the one you love most!
 
@@ -52,18 +52,18 @@ Have you tried this Pinterest trend yet? What would your DIY sharpie mug have on
 
 ## Related Posts
 
-- [nrg arena tickets](https://diy.allwomenstalk.com/cute-ways-to-display-old-concert-tickets/)
-- [sting art slab](https://diy.allwomenstalk.com/cool-state-art-diy-projects-to-try/)
-- [adorable mugs](https://lifestyle.allwomenstalk.com/cute-mugs-to-make-your-monday-morning-happy/)
-- [beautiful art ideas](https://diy.allwomenstalk.com/beautiful-diy-pallet-wall-art-ideas/)
 - [olaf styrofoam](https://diy.allwomenstalk.com/adorable-and-funny-olaf-diy-projects-for-a-frozen-inspired-party/)
-- [easter wreaths to make](https://diy.allwomenstalk.com/gorgeous-easter-wreaths-to-diy-for-your-door-this-spring/)
+- [beautiful art ideas](https://diy.allwomenstalk.com/beautiful-diy-pallet-wall-art-ideas/)
 - [diy animal headband](https://diy.allwomenstalk.com/fun-and-fashionable-diy-animal-ears-that-you-should-make/)
-- [diy table for beginners](https://diy.allwomenstalk.com/wonderful-beginners-woodworking-projects-by-ana-white/)
 - [craft fishing](https://diy.allwomenstalk.com/fishing-and-fish-themed-craft-projects-for-the-home-and-for-your-kids/)
+- [diy table for beginners](https://diy.allwomenstalk.com/wonderful-beginners-woodworking-projects-by-ana-white/)
 - [craft articles](https://diy.allwomenstalk.com/out-of-this-world-solar-system-craft-projects/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [sting art slab](https://diy.allwomenstalk.com/cool-state-art-diy-projects-to-try/)
+- [nrg arena tickets](https://diy.allwomenstalk.com/cute-ways-to-display-old-concert-tickets/)
+- [adorable mugs](https://lifestyle.allwomenstalk.com/cute-mugs-to-make-your-monday-morning-happy/)
+- [easter wreaths to make](https://diy.allwomenstalk.com/gorgeous-easter-wreaths-to-diy-for-your-door-this-spring/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 
 ## Site Information
 

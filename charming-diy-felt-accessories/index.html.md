@@ -1,12 +1,12 @@
 ---
-title: "8 Charming DIY Felt Accessories ..."
-description: "Felt Beads; Poppy Bracelet; 3D Balls; Mod Triangles; Fuchsia Leaves"
+title: "8 Charming DIY Felt Accessories"
+description: "I love handmade jewelry and when it comes to DIY felt accessories, I find it very hard to say no."
 url: "https://diy.allwomenstalk.com/charming-diy-felt-accessories/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 8 Charming DIY Felt Accessories ...
+# 8 Charming DIY Felt Accessories
 
 I love handmade jewelry and when it comes to DIY felt accessories, I find it very hard to say no. All the handmade felt jewelry here has been included in my to-make list; the pieces are THAT adorable. So join me in this quest to make cute and charming DIY felt accessories. Let's craft with felt!
 
@@ -64,18 +64,18 @@ Do you feel like crafting with fabulous felt now? I know I do! I think I shall b
 
 ## Related Posts
 
-- [decorate tape](https://lifestyle.allwomenstalk.com/creative-ways-to-decorate-with-washi-tape/)
-- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
-- [what to do with water bottles](https://diy.allwomenstalk.com/things-to-do-with-empty-water-bottles/)
-- [how to make a cupcake stand from dollar tree](https://diy.allwomenstalk.com/dollar-store-crafts/)
-- [diy bathroom organizers](https://diy.allwomenstalk.com/diy-bathroom-organizers/)
-- [jean jacket with lace](https://diy.allwomenstalk.com/cute-lace-and-denim-diy-projects/)
-- [wood ball floor lamp](https://diy.allwomenstalk.com/beautifully-unique-diy-floor-lamps/)
-- [wooden phone stand ideas](https://diy.allwomenstalk.com/diy-phone-stands-and-docks-that-are-amazingly-clever/)
 - [summer wreaths for front door diy](https://diy.allwomenstalk.com/delightfully-beautiful-diy-summer-wreaths/)
+- [wood ball floor lamp](https://diy.allwomenstalk.com/beautifully-unique-diy-floor-lamps/)
+- [how to make a cupcake stand from dollar tree](https://diy.allwomenstalk.com/dollar-store-crafts/)
+- [jean jacket with lace](https://diy.allwomenstalk.com/cute-lace-and-denim-diy-projects/)
 - [craft projects easy](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
-- [8 Crochet Detail Accessories ...](https://allwomenstalk.com/8-crochet-detail-accessories/)
-- [7 Tutorials on Making Your Own, Super Stylish DIY ...](https://fashion.allwomenstalk.com/tutorials-on-making-your-own-super-stylish-diy-accessories/)
+- [homemade earring ideas](https://diy.allwomenstalk.com/fabulous-diy-hoop-earrings-to-make/)
+- [decorate tape](https://lifestyle.allwomenstalk.com/creative-ways-to-decorate-with-washi-tape/)
+- [diy bathroom organizers](https://diy.allwomenstalk.com/diy-bathroom-organizers/)
+- [wooden phone stand ideas](https://diy.allwomenstalk.com/diy-phone-stands-and-docks-that-are-amazingly-clever/)
+- [what to do with water bottles](https://diy.allwomenstalk.com/things-to-do-with-empty-water-bottles/)
+- [8 Crochet Detail Accessories](https://allwomenstalk.com/8-crochet-detail-accessories/)
+- [7 Tutorials on Making Your Own, Super Stylish DIY Accessories](https://fashion.allwomenstalk.com/tutorials-on-making-your-own-super-stylish-diy-accessories/)
 
 ## Site Information
 

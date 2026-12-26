@@ -1,12 +1,12 @@
 ---
-title: "43 Felt Crafts for All Sorts of Fun Things ..."
-description: "Tic Tac Toe; Christmas Ornaments; Felt Purse; Felt Christmas Tree; Mr. Potato Head Felt Board"
+title: "43 Felt Crafts for All Sorts of Fun Things"
+description: "Felt crafts have been around for centuries. Felt is a great material to work with."
 url: "https://diy.allwomenstalk.com/felt-crafts-for-all-sorts-of-fun-things/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-01"
 ---
 
-# 43 Felt Crafts for All Sorts of Fun Things ...
+# 43 Felt Crafts for All Sorts of Fun Things
 
 Felt crafts have been around for centuries. Felt is a great material to work with. It's stiff enough to hold shape, yet pliable and flexible to work with. There's lots of ways to use felt as you'll see with this selection of fun felt crafts.
 
@@ -348,15 +348,15 @@ So, are you tempted to try your hand at any of these felt crafts?
 - [fall crafts teens](https://diy.allwomenstalk.com/seasonal-fall-crafts-to-share-with-kids-of-many-ages/)
 - [36 wreaths](https://diy.allwomenstalk.com/outstanding-fall-wreaths-you-can-make-yourself/)
 - [unique trinket box](https://diy.allwomenstalk.com/diy-trinket-boxes-to-keep-your-bling-organized/)
-- [create your own bunting online free](https://diy.allwomenstalk.com/diy-banners-and-buntings-for-all-occasions/)
 - [diy fall candles](https://diy.allwomenstalk.com/easy-to-make-fall-candles-for-your-home/)
-- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
-- [crayon art projects](https://diy.allwomenstalk.com/vibrant-examples-of-crayon-art/)
 - [how to make flowers out of ribbon](https://diy.allwomenstalk.com/ribbon-crafts-from-lengths-and-scraps/)
 - [old wine bottle ideas](https://diy.allwomenstalk.com/creative-ways-to-reuse-wine-bottles/)
 - [coin purse craft](https://diy.allwomenstalk.com/diy-coin-purses-that-make-a-fun-project-anytime/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [crayon art projects](https://diy.allwomenstalk.com/vibrant-examples-of-crayon-art/)
+- [create your own bunting online free](https://diy.allwomenstalk.com/diy-banners-and-buntings-for-all-occasions/)
+- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 
 ## Site Information
 

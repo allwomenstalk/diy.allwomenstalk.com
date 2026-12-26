@@ -1,12 +1,12 @@
 ---
-title: "Cute and Trendy Evil Eye Design Craft Projects ..."
-description: "Shallow Dishes; Wall Hanging; Pretty Bracelet; Patterned Tights; Pillow Case"
+title: "Cute and Trendy Evil Eye Design Craft Projects"
+description: "The evil eye is a symbol of protection. You have probably seen many evil eye themed fashion pieces from the last season or so."
 url: "https://diy.allwomenstalk.com/cute-and-trendy-evil-eye-design-craft-projects/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# Cute and Trendy Evil Eye Design Craft Projects ...
+# Cute and Trendy Evil Eye Design Craft Projects
 
 The evil eye is a symbol of protection. You have probably seen many evil eye themed fashion pieces from the last season or so. If you want to include some in your home or daily style, we have here a fun list of DIY evil eye craft projects.
 
@@ -66,18 +66,18 @@ Now both you and your home will be protected from evil forces. Even if you don't
 
 ## Related Posts
 
-- [what to make with wood scraps](https://diy.allwomenstalk.com/save-those-wood-scraps-and-make-these-beautiful-things-for-the-home/)
-- [coolest crafts](https://diy.allwomenstalk.com/of-the-best-pinterest-crafts-youve-ever-seen/)
 - [mid century modern hairpin legs](https://diy.allwomenstalk.com/gorgeous-mid-century-modern-style-furniture-you-can-make-using-hairpin-legs/)
+- [jar minion](https://diy.allwomenstalk.com/turn-up-the-cute-factor-in-your-kids-room-with-these-fun-minion-diy-projects/)
+- [how to make concrete table top](https://diy.allwomenstalk.com/beautifully-clever-concrete-furniture-that-you-can-make/)
+- [coolest crafts](https://diy.allwomenstalk.com/of-the-best-pinterest-crafts-youve-ever-seen/)
+- [diy feather crafts](https://diy.allwomenstalk.com/create-something-whimsical-and-bohemian-with-one-of-these-diy-feather-crafts/)
+- [what to make with wood scraps](https://diy.allwomenstalk.com/save-those-wood-scraps-and-make-these-beautiful-things-for-the-home/)
+- [how to make marbled clay](https://diy.allwomenstalk.com/combine-multi-colored-clay-and-make-these-gorgeous-marbled-diy-accessories/)
 - [how to make a coin bank](https://diy.allwomenstalk.com/take-saving-to-the-next-level-with-these-diy-piggy-banks/)
 - [jean items](https://diy.allwomenstalk.com/make-these-cute-items-for-the-home-using-an-old-pair-of-jeans/)
-- [how to make marbled clay](https://diy.allwomenstalk.com/combine-multi-colored-clay-and-make-these-gorgeous-marbled-diy-accessories/)
-- [jar minion](https://diy.allwomenstalk.com/turn-up-the-cute-factor-in-your-kids-room-with-these-fun-minion-diy-projects/)
 - [leather scrap ideas](https://diy.allwomenstalk.com/got-scrap-leather-lying-around-whip-up-these-easy-diy-projects/)
-- [how to make concrete table top](https://diy.allwomenstalk.com/beautifully-clever-concrete-furniture-that-you-can-make/)
-- [diy feather crafts](https://diy.allwomenstalk.com/create-something-whimsical-and-bohemian-with-one-of-these-diy-feather-crafts/)
-- [10 Cute Craft Gift Ideas ...](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
-- [8 Delightful Christmas Crafts ...](https://allwomenstalk.com/8-delightful-christmas-crafts/)
+- [10 Cute Craft Gift Ideas](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
+- [8 Delightful Christmas Crafts](https://allwomenstalk.com/8-delightful-christmas-crafts/)
 
 ## Site Information
 

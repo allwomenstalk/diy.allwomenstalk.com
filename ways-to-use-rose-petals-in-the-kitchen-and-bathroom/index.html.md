@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Use Rose Petals in the Kitchen and Bathroom ..."
-description: "Rose Petal Jam; Rose Petal Scrub; Salads; Main Dishes; DIY Rose Water"
+title: "7 Ways to Use Rose Petals in the Kitchen and Bathroom"
+description: "I love multi-functional items and finding ways to use rose petals has been one of the nicest projects I’ve done recently."
 url: "https://diy.allwomenstalk.com/ways-to-use-rose-petals-in-the-kitchen-and-bathroom/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 7 Ways to Use Rose Petals in the Kitchen and Bathroom ...
+# 7 Ways to Use Rose Petals in the Kitchen and Bathroom
 
 I love multi-functional items and finding ways to use rose petals has been one of the nicest projects I’ve done recently. I thought rose petals were restricted to perfumes, pot pourri and beauty products, but not so. Have a look at these ways to use rose petals and let me know which you are going to try.
 
@@ -58,16 +58,16 @@ Do you think you will be trying any of these? I’ve got some earmarked as proje
 
 - [moving address labels](https://diy.allwomenstalk.com/ways-to-use-self-address-labels/)
 - [smart bathroom storage ideas](https://diy.allwomenstalk.com/super-simple-bathroom-organization-ideas/)
-- [how do you stop static cling](https://diy.allwomenstalk.com/ingenious-ways-to-remove-static-cling/)
+- [name a household chores](https://parenting.allwomenstalk.com/household-chores-that-dad-does-best/)
 - [wet cellphone](https://diy.allwomenstalk.com/ways-to-save-a-wet-cellphone/)
+- [get water ring out of wood](https://diy.allwomenstalk.com/ways-to-remove-water-marks-from-wood-that-work/)
+- [how do you stop static cling](https://diy.allwomenstalk.com/ingenious-ways-to-remove-static-cling/)
+- [soap nuts uses](https://lifestyle.allwomenstalk.com/reasons-to-use-soap-nuts-to-do-your-laundry/)
 - [clevertips](https://lifestyle.allwomenstalk.com/tips-to-help-when-youre-downsizing/)
 - [bathroom organizing tips](https://diy.allwomenstalk.com/bathroom-organizing-tips-that-work-like-magic/)
-- [soap nuts uses](https://lifestyle.allwomenstalk.com/reasons-to-use-soap-nuts-to-do-your-laundry/)
 - [how to reduce clutter in your home](https://diy.allwomenstalk.com/ways-to-reduce-clutter-in-your-home/)
-- [name a household chores](https://parenting.allwomenstalk.com/household-chores-that-dad-does-best/)
-- [get water ring out of wood](https://diy.allwomenstalk.com/ways-to-remove-water-marks-from-wood-that-work/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Growing Rosemary ...](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Growing Rosemary](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
 
 ## Site Information
 

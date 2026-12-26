@@ -1,12 +1,12 @@
 ---
-title: "23 Fun DIY Projects to Keep Photographers Busy for Days ..."
-description: "Conversation Heart Prop; Bow Tie; St. Patrick's Day Photo Props; Holly Headband; Wreath"
+title: "23 Fun DIY Projects to Keep Photographers Busy for Days"
+description: "It's winter, the slow(ish) season for photographers, and there's no better way to kill some time, flex your creative muscle, and end up with some cute…"
 url: "https://diy.allwomenstalk.com/these-diy-projects-will-keep-photographers-busy-for-days/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-30"
 ---
 
-# 23 Fun DIY Projects to Keep Photographers Busy for Days ...
+# 23 Fun DIY Projects to Keep Photographers Busy for Days
 
 It's winter, the slow(ish) season for photographers, and there's no better way to kill some time, flex your creative muscle, and end up with some cute new photo props than to DIY your February away. Til the clients start calling to book their next session, these DIY projects will keep you occupied and then some.
 
@@ -151,18 +151,18 @@ These are so much fun! Make your own sweet-shaped bokeh for every occasion.
 
 ## Related Posts
 
-- [How to Make a Woodwick Candle for Crafty Girls ...](https://diy.allwomenstalk.com/how-to-make-a-woodwick-candle/)
-- [These 21 Crochet Projects Are Perfect for Beginner...](https://diy.allwomenstalk.com/these-crochet-projects-are-perfect-for-beginners/)
+- [These 21 Crochet Projects Are Perfect for Beginners](https://diy.allwomenstalk.com/these-crochet-projects-are-perfect-for-beginners/)
 - [diy st](https://diy.allwomenstalk.com/diy-crafts-to-create-for-saint-paddys-day/)
-- [Crafty Work for Everyone Who Loves to DIY ...](https://diy.allwomenstalk.com/crafty-work-for-everyone-who-loves-to-diy/)
-- [The Simplest DIY Business Card Maker in the World ...](https://money.allwomenstalk.com/diy-business-card-maker/)
-- [valentine's day room decoration ideas for him](https://diy.allwomenstalk.com/diy-valentines-day-gifts/)
-- [12 Creative DIY Projects to Bring Fall in Your Hom...](https://interior.allwomenstalk.com/diy-projects-to-bring-fall-into-your-home/)
-- [How to Make a Designer Bouquet for under $30 ...](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
-- [15 Crafts to Make and Sell for Quick Money ...](https://diy.allwomenstalk.com/craft-projects-to-make-and-sell/)
 - [diy star wars wood projects](https://diy.allwomenstalk.com/delightful-diy-projects-inspired-by-star-wars/)
-- [7 Vintage Pieces That Make Great Photography Props...](https://allwomenstalk.com/vintage-pieces-that-make-great-photography-props/)
-- [8 Fun Paper Doily DIY Projects ...](https://lifestyle.allwomenstalk.com/fun-paper-doily-diy-projects/)
+- [How to Make a Designer Bouquet for under $30](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
+- [Crafty Work for Everyone Who Loves to DIY](https://diy.allwomenstalk.com/crafty-work-for-everyone-who-loves-to-diy/)
+- [How to Make a Woodwick Candle for Crafty Girls](https://diy.allwomenstalk.com/how-to-make-a-woodwick-candle/)
+- [12 Creative DIY Projects to Bring Fall in Your Home](https://interior.allwomenstalk.com/diy-projects-to-bring-fall-into-your-home/)
+- [15 Crafts to Make and Sell for Quick Money](https://diy.allwomenstalk.com/craft-projects-to-make-and-sell/)
+- [valentine's day room decoration ideas for him](https://diy.allwomenstalk.com/diy-valentines-day-gifts/)
+- [The Simplest DIY Business Card Maker in the World](https://money.allwomenstalk.com/diy-business-card-maker/)
+- [7 Vintage Pieces That Make Great Photography Props](https://allwomenstalk.com/vintage-pieces-that-make-great-photography-props/)
+- [8 Fun Paper Doily DIY Projects](https://lifestyle.allwomenstalk.com/fun-paper-doily-diy-projects/)
 
 ## Site Information
 

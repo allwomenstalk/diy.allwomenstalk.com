@@ -1,12 +1,12 @@
 ---
-title: "17 DIY Valentine's Day Gifts for Your Man ..."
-description: "Booze Bouquet; Personalized Mug; 52 Things I Love about You Deck of Cards; Love Vouchers; Picture Jar"
+title: "17 DIY Valentine's Day Gifts for Your Man"
+description: "Valentine’s Day is just around the corner, but don’t worry, you still have plenty of time to make your special guy some of these DIY Valentine’s Day gifts!"
 url: "https://diy.allwomenstalk.com/diy-valentines-day-gifts-for-your-man/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-04-12"
 ---
 
-# 17 DIY Valentine's Day Gifts for Your Man ...
+# 17 DIY Valentine's Day Gifts for Your Man
 
 Valentine’s Day is just around the corner, but don’t worry, you still have plenty of time to make your special guy some of these DIY Valentine’s Day gifts! Everyone enjoys getting gifts from the ones they love. If you make them yourself it gives them an even greater sentimental value. Your man will forever cherish one of these DIY Valentine’s Day gifts because they were handcrafted by you with love.
 
@@ -158,11 +158,11 @@ This article was written in collaboration with editor Lyndsie Robinson and updat
 - [fun dates for married couples](https://love.allwomenstalk.com/date-night-ideas-for-married-couples/)
 - [cute date ideas for teens](https://love.allwomenstalk.com/date-night-ideas-for-teens/)
 - [love coupon ideas for him long distance](https://love.allwomenstalk.com/ways-to-show-a-long-distance-boyfriend-you-care/)
-- [what was the first thing you thought when you saw ...](https://nails.allwomenstalk.com/date-night-conversation-starters/)
+- [what was the first thing you thought when you saw me](https://nails.allwomenstalk.com/date-night-conversation-starters/)
 - [reminder for boyfriend](https://love.allwomenstalk.com/cute-ideas-to-remind-your-partner-you-love-them/)
 - [best date ideas for married couples](https://love.allwomenstalk.com/more-date-night-ideas-for-married-couples/)
-- [7 Unique Gift Ideas for Your Boyfriend ...](https://love.allwomenstalk.com/unique-gift-ideas-for-your-boyfriend/)
-- [15 Fantastic Valentine's Gift Ideas for Your Guy T...](https://allwomenstalk.com/5-fantastic-valentines-day-gift-ideas/)
+- [7 Unique Gift Ideas for Your Boyfriend](https://love.allwomenstalk.com/unique-gift-ideas-for-your-boyfriend/)
+- [15 Fantastic Valentine's Gift Ideas for Your Guy This Year](https://allwomenstalk.com/5-fantastic-valentines-day-gift-ideas/)
 
 ## Site Information
 

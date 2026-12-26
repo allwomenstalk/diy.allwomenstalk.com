@@ -1,12 +1,12 @@
 ---
-title: "Video Tutorial for a DIY Lollipop Bouquet ..."
-description: "Gift Tags; Jars; Wrapping Paper; Rubber Bands; Lollipops"
+title: "Video Tutorial for a DIY Lollipop Bouquet"
+description: "Want to know how to make a lollipop bouquet ? They say if you are in a funk to do something good for somebody else."
 url: "https://diy.allwomenstalk.com/how-to-make-a-lollipop-bouquet/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Video Tutorial for a DIY Lollipop Bouquet ...
+# Video Tutorial for a DIY Lollipop Bouquet
 
 Want to know **how to make a lollipop bouquet**? They say if you are in a funk to do something good for somebody else. Would you like to make someone's day? Why not give them a lollipop bouquet?
 
@@ -45,18 +45,18 @@ That's it! Simple, easy and says "I care".
 
 ## Related Posts
 
-- [wedding flower pots](https://diy.allwomenstalk.com/video-guide-for-diy-miniature-flower-pots/)
-- [water bottles dollar tree](https://diy.allwomenstalk.com/dollar-store-diy-water-bottle-gifts-that-are-cheap-cute/)
-- [koolaid lips](https://beauty.allwomenstalk.com/easy-diy-lip-balm-made-out-of-kool-aid/)
-- [fall tree diy](https://diy.allwomenstalk.com/how-to-do-a-fall-tree-diy-decor-in-your-home/)
 - [best vanity organizer](https://diy.allwomenstalk.com/video-guide-on-diy-dollar-tree-vanity-organizers/)
-- [homemade christmas jar gifts](https://diy.allwomenstalk.com/simply-genius-diy-christmas-jar-gifts/)
 - [bath and body works gift card holder](https://diy.allwomenstalk.com/video-guide-for-diy-coffee-cup-gift-card-holders/)
-- [over the door stocking hanger](https://diy.allwomenstalk.com/festive-floral-christmas-stocking-door-hanger-tutorial/)
 - [cup music tutorial](https://diy.allwomenstalk.com/video-tutorial-for-diy-fur-coffee-cup-covers/)
+- [wedding flower pots](https://diy.allwomenstalk.com/video-guide-for-diy-miniature-flower-pots/)
+- [homemade christmas jar gifts](https://diy.allwomenstalk.com/simply-genius-diy-christmas-jar-gifts/)
+- [over the door stocking hanger](https://diy.allwomenstalk.com/festive-floral-christmas-stocking-door-hanger-tutorial/)
 - [rachhloves green juice](https://diy.allwomenstalk.com/unique-diy-gifts-for-christmas-from-the-dollar-store/)
-- [How to Make a Designer Bouquet for under $30 ...](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
-- [Video Tutorial of Little Ways to Say I Love You on...](https://love.allwomenstalk.com/little-ways-to-say-i-love-you/)
+- [water bottles dollar tree](https://diy.allwomenstalk.com/dollar-store-diy-water-bottle-gifts-that-are-cheap-cute/)
+- [fall tree diy](https://diy.allwomenstalk.com/how-to-do-a-fall-tree-diy-decor-in-your-home/)
+- [koolaid lips](https://beauty.allwomenstalk.com/easy-diy-lip-balm-made-out-of-kool-aid/)
+- [How to Make a Designer Bouquet for under $30](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
+- [Video Tutorial of Little Ways to Say I Love You on Valentine's Day](https://love.allwomenstalk.com/little-ways-to-say-i-love-you/)
 
 ## Site Information
 

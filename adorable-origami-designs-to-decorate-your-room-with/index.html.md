@@ -1,12 +1,12 @@
 ---
-title: "7 Adorable Origami Designs to Decorate Your Room with ..."
-description: "Origami Heart; Origami Butterfly; Origami Magic Ball; Origami Star; Origami Swan"
+title: "7 Adorable Origami Designs to Decorate Your Room with"
+description: "When you were younger, you probably tried to fold your schoolwork into different shapes."
 url: "https://diy.allwomenstalk.com/adorable-origami-designs-to-decorate-your-room-with/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-22"
 ---
 
-# 7 Adorable Origami Designs to Decorate Your Room with ...
+# 7 Adorable Origami Designs to Decorate Your Room with
 
 When you were younger, you probably tried to fold your schoolwork into different shapes. Maybe you wanted to create a paper airplane, or maybe you were a bit fancier and tried to create a swan. Either way, you had fun doing it, and it won't be any different now that you're older. Of course, now that you've grown up a bit, you can take on some more advanced (but still easy to learn) origami designs. Here are a few of the cutest ones you can place around your room:
 
@@ -42,18 +42,18 @@ Origami will impress your little cousins, but it'll impress your coworkers, too.
 
 ## Related Posts
 
-- [girl bedroom desk ideas](https://diy.allwomenstalk.com/inspiring-work-tables-for-the-artistic-soul/)
-- [what to do with flowers](https://gardening.allwomenstalk.com/heres-how-to-enjoy-fresh-flowers-and-plants-on-all-your-windowsills/)
 - [how to revamp your room](https://diy.allwomenstalk.com/how-to-completely-revamp-your-room-for-under-50/)
 - [hanging chair under loft bed](https://lifestyle.allwomenstalk.com/summer-break-is-the-perfect-time-to-put-together-your-dream-dorm-room/)
-- [bed risers kmart](https://teen.allwomenstalk.com/this-is-all-the-inspiration-you-need-for-a-fabulous-dorm-room/)
-- [renovate yourself](https://diy.allwomenstalk.com/easy-updates-you-can-make-to-your-home/)
-- [paris color riche le stylo smoky eye avant garde a...](https://makeup.allwomenstalk.com/perfect-pastels-eyepopping-ideas/)
 - [styling full length mirror](https://diy.allwomenstalk.com/beautiful-full-length-mirrors-that-you-can-diy-for-your-home/)
-- [flea market to fabulous](https://diy.allwomenstalk.com/reasons-why-you-should-be-shopping-at-the-flea-market/)
+- [girl bedroom desk ideas](https://diy.allwomenstalk.com/inspiring-work-tables-for-the-artistic-soul/)
+- [renovate yourself](https://diy.allwomenstalk.com/easy-updates-you-can-make-to-your-home/)
 - [window planter indoor](https://diy.allwomenstalk.com/here-are-some-fabulous-planters-for-your-windowsills-or-balcony/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Quick and Easy Home Decoration Ideas ...](https://allwomenstalk.com/7-quick-and-easy-home-decoration-ideas/)
+- [what to do with flowers](https://gardening.allwomenstalk.com/heres-how-to-enjoy-fresh-flowers-and-plants-on-all-your-windowsills/)
+- [paris color riche le stylo smoky eye avant garde azure](https://makeup.allwomenstalk.com/perfect-pastels-eyepopping-ideas/)
+- [bed risers kmart](https://teen.allwomenstalk.com/this-is-all-the-inspiration-you-need-for-a-fabulous-dorm-room/)
+- [flea market to fabulous](https://diy.allwomenstalk.com/reasons-why-you-should-be-shopping-at-the-flea-market/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Quick and Easy Home Decoration Ideas](https://allwomenstalk.com/7-quick-and-easy-home-decoration-ideas/)
 
 ## Site Information
 

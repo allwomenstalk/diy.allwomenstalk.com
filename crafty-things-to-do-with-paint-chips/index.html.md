@@ -1,12 +1,12 @@
 ---
-title: "29 Crafty Things to do with Paint Chips ..."
-description: "Paint Chip Calendar; DIY Mobile; Ombré Chevron DIY Necklace; Ombré Hearts Canvas Art; Dream Catcher Mobile"
+title: "29 Crafty Things to do with Paint Chips"
+description: "They're free. They're fabulous."
 url: "https://diy.allwomenstalk.com/crafty-things-to-do-with-paint-chips/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-01"
 ---
 
-# 29 Crafty Things to do with Paint Chips ...
+# 29 Crafty Things to do with Paint Chips
 
 They're free. They're fabulous. They come in every color of the rainbow and then some. They're available all over the place. What are these magical little things - paint chips! You might call them color swatches. You might call them color charts (like we do in the UK). Whatever, grab a pile the next time you're at the DIY or home store because it's time to learn some paint chip crafts.
 
@@ -215,18 +215,18 @@ Did you know you could do so many things with those little strips of painted car
 
 ## Related Posts
 
-- [wagon ideas](https://diy.allwomenstalk.com/wonderfully-clever-ways-to-repurpose-wagons/)
-- [christmas pinata ideas](https://diy.allwomenstalk.com/unique-and-diy-pinatas-for-your-next-party/)
-- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
 - [solo cup fence art](https://diy.allwomenstalk.com/fun-valentines-day-crafts-you-can-use-to-show-your-love/)
-- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
 - [kitchen art printables](https://diy.allwomenstalk.com/whimsical-kitchen-chalkboard-printables-to-download-for-free/)
 - [best gift for tea lovers](https://diy.allwomenstalk.com/sweet-and-lovely-diy-gifts-to-make-for-a-tea-lover/)
+- [wagon ideas](https://diy.allwomenstalk.com/wonderfully-clever-ways-to-repurpose-wagons/)
 - [handmade baby shoes](https://diy.allwomenstalk.com/insanely-adorable-diy-baby-shoes-you-have-to-make/)
 - [bead lamp shade](https://diy.allwomenstalk.com/diy-lampshades-you-can-make-at-home/)
 - [sharpie mugs](https://diy.allwomenstalk.com/get-your-doodle-on-sharpie-crafts-to-try-today/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [large silver wall clock](https://diy.allwomenstalk.com/incredibly-fantastic-diy-large-wall-clocks/)
+- [christmas pinata ideas](https://diy.allwomenstalk.com/unique-and-diy-pinatas-for-your-next-party/)
+- [diy homemade bar](https://diy.allwomenstalk.com/marvelously-clever-diy-mini-bars/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 
 ## Site Information
 

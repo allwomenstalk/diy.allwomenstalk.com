@@ -1,12 +1,12 @@
 ---
-title: "Celebrate Spring with These 27 DIY Paper Flowers ..."
-description: "Crepe Paper Anemone; Paper Spider Mums; Paper Ranunculus; Crepe Paper Daffodils; Crepe Paper Ranunculus"
+title: "Celebrate Spring with These 27 DIY Paper Flowers"
+description: "It's still pretty winter-y here in Michigan, but I've decided to start spring early with some gorgeous colorful paper flowers!"
 url: "https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2016-02-28"
 ---
 
-# Celebrate Spring with These 27 DIY Paper Flowers ...
+# Celebrate Spring with These 27 DIY Paper Flowers
 
 It's still pretty winter-y here in Michigan, but I've decided to start spring early with some gorgeous colorful paper flowers! Here's the how-to for the pretty faux-quet I've got going right now...
 
@@ -130,18 +130,18 @@ Honestly, this Lia Griffith can make gorgeous flowers out of ANYTHING.
 
 ## Related Posts
 
-- [death star painting](https://diy.allwomenstalk.com/death-star-diys-for-diehard-star-wars-fans/)
+- [black and gold](https://diy.allwomenstalk.com/use-these-diy-ideas-to-transform-your-old-heels/)
+- [bath bomb embed recipe](https://diy.allwomenstalk.com/bath-bombs-that-you-can-make-all-on-your-own/)
 - [how to be a flower child](https://diy.allwomenstalk.com/create-a-flower-child-party-with-these-diy-ideas/)
+- [whimsical waters](https://lifestyle.allwomenstalk.com/this-whimsical-water-art-will-blow-you-away/)
+- [death star painting](https://diy.allwomenstalk.com/death-star-diys-for-diehard-star-wars-fans/)
 - [bracelet for boyfriend diy](https://jewelry.allwomenstalk.com/create-these-diy-bracelets-asap/)
-- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
-- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
 - [russian doll painting ideas](https://diy.allwomenstalk.com/nesting-doll-diy-projects-to-keep-you-occupied/)
 - [decorate for easter](https://diy.allwomenstalk.com/different-ways-to-decorate-your-easter-eggs/)
-- [whimsical waters](https://lifestyle.allwomenstalk.com/this-whimsical-water-art-will-blow-you-away/)
-- [bath bomb embed recipe](https://diy.allwomenstalk.com/bath-bombs-that-you-can-make-all-on-your-own/)
-- [black and gold](https://diy.allwomenstalk.com/use-these-diy-ideas-to-transform-your-old-heels/)
-- [7 Top Reasons to DIY Paper Christmas Ornaments ...](https://lifestyle.allwomenstalk.com/top-reasons-to-diy-paper-christmas-ornaments/)
-- [5 Great DIY Projects to Bring Spring to Your Home ...](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
+- [eight pieces dress](https://diy.allwomenstalk.com/pieces-of-baby-clothes-you-can-sew-yourself/)
+- [forest themed party](https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/)
+- [7 Top Reasons to DIY Paper Christmas Ornaments](https://lifestyle.allwomenstalk.com/top-reasons-to-diy-paper-christmas-ornaments/)
+- [5 Great DIY Projects to Bring Spring to Your Home](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
 
 ## Site Information
 

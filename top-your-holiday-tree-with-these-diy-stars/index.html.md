@@ -1,12 +1,12 @@
 ---
-title: "Top Your Holiday Tree with These 21 DIY Stars ..."
-description: "Wire Star; Cereal Box Star; Basic Origami Star; Old Sweater Star; Paper Star Ornaments"
+title: "Top Your Holiday Tree with These 21 DIY Stars"
+description: "Okay, not all of these stars are meant for the very tip-top of your tree, but they're all easy DIY projects you can make to add a little sparkle and…"
 url: "https://diy.allwomenstalk.com/top-your-holiday-tree-with-these-diy-stars/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-08"
 ---
 
-# Top Your Holiday Tree with These 21 DIY Stars ...
+# Top Your Holiday Tree with These 21 DIY Stars
 
 Okay, not all of these stars are meant for the very tip-top of your tree, but they're all easy DIY projects you can make to add a little sparkle and shine to your decor this Christmas... which one will you try first? (To see each project in full, give the image a tap.)
 
@@ -98,18 +98,18 @@ These would make such a sweet gift!
 
 ## Related Posts
 
-- [How to Make a Woodwick Candle for Crafty Girls ...](https://diy.allwomenstalk.com/how-to-make-a-woodwick-candle/)
-- [These DIY Ideas Will Make Your Beach-Themed Party ...](https://diy.allwomenstalk.com/these-diy-ideas-will-make-your-beach-themed-party-a-blast/)
-- [23 Fun 🤗 DIY Projects to Keep Photographers Busy ...](https://diy.allwomenstalk.com/these-diy-projects-will-keep-photographers-busy-for-days/)
-- [Crafty Work for Everyone Who Loves to DIY ...](https://diy.allwomenstalk.com/crafty-work-for-everyone-who-loves-to-diy/)
-- [diy st](https://diy.allwomenstalk.com/diy-crafts-to-create-for-saint-paddys-day/)
-- [12 Creative DIY Projects to Bring Fall in Your Hom...](https://interior.allwomenstalk.com/diy-projects-to-bring-fall-into-your-home/)
-- [How to Make a Designer Bouquet for under $30 ...](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
 - [naztazia waffle stitch](https://diy.allwomenstalk.com/crocheting-videos-for-girls-who-want-to-be-creative/)
-- [These 21 Crochet Projects Are Perfect for Beginner...](https://diy.allwomenstalk.com/these-crochet-projects-are-perfect-for-beginners/)
+- [These DIY Ideas Will Make Your Beach-Themed Party a Blast](https://diy.allwomenstalk.com/these-diy-ideas-will-make-your-beach-themed-party-a-blast/)
+- [23 Fun 🤗 DIY Projects to Keep Photographers Busy for Days](https://diy.allwomenstalk.com/these-diy-projects-will-keep-photographers-busy-for-days/)
+- [These 21 Crochet Projects Are Perfect for Beginners](https://diy.allwomenstalk.com/these-crochet-projects-are-perfect-for-beginners/)
+- [diy st](https://diy.allwomenstalk.com/diy-crafts-to-create-for-saint-paddys-day/)
 - [diy star wars wood projects](https://diy.allwomenstalk.com/delightful-diy-projects-inspired-by-star-wars/)
-- [5 Facts on the Christmas Tree ...](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [7 Top Reasons to DIY Paper Christmas Ornaments ...](https://lifestyle.allwomenstalk.com/top-reasons-to-diy-paper-christmas-ornaments/)
+- [How to Make a Designer Bouquet for under $30](https://wedding.allwomenstalk.com/how-to-make-a-designer-bouquet-for-under-30/)
+- [Crafty Work for Everyone Who Loves to DIY](https://diy.allwomenstalk.com/crafty-work-for-everyone-who-loves-to-diy/)
+- [How to Make a Woodwick Candle for Crafty Girls](https://diy.allwomenstalk.com/how-to-make-a-woodwick-candle/)
+- [12 Creative DIY Projects to Bring Fall in Your Home](https://interior.allwomenstalk.com/diy-projects-to-bring-fall-into-your-home/)
+- [5 Facts on the Christmas Tree](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [7 Top Reasons to DIY Paper Christmas Ornaments](https://lifestyle.allwomenstalk.com/top-reasons-to-diy-paper-christmas-ornaments/)
 
 ## Site Information
 

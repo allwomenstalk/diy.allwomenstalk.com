@@ -1,12 +1,12 @@
 ---
-title: "DIY Sleep Masks for Crafty Girls Wanting More Shut Eye ..."
-description: "Basic Sleep Mask; DIY Aromatherapy 'Cat Nap' Eye Pillows; Breakfast at Tiffany's Eye Mask; Cat Eye Mask; Eyes Eye Mask"
+title: "DIY Sleep Masks for Crafty Girls Wanting More Shut Eye"
+description: "One of the reasons you may not get enough sleep is because of distractions - particularly light distractions."
 url: "https://diy.allwomenstalk.com/need-more-shut-eye-diy-a-cute-sleep-mask/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# DIY Sleep Masks for Crafty Girls Wanting More Shut Eye ...
+# DIY Sleep Masks for Crafty Girls Wanting More Shut Eye
 
 One of the reasons you may not get enough sleep is because of distractions - particularly light distractions. If your partner likes to fall asleep with the TV on or there's a streetlight shining in your window, a sleep mask is going to help. And if not, it's a fun fashion statement for bedtime. I’ve got a collection of cute DIY sleep masks you can knock up in no time.
 
@@ -151,18 +151,18 @@ This is so cute I could be inspired to take up crochet.
 
 ## Related Posts
 
-- [all nighter challenges](https://lifestyle.allwomenstalk.com/problems-that-all-night-owls-have-experienced-at-some-point/)
 - [what should i do on a sunday](https://lifestyle.allwomenstalk.com/do-these-things-on-sunday-night-to-make-monday-morning-easier/)
+- [early riser companion](https://lifestyle.allwomenstalk.com/only-early-risers-can-relate-to-these-pesky-problems/)
+- [always late gif](https://lifestyle.allwomenstalk.com/if-you-are-always-late-heres-how-to-deal-with-this-bad-habit/)
+- [all nighter challenges](https://lifestyle.allwomenstalk.com/problems-that-all-night-owls-have-experienced-at-some-point/)
 - [does exercise help you sleep better](https://fitness.allwomenstalk.com/youll-get-better-sleep-after-doing-these-exercises/)
+- [do you burn more calories when you sleep](https://weightloss.allwomenstalk.com/this-is-how-you-burn-more-calories-while-you-sleep/)
 - [how to pull an all nighter by yourself](https://beauty.allwomenstalk.com/heres-how-girls-who-pulled-an-all-nighter-dont-let-it-show/)
 - [sweetheart blazer](https://sleep.allwomenstalk.com/all-the-ways-your-sweetheart-is-destroying-your-sleep/)
-- [early riser companion](https://lifestyle.allwomenstalk.com/only-early-risers-can-relate-to-these-pesky-problems/)
-- [going to bed alone](https://health.allwomenstalk.com/tips-for-better-sleep/)
-- [do you burn more calories when you sleep](https://weightloss.allwomenstalk.com/this-is-how-you-burn-more-calories-while-you-sleep/)
 - [color le stylo amber rush](https://beauty.allwomenstalk.com/how-to-get-the-beauty-sleep/)
-- [always late gif](https://lifestyle.allwomenstalk.com/if-you-are-always-late-heres-how-to-deal-with-this-bad-habit/)
-- [7 Homemade Revitalizing Masks ...](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
-- [8 Great DIY Masks for Pampered Hands and Feet ...](https://skincare.allwomenstalk.com/great-diy-masks-for-pampered-hands-and-feet/)
+- [going to bed alone](https://health.allwomenstalk.com/tips-for-better-sleep/)
+- [7 Homemade Revitalizing Masks](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
+- [8 Great DIY Masks for Pampered Hands and Feet](https://skincare.allwomenstalk.com/great-diy-masks-for-pampered-hands-and-feet/)
 
 ## Site Information
 

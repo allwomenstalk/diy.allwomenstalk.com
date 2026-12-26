@@ -1,12 +1,12 @@
 ---
-title: "DIY Ideas for Throwing a Woodland Themed Party ..."
-description: "Hedgehog Place Cards; Gilded Place Cards; Treat Cups; Felt Cupcake Wrappers; Forest Cake Topper"
+title: "DIY Ideas for Throwing a Woodland Themed Party"
+description: "Love all things woodland? Thinking of hosting a woodland-themed party?"
 url: "https://diy.allwomenstalk.com/diy-ideas-for-throwing-a-woodland-themed-party/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# DIY Ideas for Throwing a Woodland Themed Party ...
+# DIY Ideas for Throwing a Woodland Themed Party
 
 Love all things woodland? Thinking of hosting a woodland-themed party? To get you started, we give you these fantastically adorable DIY ideas. The following are DIY woodland projects for creating great tablescapes, setting the mood, and serving food. Enjoy!
 
@@ -68,18 +68,18 @@ These were all sorts of cute! These are so cute that I think I'll borrow this th
 
 ## Related Posts
 
-- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
 - [knick-knacks](https://lifestyle.allwomenstalk.com/cute-knick-knacks-that-double-as-conversation-starters/)
 - [diy birdhouse](https://diy.allwomenstalk.com/diy-birdhouses-thatll-attract-feathered-friends/)
-- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
 - [diy plush](https://diy.allwomenstalk.com/simple-plushies-you-can-start-making-today/)
 - [coffee filter peonies](https://diy.allwomenstalk.com/diy-peony-projects-for-women-who-love-floral/)
-- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
-- [marni grinch sweater](https://diy.allwomenstalk.com/diy-your-own-chic-holiday-sweater/)
 - [pillows dollar general](https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/)
 - [thumbprint craft](https://parenting.allwomenstalk.com/fun-fingerprint-crafts-to-do-with-kids-yours-or-not/)
-- [21 Rustic Wedding Centerpiece Ideas ...](https://wedding.allwomenstalk.com/5-rustic-wedding-centerpiece-ideas/)
-- [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
+- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
+- [marni grinch sweater](https://diy.allwomenstalk.com/diy-your-own-chic-holiday-sweater/)
+- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
+- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
+- [21 Rustic Wedding Centerpiece Ideas](https://wedding.allwomenstalk.com/5-rustic-wedding-centerpiece-ideas/)
+- [5 Cool Woodland Plants](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
 
 ## Site Information
 

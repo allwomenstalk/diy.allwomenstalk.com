@@ -1,12 +1,12 @@
 ---
-title: "8 Fantastic Felt Ball Craft Projects ..."
-description: "Garland; Rug; Trivet; Wreath; Craspedia"
+title: "8 Fantastic Felt Ball Craft Projects"
+description: "Felt Ball Craft Projects are not only cute, they're also what you need to give your home a jolt of color."
 url: "https://diy.allwomenstalk.com/fantastic-felt-ball-craft-projects/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 8 Fantastic Felt Ball Craft Projects ...
+# 8 Fantastic Felt Ball Craft Projects
 
 Felt Ball Craft Projects are not only cute, they're also what you need to give your home a jolt of color. The 8 **felt ball DIYs** we have here will give you a chance to create new items for the home. Some of these are functional while others are purely ornamental. There are also **felt ball crafts** here that are perfect for adding cute accessories to your wardrobe. Enjoy!
 
@@ -76,18 +76,18 @@ Which of these **DIY felt balls projects** will you be making? If you have other
 
 ## Related Posts
 
-- [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
-- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
+- [homemade table runner](https://diy.allwomenstalk.com/gorgeous-diy-table-runners/)
+- [good silver project](https://diy.allwomenstalk.com/stunning-silver-diy-projects/)
+- [making jewelry out of clay](https://diy.allwomenstalk.com/diy-fimo-clay-jewelry-making-projects/)
 - [snowflake diy decorations](https://diy.allwomenstalk.com/sweet-diy-snowflake-craft-projects/)
-- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
 - [thanksgiving centerpieces](https://diy.allwomenstalk.com/amazing-diy-centerpieces-for-thanksgiving/)
 - [greeting card display](https://diy.allwomenstalk.com/darling-diy-holiday-greeting-card-holders/)
-- [good silver project](https://diy.allwomenstalk.com/stunning-silver-diy-projects/)
+- [diy paper ornaments template](https://diy.allwomenstalk.com/adorable-diy-paper-ornaments/)
 - [diy felt xmas ornaments](https://diy.allwomenstalk.com/festive-diy-felt-ornaments/)
-- [homemade table runner](https://diy.allwomenstalk.com/gorgeous-diy-table-runners/)
-- [making jewelry out of clay](https://diy.allwomenstalk.com/diy-fimo-clay-jewelry-making-projects/)
-- [8 Amazing Fall Craft Ideas ...](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
-- [8 Gorgeous Arts and Crafts Supplies ...](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
+- [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
+- [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
+- [8 Amazing Fall Craft Ideas](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
+- [8 Gorgeous Arts and Crafts Supplies](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
 
 ## Site Information
 

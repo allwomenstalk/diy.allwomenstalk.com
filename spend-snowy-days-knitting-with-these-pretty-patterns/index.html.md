@@ -1,12 +1,12 @@
 ---
-title: "Spend Snowy Days Knitting with These Pretty Patterns ..."
-description: "Elegant Ribbon Lace Scarf with Beads; Reversible Cabled Blanket; Downton Abbey Hat; Honeylicious Sweater; Easy-Peasy Leg Warmers"
+title: "Spend Snowy Days Knitting with These Pretty Patterns"
+description: "Knitting is one of my favorite hobbies and I think I enjoy it most during the winter."
 url: "https://diy.allwomenstalk.com/spend-snowy-days-knitting-with-these-pretty-patterns/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# Spend Snowy Days Knitting with These Pretty Patterns ...
+# Spend Snowy Days Knitting with These Pretty Patterns
 
 Knitting is one of my favorite hobbies and I think I enjoy it most during the winter. It's the perfect task when you're curled up in a blanket or sitting in front of a fire. You probably know plenty of people who need scarves, gloves, blankets, slippers, sweaters, and hats in the winter, but even if you have a surplus, you can donate the excess. I've got a few projects on my must-knit list for the winter and I thought I'd share it with my fellow knitters, just in case you're looking for something new, too!
 
@@ -146,18 +146,18 @@ So, what have you got on your needles?
 
 ## Related Posts
 
-- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
-- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
-- [love knitting](https://lifestyle.allwomenstalk.com/knitting-infographics-all-knitting-girls-will-love/)
 - [invisible zipper hack](https://diy.allwomenstalk.com/sewing-hacks-you-need-in-your-life/)
 - [diy moon](https://diy.allwomenstalk.com/gorgeous-moon-themed-diy-projects/)
-- [cool ideas for pallets](https://diy.allwomenstalk.com/amazing-things-you-can-make-out-of-pallets/)
-- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
 - [dua lipa body pillow](https://diy.allwomenstalk.com/diy-unique-and-quirky-cushions-to-make-for-your-home/)
 - [craftsy](https://diy.allwomenstalk.com/crafting-hacks-to-up-your-craftsy-game/)
 - [pottery barn puff](https://diy.allwomenstalk.com/gorgeous-pottery-barn-inspired-diy-projects-that-are-easy-to-do/)
-- [9 More Adorable Pet Crafts ...](https://lifestyle.allwomenstalk.com/more-adorable-pet-crafts/)
-- [12 Sweet DIY Snowflake Craft Projects ...](https://diy.allwomenstalk.com/sweet-diy-snowflake-craft-projects/)
+- [love knitting](https://lifestyle.allwomenstalk.com/knitting-infographics-all-knitting-girls-will-love/)
+- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
+- [cool ideas for pallets](https://diy.allwomenstalk.com/amazing-things-you-can-make-out-of-pallets/)
+- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
+- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
+- [9 More Adorable Pet Crafts](https://lifestyle.allwomenstalk.com/more-adorable-pet-crafts/)
+- [12 Sweet DIY Snowflake Craft Projects](https://diy.allwomenstalk.com/sweet-diy-snowflake-craft-projects/)
 
 ## Site Information
 

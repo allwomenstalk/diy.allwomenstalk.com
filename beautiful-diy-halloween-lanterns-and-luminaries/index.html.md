@@ -1,12 +1,12 @@
 ---
-title: "10 Beautiful DIY Halloween Lanterns and Luminaries ..."
-description: "Web-like Decoupage; Glam Goth; Tap Light Ghosts; Mason Jars; Paper Bags"
+title: "10 Beautiful DIY Halloween Lanterns and Luminaries"
+description: "Illumination plays a big role in creating that spooky atmosphere in your home come Halloween so we give you here lots of crafty options for making DIY…"
 url: "https://diy.allwomenstalk.com/beautiful-diy-halloween-lanterns-and-luminaries/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 10 Beautiful DIY Halloween Lanterns and Luminaries ...
+# 10 Beautiful DIY Halloween Lanterns and Luminaries
 
 Illumination plays a big role in creating that spooky atmosphere in your home come Halloween so we give you here lots of crafty options for making DIY Lanterns and Luminaries. Just like most of the DIY lists I come up with, these craft projects are fun and easy to do. In fact, I bet you can make some of these **DIY Halloween lanterns and luminaries** using items that you already have in your home. Enjoy!
 
@@ -90,18 +90,18 @@ If you have other fun and fabulous ideas for making** DIY Halloween lanterns and
 
 ## Related Posts
 
-- [jeenie weenie husband](https://shoes.allwomenstalk.com/fab-diy-shoe-tutorials/)
-- [decorate a canopy bed](https://diy.allwomenstalk.com/gorgeous-diy-canopy-beds/)
 - [wood pumpkin diy](https://diy.allwomenstalk.com/creatively-unique-diy-pumpkin-craft-projects/)
-- [aztec art projects](https://diy.allwomenstalk.com/amazing-aztec-inspired-craft-projects/)
-- [diy autumn wreaths](https://diy.allwomenstalk.com/fantastic-diy-fall-wreaths/)
-- [hoodie picture ideas](https://diy.allwomenstalk.com/fantastic-diy-hoodie-craft-projects/)
-- [bleach print](https://diy.allwomenstalk.com/brilliant-diy-bleach-printing-projects/)
-- [crafts to do with your boyfriend](https://diy.allwomenstalk.com/cute-and-creative-confetti-crafts/)
+- [decorate a canopy bed](https://diy.allwomenstalk.com/gorgeous-diy-canopy-beds/)
+- [jeenie weenie husband](https://shoes.allwomenstalk.com/fab-diy-shoe-tutorials/)
 - [new york themed room decor](https://diy.allwomenstalk.com/awesome-nyc-inspired-diy-projects/)
+- [aztec art projects](https://diy.allwomenstalk.com/amazing-aztec-inspired-craft-projects/)
+- [crafts to do with your boyfriend](https://diy.allwomenstalk.com/cute-and-creative-confetti-crafts/)
+- [diy autumn wreaths](https://diy.allwomenstalk.com/fantastic-diy-fall-wreaths/)
+- [bleach print](https://diy.allwomenstalk.com/brilliant-diy-bleach-printing-projects/)
+- [hoodie picture ideas](https://diy.allwomenstalk.com/fantastic-diy-hoodie-craft-projects/)
 - [ecouterre](https://diy.allwomenstalk.com/utterly-impressive-diy-projects-to-make-a-bag/)
-- [9 Great Halloween Decorations ...](https://allwomenstalk.com/9-great-halloween-decorations/)
-- [12 Gorgeous DIY Fall Centerpieces ...](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
+- [9 Great Halloween Decorations](https://allwomenstalk.com/9-great-halloween-decorations/)
+- [12 Gorgeous DIY Fall Centerpieces](https://diy.allwomenstalk.com/gorgeous-diy-fall-centerpieces/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Incredible DIY Valentine's Day Crafts You Can Make in under an Hour ..."
-description: "Heart Shaped Wall Art; Cork Heart Decor; Candy Flower Vase; Painted Mason Jars; Lovers in a Tree Wall Art ‌"
+title: "9 Incredible DIY Valentine's Day Crafts You Can Make in under an Hour"
+description: "Whether you are decorating for a party or you are just trying to make your home festive, DIY Valentine's Day decorations are a must!"
 url: "https://diy.allwomenstalk.com/incredible-diy-valentines-day-decorations/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-08-04"
 ---
 
-# 9 Incredible DIY Valentine's Day Crafts You Can Make in under an Hour ...
+# 9 Incredible DIY Valentine's Day Crafts You Can Make in under an Hour
 
 Whether you are decorating for a party or you are just trying to make your home festive, **DIY Valentine's Day decorations** are a must! These decorations are super easy to do, so even if you don't have a crafty thumb (like me!), you'll still be able put these awesome decorations together!
 
@@ -80,18 +80,18 @@ This article was written in collaboration with editor Eliza Martinez
 
 ## Related Posts
 
-- [wood floor painting ideas](https://diy.allwomenstalk.com/fantastic-diy-painted-floor-ideas/)
 - [present toppers christmas](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
-- [fox themed gifts](https://diy.allwomenstalk.com/fabulously-cute-fox-diy-projects/)
-- [valentines banners](https://diy.allwomenstalk.com/delightful-diy-valentines-day-banners/)
 - [diy favour boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
+- [diy glitter nails](https://diy.allwomenstalk.com/glitter-diy-projects-to-add-sparkle-to-your-life/)
+- [ideas for crazy sock day at school](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/)
+- [gloves diy](https://diy.allwomenstalk.com/gorgeous-diy-gloves/)
+- [wood floor painting ideas](https://diy.allwomenstalk.com/fantastic-diy-painted-floor-ideas/)
+- [fox themed gifts](https://diy.allwomenstalk.com/fabulously-cute-fox-diy-projects/)
 - [collar necklace diy](https://jewelry.allwomenstalk.com/video-tutorials-for-diy-collar-necklaces/)
 - [craft of elephant](https://diy.allwomenstalk.com/enchanting-diy-elephant-craft-projects/)
-- [diy glitter nails](https://diy.allwomenstalk.com/glitter-diy-projects-to-add-sparkle-to-your-life/)
-- [gloves diy](https://diy.allwomenstalk.com/gorgeous-diy-gloves/)
-- [ideas for crazy sock day at school](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/)
-- [7 Easy and Affordable Christmas Crafts to Make ...](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
-- [19 Creative Ways to Celebrate Valentine's Day ...](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
+- [valentines banners](https://diy.allwomenstalk.com/delightful-diy-valentines-day-banners/)
+- [7 Easy and Affordable Christmas Crafts to Make](https://lifestyle.allwomenstalk.com/easy-and-affordable-christmas-crafts-to-make/)
+- [19 Creative Ways to Celebrate Valentine's Day](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
 
 ## Site Information
 

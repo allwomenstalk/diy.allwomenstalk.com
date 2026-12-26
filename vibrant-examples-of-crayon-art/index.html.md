@@ -1,12 +1,12 @@
 ---
-title: "36 Vibrant Examples of Crayon Art ..."
-description: "Doctor Who; Little Garden Growing; Picture Frames; Pride; Sunshine"
+title: "36 Vibrant Examples of Crayon Art"
+description: "I think crayon art is kind of awesome, but then, I still love to color on the sly."
 url: "https://diy.allwomenstalk.com/vibrant-examples-of-crayon-art/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 36 Vibrant Examples of Crayon Art ...
+# 36 Vibrant Examples of Crayon Art
 
 I think crayon art is kind of awesome, but then, I still love to color on the sly. You know that tug you feel when you walk by school supplies in the store, and spot that massive box of Crayola? However, there are so many more things to do with crayons these days. Using your hairdryer or even a hot glue gun, you can create some stunningly gorgeous crayon art that looks like it could hang in a gallery. I've tried to capture a few examples that aren't necessarily all over Pinterest. Let me know what you think, if you've ever made art with crayons, and if you have any tips for doing it!
 
@@ -288,18 +288,18 @@ I don't think I'll ever look at crayons the same way again! Are you going to try
 
 ## Related Posts
 
-- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
 - [create your own bunting online free](https://diy.allwomenstalk.com/diy-banners-and-buntings-for-all-occasions/)
-- [ideas for decorating pine cones](https://diy.allwomenstalk.com/pine-cone-crafts-to-add-a-seasonal-touch-to-your-home/)
-- [initial ideas](https://diy.allwomenstalk.com/initial-crafts-to-make-your-mark-with/)
-- [tin man pumpkin ideas](https://diy.allwomenstalk.com/amazing-diy-pumpkins-to-dress-up-your-home/)
-- [popsicle stick turkey craft](https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/)
-- [snow globes diy](https://diy.allwomenstalk.com/diy-snow-globes-to-make-before-christmas/)
+- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
 - [unique towel bar](https://diy.allwomenstalk.com/unique-towel-holders-you-can-make-yourself/)
+- [snow globes diy](https://diy.allwomenstalk.com/diy-snow-globes-to-make-before-christmas/)
+- [tin man pumpkin ideas](https://diy.allwomenstalk.com/amazing-diy-pumpkins-to-dress-up-your-home/)
 - [pilgrim bonnet](https://parenting.allwomenstalk.com/fun-pilgrim-crafts-for-kids-this-thanksgiving/)
+- [initial ideas](https://diy.allwomenstalk.com/initial-crafts-to-make-your-mark-with/)
+- [popsicle stick turkey craft](https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/)
 - [really cool legos](https://parenting.allwomenstalk.com/awesome-lego-creations-to-build-with-your-kids/)
-- [7 Adorable Ways to Recycle Crayons That'll Blow Yo...](https://diy.allwomenstalk.com/ways-to-recycle-crayons/)
-- [8 DIY Rainbow Projects That Are Sure to Make You S...](https://diy.allwomenstalk.com/diy-rainbow-projects-that-are-sure-to-make-you-smile/)
+- [ideas for decorating pine cones](https://diy.allwomenstalk.com/pine-cone-crafts-to-add-a-seasonal-touch-to-your-home/)
+- [7 Adorable Ways to Recycle Crayons That'll Blow You Away](https://diy.allwomenstalk.com/ways-to-recycle-crayons/)
+- [8 DIY Rainbow Projects That Are Sure to Make You Smile](https://diy.allwomenstalk.com/diy-rainbow-projects-that-are-sure-to-make-you-smile/)
 
 ## Site Information
 

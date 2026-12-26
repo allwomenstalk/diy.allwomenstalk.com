@@ -1,12 +1,12 @@
 ---
-title: "7 Great Unconventional Uses for an Ice Cube Tray ..."
-description: "Frozen Herbs; Jelly Shots; Wine Cubes; Jewellery Organisation; Seed Bombs"
+title: "7 Great Unconventional Uses for an Ice Cube Tray"
+description: "There are so many fabulous, handy uses for an ice cube tray other than just making ice!"
 url: "https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Great Unconventional Uses for an Ice Cube Tray ...
+# 7 Great Unconventional Uses for an Ice Cube Tray
 
 There are so many fabulous, handy uses for an ice cube tray other than just making ice! These are just seven, all of which I use regularly, and they make life so much easier. From organisation to DIY crayons, these different uses for an ice cube tray will make you wonder why you hadn’t thought of them! Go wild and experiment!
 
@@ -56,18 +56,18 @@ Who knew ice cube trays were so versatile!? If you think outside the box, there 
 
 ## Related Posts
 
-- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
-- [25 Decorative DIY Coasters You'll Be Proud to Show...](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
-- [27 Wonderful Washi Tape Crafts That You Won't Be A...](https://diy.allwomenstalk.com/wonderful-washi-tape-crafts-that-you-wont-be-able-to-get-enough-of/)
-- [39 Stylish Examples of DIY Wall Art ...](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
 - [hand print crab](https://parenting.allwomenstalk.com/kids-crafts-to-keep-your-kids-entertained-for-hours/)
-- [28 Glitzy Gold-dipped Craft Projects for Your Home...](https://diy.allwomenstalk.com/glitzy-gold-dipped-craft-projects-for-your-home/)
-- [Inventive Things to do with Your Christmas Tree af...](https://diy.allwomenstalk.com/things-to-do-with-your-christmas-tree-after-the-holidays/)
-- [45 "How to Make" Tutorials for All Kinds of Stuff ...](https://diy.allwomenstalk.com/how-to-make-tutorials-for-all-kinds-of-stuff/)
-- [9 Silly Ornaments to Decorate Your Tree with ...](https://funny.allwomenstalk.com/silly-ornaments-to-decorate-your-tree-with/)
-- [7 Simple DIY Projects for Dog Owners ...](https://diy.allwomenstalk.com/simple-diy-projects-for-dog-owners/)
-- [7 Tips for Great Home-Made Ice Cream ...](https://thecrepescafe.com/tips-for-great-home-made-ice-cream/)
-- [7 Ways to Use Milk Cartons ...](https://allwomenstalk.com/7-ways-to-use-milk-cartons/)
+- [39 Stylish Examples of DIY Wall Art](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
+- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
+- [25 Decorative DIY Coasters You'll Be Proud to Show off](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
+- [28 Glitzy Gold-dipped Craft Projects for Your Home](https://diy.allwomenstalk.com/glitzy-gold-dipped-craft-projects-for-your-home/)
+- [27 Wonderful Washi Tape Crafts That You Won't Be Able to Get Enough of](https://diy.allwomenstalk.com/wonderful-washi-tape-crafts-that-you-wont-be-able-to-get-enough-of/)
+- [Inventive Things to do with Your Christmas Tree after the Holidays](https://diy.allwomenstalk.com/things-to-do-with-your-christmas-tree-after-the-holidays/)
+- [45 "How to Make" Tutorials for All Kinds of Stuff](https://diy.allwomenstalk.com/how-to-make-tutorials-for-all-kinds-of-stuff/)
+- [9 Silly Ornaments to Decorate Your Tree with](https://funny.allwomenstalk.com/silly-ornaments-to-decorate-your-tree-with/)
+- [7 Simple DIY Projects for Dog Owners](https://diy.allwomenstalk.com/simple-diy-projects-for-dog-owners/)
+- [7 Tips for Great Home-Made Ice Cream](https://thecrepescafe.com/tips-for-great-home-made-ice-cream/)
+- [7 Ways to Use Milk Cartons](https://allwomenstalk.com/7-ways-to-use-milk-cartons/)
 
 ## Site Information
 

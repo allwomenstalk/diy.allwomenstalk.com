@@ -1,12 +1,12 @@
 ---
-title: "34 Driftwood Crafts to Give a Beachy Feel to Your Home ..."
-description: "Driftwood Hurricanes; Driftwood Suncatcher; Driftwood Candelabra; Driftwood Photo Hanger; Driftwood Boat Ornaments"
+title: "34 Driftwood Crafts to Give a Beachy Feel to Your Home"
+description: "There's something special about things washed up on a beach, which is why driftwood crafts have a little extra to them than over other wood crafts."
 url: "https://diy.allwomenstalk.com/driftwood-crafts-to-give-a-beachy-feel-to-your-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 34 Driftwood Crafts to Give a Beachy Feel to Your Home ...
+# 34 Driftwood Crafts to Give a Beachy Feel to Your Home
 
 There's something special about things washed up on a beach, which is why driftwood crafts have a little extra to them than over other wood crafts. The bits of wood have been weathered and battered by the ocean's waves meaning every piece is unique. And you can make unique pieces for your home with these driftwood crafts.
 
@@ -240,18 +240,18 @@ Are you a beachcomber? What do you like to collect? I think I might start on sea
 
 ## Related Posts
 
-- [bathroom shower curtain design ideas](https://lifestyle.allwomenstalk.com/fantastic-shower-curtains-to-spice-up-your-bathroom/)
 - [peacock themed](https://lifestyle.allwomenstalk.com/awesome-peacock-theme-items-to-inspire-your-life/)
 - [vintage retro kitchen](https://lifestyle.allwomenstalk.com/retro-kitchens-you-can-copy-in-your-home/)
-- [tea towel display ideas](https://food.allwomenstalk.com/adorable-tea-towels-to-make-your-kitchen-stand-out/)
-- [best storage for playroom](https://parenting.allwomenstalk.com/perfect-playroom-storage-ideas/)
-- [mermaid house](https://lifestyle.allwomenstalk.com/magnificent-mermaid-inspired-homes/)
 - [3 way mirror in store](https://diy.allwomenstalk.com/diy-mirrors-that-deserve-more-than-a-second-look/)
-- [cute storage](https://diy.allwomenstalk.com/clever-and-cute-storage-solutions-for-a-kids-room/)
+- [best storage for playroom](https://parenting.allwomenstalk.com/perfect-playroom-storage-ideas/)
 - [spiraling up just like a rich staircase](https://lifestyle.allwomenstalk.com/awe-inspiring-staircases-youll-want-to-copy-in-your-house/)
+- [mermaid house](https://lifestyle.allwomenstalk.com/magnificent-mermaid-inspired-homes/)
+- [tea towel display ideas](https://food.allwomenstalk.com/adorable-tea-towels-to-make-your-kitchen-stand-out/)
+- [cute storage](https://diy.allwomenstalk.com/clever-and-cute-storage-solutions-for-a-kids-room/)
+- [bathroom shower curtain design ideas](https://lifestyle.allwomenstalk.com/fantastic-shower-curtains-to-spice-up-your-bathroom/)
 - [fabric glue for curtains](https://diy.allwomenstalk.com/no-sew-curtains-that-you-can-make-for-your-home/)
-- [10 Pretty Pieces to Bring the Beach into Your Home...](https://allwomenstalk.com/10-pretty-pieces-to-bring-the-beach-into-your-home/)
-- [8 Beach-Themed Projects for the Home ...](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
+- [10 Pretty Pieces to Bring the Beach into Your Home](https://allwomenstalk.com/10-pretty-pieces-to-bring-the-beach-into-your-home/)
+- [8 Beach-Themed Projects for the Home](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
 
 ## Site Information
 

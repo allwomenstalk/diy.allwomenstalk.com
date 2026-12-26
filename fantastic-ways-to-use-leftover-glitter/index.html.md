@@ -1,12 +1,12 @@
 ---
-title: "7 Fantastic Ways to Use Leftover Glitter ..."
-description: "Remake Your Shoes; Make a Wall Hanging; Make a Vase; Bling out Your Lampshade; Revamp Wine Glasses"
+title: "7 Fantastic Ways to Use Leftover Glitter"
+description: "I love glitter as much as the next girl, but there’s always some left, so ways to use leftover glitter always get my radar going."
 url: "https://diy.allwomenstalk.com/fantastic-ways-to-use-leftover-glitter/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fantastic Ways to Use Leftover Glitter ...
+# 7 Fantastic Ways to Use Leftover Glitter
 
 I love glitter as much as the next girl, but there’s always some left, so ways to use leftover glitter always get my radar going. No matter what kind of glitter you have on hand, there’s something fabulous to do with it. If you don’t want to go through the trouble of hunting down good ideas, look no further than my top ways to use leftover glitter.
 
@@ -56,18 +56,18 @@ Do you love glitter? What will you do with your leftovers?
 
 ## Related Posts
 
-- [rock crafts for kids](https://parenting.allwomenstalk.com/cool-and-creative-rock-crafts-for-kids/)
 - [different ways to express creativity](https://inspiration.allwomenstalk.com/awesome-ways-to-express-your-artistic-side/)
-- [rainbow loom bracelet designs](https://diy.allwomenstalk.com/fun-rainbow-loom-bracelets-to-make/)
 - [upcycled christmas gifts](https://diy.allwomenstalk.com/fun-ways-to-upcycle-christmas-cards/)
-- [popsicle stick crafts preschool](https://diy.allwomenstalk.com/great-popsicle-crafts-kids-can-make/)
-- [do it yourself gifts for boyfriend](https://diy.allwomenstalk.com/creative-diy-gifts-for-your-boyfriend/)
-- [embroidered bracelet diy](https://diy.allwomenstalk.com/absolutely-darling-diy-embroidered-jewelry-to-make/)
-- [duct tape creations](https://diy.allwomenstalk.com/awesome-duct-tape-crafts-to-try-today/)
-- [crafts with twigs](https://diy.allwomenstalk.com/fun-and-incredibly-crafty-things-that-you-can-make-using-twigs/)
 - [what to do with scraps of yarn](https://diy.allwomenstalk.com/ace-projects-to-use-up-scraps-of-wool/)
-- [7 Best Uses for Chalkboard Paint ...](https://lifestyle.allwomenstalk.com/best-uses-for-chalkboard-paint/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [rock crafts for kids](https://parenting.allwomenstalk.com/cool-and-creative-rock-crafts-for-kids/)
+- [popsicle stick crafts preschool](https://diy.allwomenstalk.com/great-popsicle-crafts-kids-can-make/)
+- [crafts with twigs](https://diy.allwomenstalk.com/fun-and-incredibly-crafty-things-that-you-can-make-using-twigs/)
+- [duct tape creations](https://diy.allwomenstalk.com/awesome-duct-tape-crafts-to-try-today/)
+- [embroidered bracelet diy](https://diy.allwomenstalk.com/absolutely-darling-diy-embroidered-jewelry-to-make/)
+- [rainbow loom bracelet designs](https://diy.allwomenstalk.com/fun-rainbow-loom-bracelets-to-make/)
+- [do it yourself gifts for boyfriend](https://diy.allwomenstalk.com/creative-diy-gifts-for-your-boyfriend/)
+- [7 Best Uses for Chalkboard Paint](https://lifestyle.allwomenstalk.com/best-uses-for-chalkboard-paint/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 
 ## Site Information
 

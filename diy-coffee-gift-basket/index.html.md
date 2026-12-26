@@ -1,12 +1,12 @@
 ---
-title: "DIY Coffee Gift Basket ..."
-description: "So simple, yet so useful and thoughtful, yet classy without going broke! What is the first thing a person does in the morning? Do they basically sleepwalk to…"
+title: "DIY Coffee Gift Basket"
+description: "So simple, yet so useful and thoughtful, yet classy without going broke! What is the first thing a person does in the morning?"
 url: "https://diy.allwomenstalk.com/diy-coffee-gift-basket/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-10-19"
 ---
 
-# DIY Coffee Gift Basket ...
+# DIY Coffee Gift Basket
 
 So simple, yet so useful and thoughtful, yet classy without going broke! What is the first thing a person does in the morning? Do they basically sleepwalk to the coffee maker and basically nothing else?
 
@@ -31,18 +31,18 @@ Happy coffee theme gift basket making!
 
 ## Related Posts
 
-- [DIY Kitchen Magnets ...](https://diy.allwomenstalk.com/diy-kitchen-magnets/)
-- [This DIY Gift Idea is Pure Genius ...](https://diy.allwomenstalk.com/this-diy-gift-idea-is-pure-genius/)
-- [jar cups](https://diy.allwomenstalk.com/easy-diy-mason-jar-cups/)
-- [DIY Coffee Cup Goodie Gift Idea ...](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift-idea/)
-- [Make Your Own Custom Water Bottle Labels ...](https://diy.allwomenstalk.com/make-your-own-custom-water-bottle-labels/)
-- [How to Dye Easter Eggs with Shaving Cream ...](https://diy.allwomenstalk.com/how-to-dye-easter-eggs-with-shaving-cream/)
-- [How to Make Your Own Paper ...](https://diy.allwomenstalk.com/how-to-make-your-own-paper/)
-- [loreal paris color stylo smoky garnet](https://diy.allwomenstalk.com/diy-t-shirt-pillows-for-a-fun-craft/)
 - [dollar store thanksgiving crafts](https://diy.allwomenstalk.com/thanksgiving-diy-crafts/)
-- [6 Spring Crafts for Everyone ...](https://diy.allwomenstalk.com/six-spring-crafts-for-everyone/)
-- [9 Fun Coffee Bean Crafts ...](https://lifestyle.allwomenstalk.com/fun-coffee-bean-crafts/)
-- [10 Beautiful DIY Baskets ...](https://diy.allwomenstalk.com/beautiful-diy-baskets/)
+- [loreal paris color stylo smoky garnet](https://diy.allwomenstalk.com/diy-t-shirt-pillows-for-a-fun-craft/)
+- [DIY Coffee Cup Goodie Gift Idea](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift-idea/)
+- [jar cups](https://diy.allwomenstalk.com/easy-diy-mason-jar-cups/)
+- [This DIY Gift Idea is Pure Genius](https://diy.allwomenstalk.com/this-diy-gift-idea-is-pure-genius/)
+- [DIY Kitchen Magnets](https://diy.allwomenstalk.com/diy-kitchen-magnets/)
+- [Make Your Own Custom Water Bottle Labels](https://diy.allwomenstalk.com/make-your-own-custom-water-bottle-labels/)
+- [How to Dye Easter Eggs with Shaving Cream](https://diy.allwomenstalk.com/how-to-dye-easter-eggs-with-shaving-cream/)
+- [How to Make Your Own Paper](https://diy.allwomenstalk.com/how-to-make-your-own-paper/)
+- [6 Spring Crafts for Everyone](https://diy.allwomenstalk.com/six-spring-crafts-for-everyone/)
+- [9 Fun Coffee Bean Crafts](https://lifestyle.allwomenstalk.com/fun-coffee-bean-crafts/)
+- [10 Beautiful DIY Baskets](https://diy.allwomenstalk.com/beautiful-diy-baskets/)
 
 ## Site Information
 

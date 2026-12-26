@@ -1,12 +1,12 @@
 ---
-title: "35 Cute , Comfy , and DIY Pillows for Crafty Girls on a Budget ..."
-description: "How to Make a Pillow; How to Make a Zippered Pillow Cover; Easy Envelope Pillow Cover Tutorial; Scrabble Pillows; Pillow Sleeves"
+title: "35 Cute , Comfy , and DIY Pillows for Crafty Girls on a Budget"
+description: "Throw cushions or pillows (whichever you prefer) are a great way to add color to a room, to pull together a decor scheme, to make a statement or just to…"
 url: "https://diy.allwomenstalk.com/cute-cool-and-comfy-pillows-to-diy/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 35 Cute , Comfy , and DIY Pillows for Crafty Girls on a Budget ...
+# 35 Cute , Comfy , and DIY Pillows for Crafty Girls on a Budget
 
 Throw cushions or pillows (whichever you prefer) are a great way to add color to a room, to pull together a decor scheme, to make a statement or just to make a couch more comfy to sit on. Of course, they're also handy to have when watching scary movies. Ever thought of making your own? Here's some ideas.
 
@@ -242,18 +242,18 @@ Well you can never go wrong with hearts and glitter - right?
 
 ## Related Posts
 
-- [adult rosie the riveter halloween costume](https://diy.allwomenstalk.com/cute-halloween-costumes-that-are-easy-to-put-together/)
-- [hobbies.for.women](https://diy.allwomenstalk.com/empowering-hobbies-for-women/)
-- [failed highlights hair](https://hair.allwomenstalk.com/fab-diy-fixes-for-when-your-dye-job-goes-awry/)
-- [marni grinch sweater](https://diy.allwomenstalk.com/diy-your-own-chic-holiday-sweater/)
-- [grace tkor](https://diy.allwomenstalk.com/christmas-diy/)
-- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
-- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
-- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
-- [simple to make christmas cards](https://diy.allwomenstalk.com/simple-diy-christmas-cards-that-are-cheap-and-personal/)
 - [thumbprint craft](https://parenting.allwomenstalk.com/fun-fingerprint-crafts-to-do-with-kids-yours-or-not/)
-- [8 Pillows to Dress up Your Couch ...](https://allwomenstalk.com/8-pillows-to-dress-up-your-couch/)
-- [8 Pretty Pillows to Update Your Space for Spring ....](https://allwomenstalk.com/8-pretty-pillows-to-update-your-space-for-spring/)
+- [widlflower cases](https://diy.allwomenstalk.com/fun-diys-to-bring-color-to-your-life/)
+- [marni grinch sweater](https://diy.allwomenstalk.com/diy-your-own-chic-holiday-sweater/)
+- [crafty christmas ornaments](https://diy.allwomenstalk.com/diy-christmas-ornaments-for-the-crafty-girl/)
+- [easter centerpieces diy](https://diy.allwomenstalk.com/creative-diy-easter-centerpieces-you-and-your-guests-will-love/)
+- [failed highlights hair](https://hair.allwomenstalk.com/fab-diy-fixes-for-when-your-dye-job-goes-awry/)
+- [adult rosie the riveter halloween costume](https://diy.allwomenstalk.com/cute-halloween-costumes-that-are-easy-to-put-together/)
+- [simple to make christmas cards](https://diy.allwomenstalk.com/simple-diy-christmas-cards-that-are-cheap-and-personal/)
+- [grace tkor](https://diy.allwomenstalk.com/christmas-diy/)
+- [hobbies.for.women](https://diy.allwomenstalk.com/empowering-hobbies-for-women/)
+- [8 Pillows to Dress up Your Couch](https://allwomenstalk.com/8-pillows-to-dress-up-your-couch/)
+- [8 Pretty Pillows to Update Your Space for Spring](https://allwomenstalk.com/8-pretty-pillows-to-update-your-space-for-spring/)
 
 ## Site Information
 

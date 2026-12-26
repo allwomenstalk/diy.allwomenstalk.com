@@ -1,12 +1,12 @@
 ---
-title: "18 Christmas DIY Projects That Will Have You Singing Deck the Halls ..."
-description: "Cinnamon Stick Coaster; Flamingo Stockings; Cupcake Liner Christmas Trees; Rhinestone Ornaments; Robot Advent Calendar"
+title: "18 Christmas DIY Projects That Will Have You Singing Deck the Halls"
+description: "Christmas is just around the corner, and before you know it, you will be slurring Christmas carols, waking up swearing off rum and egg nog, and making…"
 url: "https://diy.allwomenstalk.com/christmas-diy-projects-that-will-have-you-singing-deck-the-halls/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 18 Christmas DIY Projects That Will Have You Singing Deck the Halls ...
+# 18 Christmas DIY Projects That Will Have You Singing Deck the Halls
 
 Christmas is just around the corner, and before you know it, you will be slurring Christmas carols, waking up swearing off rum and egg nog, and making countless cute Christmas DIY projects. I have come up with 18 Christmas DIY projects that will have you so inspired this holiday season, some may even mistake you for the jolly man's better half. Holiday DIYs are my absolute favorite, there is really nothing better in my mind. I hope you love them as much as I do.
 
@@ -130,22 +130,20 @@ _ Looking for a simple, affordable yet magical holiday decor DIY? Look no furthe
 
 Sometimes Christmas DIY projects can be time consuming and frustrating. I believe I have chosen 18 fun crafts that will keep you humming "Deck the Halls" the whole way through. Tell me, have I missed any fabulous Christmas DIY projects that you have done or seen online? Please share!
 
-Top Image Source: _theberry.com_
-
 ## Related Posts
 
+- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
+- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
+- [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
+- [winter snow scene](https://diy.allwomenstalk.com/super-cute-diy-snow-scenes/)
+- [cookie sheet advent calendar](https://diy.allwomenstalk.com/awesome-diy-advent-calendars/)
+- [thanksgiving candle centerpieces](https://allwomenstalk.com/8-amazing-thanksgiving-centerpieces/)
 - [winter wreaths diy](https://diy.allwomenstalk.com/wonderful-diy-winter-wreaths/)
 - [diy socks design](https://diy.allwomenstalk.com/sweet-and-adorable-diy-socks/)
-- [thanksgiving candle centerpieces](https://allwomenstalk.com/8-amazing-thanksgiving-centerpieces/)
-- [winter snow scene](https://diy.allwomenstalk.com/super-cute-diy-snow-scenes/)
-- [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
-- [unique holiday wreaths](https://diy.allwomenstalk.com/beautiful-diy-holiday-wreaths/)
-- [felt turkey craft](https://diy.allwomenstalk.com/cute-diy-turkey-crafts/)
-- [cookie sheet advent calendar](https://diy.allwomenstalk.com/awesome-diy-advent-calendars/)
-- [candy cane christmas tree craft](https://diy.allwomenstalk.com/cute-candy-cane-christmas-crafts/)
 - [how to make candle holders](https://diy.allwomenstalk.com/beautiful-diy-votive-candle-holders/)
-- [7 Easy DIY Projects for Teens ...](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
-- [8 Delightful Christmas Crafts ...](https://allwomenstalk.com/8-delightful-christmas-crafts/)
+- [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
+- [7 Easy DIY Projects for Teens](https://allwomenstalk.com/7-easy-diy-projects-for-teens/)
+- [8 Delightful Christmas Crafts](https://allwomenstalk.com/8-delightful-christmas-crafts/)
 
 ## Site Information
 

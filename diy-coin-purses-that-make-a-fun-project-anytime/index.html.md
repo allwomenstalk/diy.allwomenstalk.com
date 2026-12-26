@@ -1,12 +1,12 @@
 ---
-title: "37 DIY Coin Purses That Make a Fun Project Anytime ..."
-description: "Candy Packet Purse; Ms Lipsie the Pocket Girl; Striped Coin Purse; Simple Flap Coin Purse; Mini Coin Purse"
+title: "37 DIY Coin Purses That Make a Fun Project Anytime"
+description: "I was quite surprised by the variety of DIY coin purses I found."
 url: "https://diy.allwomenstalk.com/diy-coin-purses-that-make-a-fun-project-anytime/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-01"
 ---
 
-# 37 DIY Coin Purses That Make a Fun Project Anytime ...
+# 37 DIY Coin Purses That Make a Fun Project Anytime
 
 I was quite surprised by the variety of DIY coin purses I found. From the really simple to very complicated, if you want a craft project you can do in minutes, or one that tasks your fingers and takes hours, there's one for you. Prepare to be inspired by some DIY coin purses.
 
@@ -265,18 +265,18 @@ You'll find thousands of tutorials and patterns online if none of the DIY coin p
 
 ## Related Posts
 
-- [unique towel bar](https://diy.allwomenstalk.com/unique-towel-holders-you-can-make-yourself/)
-- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
+- [crayon art projects](https://diy.allwomenstalk.com/vibrant-examples-of-crayon-art/)
 - [create your own bunting online free](https://diy.allwomenstalk.com/diy-banners-and-buntings-for-all-occasions/)
-- [really cool legos](https://parenting.allwomenstalk.com/awesome-lego-creations-to-build-with-your-kids/)
-- [initial ideas](https://diy.allwomenstalk.com/initial-crafts-to-make-your-mark-with/)
-- [popsicle stick turkey craft](https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/)
+- [paint wine bottle](https://diy.allwomenstalk.com/super-cool-wine-bottle-crafts-that-arent-that-hard-to-make/)
+- [unique towel bar](https://diy.allwomenstalk.com/unique-towel-holders-you-can-make-yourself/)
+- [snow globes diy](https://diy.allwomenstalk.com/diy-snow-globes-to-make-before-christmas/)
 - [tin man pumpkin ideas](https://diy.allwomenstalk.com/amazing-diy-pumpkins-to-dress-up-your-home/)
 - [pilgrim bonnet](https://parenting.allwomenstalk.com/fun-pilgrim-crafts-for-kids-this-thanksgiving/)
-- [snow globes diy](https://diy.allwomenstalk.com/diy-snow-globes-to-make-before-christmas/)
-- [crayon art projects](https://diy.allwomenstalk.com/vibrant-examples-of-crayon-art/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [initial ideas](https://diy.allwomenstalk.com/initial-crafts-to-make-your-mark-with/)
+- [popsicle stick turkey craft](https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/)
+- [really cool legos](https://parenting.allwomenstalk.com/awesome-lego-creations-to-build-with-your-kids/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
 
 ## Site Information
 

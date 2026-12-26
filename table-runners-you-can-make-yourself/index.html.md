@@ -1,12 +1,12 @@
 ---
-title: "30 Table Runners You Can Make Yourself ..."
-description: "Tie Ribbon around Pine Cones; Patchwork Pumpkin; Match the Kitchen; Snowflakes; Quilted"
+title: "30 Table Runners You Can Make Yourself"
+description: "Table runners are an easy way to add personality and style to your table. Making one is one of the easiest projects you'll ever do."
 url: "https://diy.allwomenstalk.com/table-runners-you-can-make-yourself/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-05-27"
 ---
 
-# 30 Table Runners You Can Make Yourself ...
+# 30 Table Runners You Can Make Yourself
 
 Table runners are an easy way to add personality and style to your table. Making one is one of the easiest projects you'll ever do. You can start simple if you're new to sewing or go all out and make something really fancy if you have experience with sewing. Once you figure out your pattern and design, putting table runners together goes pretty quickly, which is really satisfying if you want a project done in a short amount of time. Check out these great choices and you'll be inspired in no time.
 
@@ -216,18 +216,18 @@ Do you use table runners? I really love a good tablecloth, but a runner is a fun
 
 ## Related Posts
 
-- [trash to treasure crafts](https://diy.allwomenstalk.com/trash-to-treasure-projects-to-transform-junk-like-you-wont-believe/)
-- [soapstone coasters](https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/)
-- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
 - [how to decorate wooden snowflakes](https://diy.allwomenstalk.com/snowflake-crafts-to-make-this-winter-something-to-remember/)
+- [soapstone coasters](https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/)
+- [trash to treasure crafts](https://diy.allwomenstalk.com/trash-to-treasure-projects-to-transform-junk-like-you-wont-believe/)
 - [diy fabric crafts](https://diy.allwomenstalk.com/fabric-crafts-that-youll-love-sew-much/)
-- [snowman out of tomato cage](https://diy.allwomenstalk.com/snowman-crafts-that-dont-need-snow/)
-- [winter mason jar crafts](https://diy.allwomenstalk.com/really-cool-things-to-do-with-mason-jars-this-winter/)
-- [alternative for christmas tree](https://diy.allwomenstalk.com/very-cool-very-trendy-very-creative-alternative-christmas-trees/)
-- [coolcrafts](https://diy.allwomenstalk.com/suddenly-cool-crafts-youll-want-to-learn-now/)
+- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
 - [hanukkah diy crafts](https://diy.allwomenstalk.com/crafts-and-diy-decorations-for-hanukkah/)
-- [10 Darling DIY Doormats ...](https://lifestyle.allwomenstalk.com/darling-diy-doormats/)
-- [10 Gorgeous DIY Table Runners ...](https://diy.allwomenstalk.com/gorgeous-diy-table-runners/)
+- [winter mason jar crafts](https://diy.allwomenstalk.com/really-cool-things-to-do-with-mason-jars-this-winter/)
+- [snowman out of tomato cage](https://diy.allwomenstalk.com/snowman-crafts-that-dont-need-snow/)
+- [coolcrafts](https://diy.allwomenstalk.com/suddenly-cool-crafts-youll-want-to-learn-now/)
+- [alternative for christmas tree](https://diy.allwomenstalk.com/very-cool-very-trendy-very-creative-alternative-christmas-trees/)
+- [10 Darling DIY Doormats](https://lifestyle.allwomenstalk.com/darling-diy-doormats/)
+- [10 Gorgeous DIY Table Runners](https://diy.allwomenstalk.com/gorgeous-diy-table-runners/)
 
 ## Site Information
 

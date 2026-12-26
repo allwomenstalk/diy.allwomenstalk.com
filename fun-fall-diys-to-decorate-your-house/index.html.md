@@ -1,12 +1,12 @@
 ---
-title: "21 Fun Fall DIYs to Decorate Your House ..."
-description: "Felt Pumpkin Bats; Pumpkin Diorama; Apothecary Labels; Back Crepe Paper Wreath; Fabric Tape Pumpkins"
+title: "21 Fun Fall DIYs to Decorate Your House"
+description: "What better way to celebrate fall than with some gorgeous new home decor you've made yourself?"
 url: "https://diy.allwomenstalk.com/fun-fall-diys-to-decorate-your-house/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-01"
 ---
 
-# 21 Fun Fall DIYs to Decorate Your House ...
+# 21 Fun Fall DIYs to Decorate Your House
 
 What better way to celebrate fall than with some gorgeous new home decor you've made yourself? I'm not just talking little turkeys made from your handprint, either... these are some pretty fab decor DIYs! (To see the complete instructions, give each image a tap.)
 
@@ -108,18 +108,18 @@ I'd turn these into a garland or wreath. Gorg!
 
 ## Related Posts
 
-- [18 Decor Accent Pieces That Will Glam up Your Home...](https://diy.allwomenstalk.com/decor-accent-pieces-that-will-glam-up-your-home/)
-- [17 Home Decoration Infographics That'll Blow Your ...](https://diy.allwomenstalk.com/home-decoration-infographics-thatll-blow-your-mind/)
-- [Inspiration for a Non-Traditional Holiday Tree Déc...](https://lifestyle.allwomenstalk.com/inspiration-for-a-non-traditional-holiday-tree-decor-scheme/)
-- [Inexpensive Yet Totally Great Ways to Change up Yo...](https://diy.allwomenstalk.com/spruce-up-your-home-in-spring-for-under-20/)
 - [fabulous home decor](https://diy.allwomenstalk.com/fabulous-home-decor-hacks-for-fall/)
-- [21 Updated Wall Decor Ideas to Take You from Dorm ...](https://diy.allwomenstalk.com/updated-wall-decor-to-take-you-from-your-dorm-room-to-your-dream-home/)
-- [10 Ways to Decorate like an Adult Not a Child ...](https://diy.allwomenstalk.com/ways-to-decorate-like-an-adult-instead-of-a-college-kid/)
-- [9 Beautiful Backgrounds to Use for Your Computer ....](https://lifestyle.allwomenstalk.com/beautiful-backgrounds-to-use-for-your-computer/)
-- [Create the Perfect Home Office with These 17 Produ...](https://lifestyle.allwomenstalk.com/create-the-perfect-home-office-with-these-products/)
+- [Inspiration for a Non-Traditional Holiday Tree Décor Scheme](https://lifestyle.allwomenstalk.com/inspiration-for-a-non-traditional-holiday-tree-decor-scheme/)
+- [17 Home Decoration Infographics That'll Blow Your Mind](https://diy.allwomenstalk.com/home-decoration-infographics-thatll-blow-your-mind/)
+- [21 Updated Wall Decor Ideas to Take You from Dorm to Dream Home](https://diy.allwomenstalk.com/updated-wall-decor-to-take-you-from-your-dorm-room-to-your-dream-home/)
+- [18 Decor Accent Pieces That Will Glam up Your Home](https://diy.allwomenstalk.com/decor-accent-pieces-that-will-glam-up-your-home/)
+- [9 Beautiful Backgrounds to Use for Your Computer](https://lifestyle.allwomenstalk.com/beautiful-backgrounds-to-use-for-your-computer/)
+- [10 Ways to Decorate like an Adult Not a Child](https://diy.allwomenstalk.com/ways-to-decorate-like-an-adult-instead-of-a-college-kid/)
+- [Create the Perfect Home Office with These 17 Products](https://lifestyle.allwomenstalk.com/create-the-perfect-home-office-with-these-products/)
+- [Inexpensive Yet Totally Great Ways to Change up Your Home with the Seasons](https://diy.allwomenstalk.com/spruce-up-your-home-in-spring-for-under-20/)
 - [spectacular fish](https://lifestyle.allwomenstalk.com/how-to-set-up-a-spectacular-fish-tank/)
-- [8 Amazing Fall Craft Ideas ...](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [8 Amazing Fall Craft Ideas](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
 
 ## Site Information
 

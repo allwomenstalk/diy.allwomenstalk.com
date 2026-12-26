@@ -1,12 +1,12 @@
 ---
-title: "9 Uses for Turmeric outside the Kitchen ..."
-description: "Scalp Help; Pimp up Your Moisturizer; Soapy; Play Dough; Sprain & Strain"
+title: "9 Uses for Turmeric outside the Kitchen"
+description: "It’s gloriously yellow, it smells great and it has many health benefits, but there are also uses for turmeric outside of eating it."
 url: "https://diy.allwomenstalk.com/uses-for-turmeric-outside-the-kitchen/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 9 Uses for Turmeric outside the Kitchen ...
+# 9 Uses for Turmeric outside the Kitchen
 
 It’s gloriously yellow, it smells great and it has many health benefits, but there are also uses for turmeric outside of eating it. When you next go to the supermarket, I urge you to grab a big bag full and not just a little pot to languish on the shelf, only to come out when you decide to make a curry. There are so many uses for turmeric, a big bag won’t go to waste.
 
@@ -50,18 +50,18 @@ I am loving all these ways to use to turmeric. And this is without touching on t
 
 ## Related Posts
 
-- [7 Reason You Need More Vitamin D in Your Life ...](https://health.allwomenstalk.com/reason-you-need-more-vitamin-d-in-your-life/)
-- [7 Lesser Known Benefits of Zinc ...](https://health.allwomenstalk.com/lesser-known-benefits-of-zinc/)
-- [health benefits from tomatoes](https://health.allwomenstalk.com/health-benefits-of-tomatoes/)
-- [7 Awesome Benefits of Reflexology ...](https://health.allwomenstalk.com/awesome-benefits-of-reflexology/)
-- [7 Healthy Reasons to Drink Kombucha ...](https://health.allwomenstalk.com/healthy-reasons-to-drink-kombucha/)
+- [7 Awesome Benefits of Reflexology](https://health.allwomenstalk.com/awesome-benefits-of-reflexology/)
+- [7 Health Benefits of Eating Quinoa That Will Have You Rushing to Buy It](https://food.allwomenstalk.com/health-benefits-of-eating-quinoa-that-will-have-you-rushing-to-buy-it/)
+- [7 Surprising Health and Beauty Benefits of Consuming Gelatin](https://health.allwomenstalk.com/surprising-health-and-beauty-benefits-of-consuming-gelatin/)
 - [green coffee bean benefit](https://health.allwomenstalk.com/amazing-health-benefits-of-green-coffee-beans/)
-- [7 Health Benefits of Eating Quinoa That Will Have ...](https://food.allwomenstalk.com/health-benefits-of-eating-quinoa-that-will-have-you-rushing-to-buy-it/)
-- [9 Impressive Positives of Acupuncture ...](https://health.allwomenstalk.com/impressive-benefits-of-acupuncture/)
-- [7 Surprising Health and Beauty Benefits of Consumi...](https://health.allwomenstalk.com/surprising-health-and-beauty-benefits-of-consuming-gelatin/)
-- [7 Benefits of Chia Seeds That Will Make You Add It...](https://food.allwomenstalk.com/benefits-of-chia-seeds-that-will-make-you-add-it-to-your-menu/)
-- [7 Surprising Uses for Lemon ...](https://lifestyle.allwomenstalk.com/surprising-uses-for-lemon/)
-- [7 Beauty Uses for Fruit ...](https://allwomenstalk.com/7-beauty-uses-for-fruit/)
+- [health benefits from tomatoes](https://health.allwomenstalk.com/health-benefits-of-tomatoes/)
+- [7 Healthy Reasons to Drink Kombucha](https://health.allwomenstalk.com/healthy-reasons-to-drink-kombucha/)
+- [7 Benefits of Chia Seeds That Will Make You Add It to Your Menu](https://food.allwomenstalk.com/benefits-of-chia-seeds-that-will-make-you-add-it-to-your-menu/)
+- [7 Reason You Need More Vitamin D in Your Life](https://health.allwomenstalk.com/reason-you-need-more-vitamin-d-in-your-life/)
+- [9 Impressive Positives of Acupuncture](https://health.allwomenstalk.com/impressive-benefits-of-acupuncture/)
+- [7 Lesser Known Benefits of Zinc](https://health.allwomenstalk.com/lesser-known-benefits-of-zinc/)
+- [7 Surprising Uses for Lemon](https://lifestyle.allwomenstalk.com/surprising-uses-for-lemon/)
+- [7 Beauty Uses for Fruit](https://allwomenstalk.com/7-beauty-uses-for-fruit/)
 
 ## Site Information
 

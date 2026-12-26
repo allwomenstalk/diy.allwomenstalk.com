@@ -1,12 +1,12 @@
 ---
-title: "12 Festive DIY Felt Ornaments ..."
-description: "Toadstool in an Egg; Ogee; Birdie; Owl; Dala Horse"
+title: "12 Festive DIY Felt Ornaments"
+description: "I'm sure you have already put up your tree but it's not too late to make it more festive using a few DIY felt ornaments."
 url: "https://diy.allwomenstalk.com/festive-diy-felt-ornaments/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 12 Festive DIY Felt Ornaments ...
+# 12 Festive DIY Felt Ornaments
 
 I'm sure you have already put up your tree but it's not too late to make it more festive using a few DIY felt ornaments. We have here 12 beautiful ways to create **handmade felt ornaments**. I guess I don't have to tell you that these are bursting with cute. I bet you will find ways and excuses to display these all year.
 
@@ -110,18 +110,18 @@ Hope you will be able to create some cute things from this list of **DIY felt or
 
 ## Related Posts
 
-- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [diy glitter boots](https://diy.allwomenstalk.com/beautiful-diy-boots/)
-- [diy booths](https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/)
-- [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
-- [how to make monster sock puppets](https://diy.allwomenstalk.com/super-adorable-diy-puppets/)
 - [how to make a fabric belt for a dress](https://diy.allwomenstalk.com/fabulous-diy-belt-projects-to-undertake/)
-- [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
 - [decorating with paper flowers](https://diy.allwomenstalk.com/pretty-diy-paper-flowers/)
+- [diy booths](https://diy.allwomenstalk.com/festive-and-fun-diy-photo-booths/)
+- [how to make monster sock puppets](https://diy.allwomenstalk.com/super-adorable-diy-puppets/)
+- [cute homemade earrings](https://diy.allwomenstalk.com/top-diy-earrings/)
+- [making miniature christmas trees](https://diy.allwomenstalk.com/marvelous-diy-mini-christmas-trees/)
 - [wood christmas tree designs](https://diy.allwomenstalk.com/adorable-diy-wooden-christmas-tree-ideas/)
+- [diy tulle cape](https://diy.allwomenstalk.com/cute-diy-capes-to-make/)
 - [holiday garlands](https://diy.allwomenstalk.com/beautiful-diy-holiday-garlands/)
-- [7 Ideas for Homemade Christmas Ornaments Everyone ...](https://lifestyle.allwomenstalk.com/ideas-for-homemade-christmas-ornaments-everyone-will-be-complementing-on/)
-- [8 Delightful Christmas Crafts ...](https://allwomenstalk.com/8-delightful-christmas-crafts/)
+- [7 Ideas for Homemade Christmas Ornaments Everyone Will Be Complimenting on](https://lifestyle.allwomenstalk.com/ideas-for-homemade-christmas-ornaments-everyone-will-be-complementing-on/)
+- [8 Delightful Christmas Crafts](https://allwomenstalk.com/8-delightful-christmas-crafts/)
 
 ## Site Information
 

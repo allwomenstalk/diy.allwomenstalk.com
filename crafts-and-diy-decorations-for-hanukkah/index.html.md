@@ -1,12 +1,12 @@
 ---
-title: "30 Crafts and DIY Decorations for Hanukkah ..."
-description: "Tissue Paper Sun Catchers; Paper Plate and Clothespin Menorah; Gelt Garland; Felt Menorah; Tin Can Luminaries"
+title: "30 Crafts and DIY Decorations for Hanukkah"
+description: "You've still got a wee bit of time to get busy with some Hanukkah crafts - if you're quick!"
 url: "https://diy.allwomenstalk.com/crafts-and-diy-decorations-for-hanukkah/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-01-05"
 ---
 
-# 30 Crafts and DIY Decorations for Hanukkah ...
+# 30 Crafts and DIY Decorations for Hanukkah
 
 You've still got a wee bit of time to get busy with some Hanukkah crafts - if you're quick! I've pulled together a selection of ideas from the ridiculously easy to the more involved and for kids and adults, so grab your glue gun and scissors and get to work. Here are some Hanukkah crafts and DIY decorations.
 
@@ -217,15 +217,15 @@ Are you ready to get crafting in time for Hanukkah?
 - [winter mason jar crafts](https://diy.allwomenstalk.com/really-cool-things-to-do-with-mason-jars-this-winter/)
 - [snowman out of tomato cage](https://diy.allwomenstalk.com/snowman-crafts-that-dont-need-snow/)
 - [coolcrafts](https://diy.allwomenstalk.com/suddenly-cool-crafts-youll-want-to-learn-now/)
-- [art made out of magazines](https://diy.allwomenstalk.com/crafty-ways-to-use-old-magazines/)
 - [alternative for christmas tree](https://diy.allwomenstalk.com/very-cool-very-trendy-very-creative-alternative-christmas-trees/)
 - [quilted potholders patterns](https://diy.allwomenstalk.com/diy-pot-holders-to-brighten-up-your-kitchen/)
 - [homemade coasters](https://diy.allwomenstalk.com/diy-coasters-that-will-give-you-the-crafting-bug/)
 - [dollar tree glass bottle](https://diy.allwomenstalk.com/amazing-transformations-of-dollar-store-items/)
 - [tension rod shoe rack diy](https://shoes.allwomenstalk.com/delightful-diy-projects-and-hacks-for-shoes/)
 - [clark rubber pool noodles](https://diy.allwomenstalk.com/ingenious-ways-to-use-your-noodle-your-pool-noodle-that-is/)
-- [7 Pretty Hanukkah Decorations ...](https://allwomenstalk.com/7-pretty-hanukkah-decorations/)
-- [8 Fabulous DIY Party Decoration Ideas ...](https://lifestyle.allwomenstalk.com/fabulous-diy-party-decoration-ideas/)
+- [art made out of magazines](https://diy.allwomenstalk.com/crafty-ways-to-use-old-magazines/)
+- [7 Pretty Hanukkah Decorations](https://allwomenstalk.com/7-pretty-hanukkah-decorations/)
+- [8 Fabulous DIY Party Decoration Ideas](https://lifestyle.allwomenstalk.com/fabulous-diy-party-decoration-ideas/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "Coffee Filters: Not Just for Coffee!"
-description: "This DIY is so adorable! The tutorial shows how to make coffee filter wreaths! The most you are going to spend is on the hot glue! Follow along! Searching…"
+description: "This DIY is so adorable! The tutorial shows how to make coffee filter wreaths!"
 url: "https://diy.allwomenstalk.com/coffee-filters-not-just-for-coffee/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2019-02-18"
 ---
 
 # Coffee Filters: Not Just for Coffee!
@@ -20,18 +20,18 @@ I hope you like the video! Happy crafting!
 
 ## Related Posts
 
-- [7 Facts about Coffee ...](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
-- [Drinking Coffee Elsewhere » Folgers Gourmet Blends...](https://allwomenstalk.com/drinking-coffee-elsewhere-folgers-gourmet-blends-so-what/)
-- [9 Things You Did Not Know about Tea ...](https://allwomenstalk.com/nine-things-you-do-not-know-about-tea/)
+- [7 Facts about Coffee](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
+- [Drinking Coffee Elsewhere » Folgers Gourmet Blends » so What?](https://allwomenstalk.com/drinking-coffee-elsewhere-folgers-gourmet-blends-so-what/)
+- [9 Things You Did Not Know about Tea](https://allwomenstalk.com/nine-things-you-do-not-know-about-tea/)
 - [Fond of Bottled Water? It’s Just but a Fad!](https://allwomenstalk.com/fond-of-bottled-water/)
-- [4 Facts about Coffee You Did Not Know ...](https://allwomenstalk.com/7-facts-about-coffee-you-do-not-know/)
-- [8 Everyday Products You Can Use in Original Ways ....](https://allwomenstalk.com/8-everyday-products-you-can-use-in-original-ways/)
-- [9 Common Household Items with Lots of Uses ...](https://lifestyle.allwomenstalk.com/common-household-items-with-lots-of-uses/)
-- [7 Lovely Reasons You Should Always Buy Organic Cof...](https://food.allwomenstalk.com/reasons-to-buy-organic-coffee/)
-- [7 Things You Never Knew Your Coffee Maker Could do...](https://lifestyle.allwomenstalk.com/things-you-never-knew-your-coffee-maker-could-do/)
-- [15 Fun Add-Ins to Put in Your Cup of Tea to Make I...](https://food.allwomenstalk.com/fun-add-ins-to-put-in-your-cup-of-tea-to-make-it-taste-better/)
-- [9 Delicious Herbal Alternatives to Tea and Coffee ...](https://health.allwomenstalk.com/delicious-herbal-alternatives-to-tea-and-coffee-that-taste-divine/)
-- [7 Reasons to Choose Organic Coffee for Your Mornin...](https://health.allwomenstalk.com/reasons-to-choose-organic-coffee-for-your-morning-cuppa/)
+- [4 Facts about Coffee You Did Not Know](https://allwomenstalk.com/7-facts-about-coffee-you-do-not-know/)
+- [8 Everyday Products You Can Use in Original Ways](https://allwomenstalk.com/8-everyday-products-you-can-use-in-original-ways/)
+- [9 Common Household Items with Lots of Uses](https://lifestyle.allwomenstalk.com/common-household-items-with-lots-of-uses/)
+- [7 Lovely Reasons You Should Always Buy Organic Coffee](https://food.allwomenstalk.com/reasons-to-buy-organic-coffee/)
+- [7 Things You Never Knew Your Coffee Maker Could do](https://lifestyle.allwomenstalk.com/things-you-never-knew-your-coffee-maker-could-do/)
+- [15 Fun Add-Ins to Put in Your Cup of Tea to Make It Taste Better](https://food.allwomenstalk.com/fun-add-ins-to-put-in-your-cup-of-tea-to-make-it-taste-better/)
+- [9 Delicious Herbal Alternatives to Tea and Coffee That Taste Divine](https://health.allwomenstalk.com/delicious-herbal-alternatives-to-tea-and-coffee-that-taste-divine/)
+- [7 Reasons to Choose Organic Coffee for Your Morning Cuppa](https://health.allwomenstalk.com/reasons-to-choose-organic-coffee-for-your-morning-cuppa/)
 
 ## Site Information
 

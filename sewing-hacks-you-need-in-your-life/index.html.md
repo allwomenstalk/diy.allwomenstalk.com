@@ -1,12 +1,12 @@
 ---
-title: "18 Totally Cool Sewing Hacks You Need in Your Life ..."
-description: "Ikea Cart? Holds Everything You Need!; How to Sew Binding and Piping; Sewing Buttons by Hand is Easy!; Hairspray = Genius!; Sewing Decorative Thread?"
+title: "18 Totally Cool Sewing Hacks You Need in Your Life"
+description: "My grandma is someone that used to sew everything in the world for me."
 url: "https://diy.allwomenstalk.com/sewing-hacks-you-need-in-your-life/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-12-16"
 ---
 
-# 18 Totally Cool Sewing Hacks You Need in Your Life ...
+# 18 Totally Cool Sewing Hacks You Need in Your Life
 
 My grandma is someone that used to sew everything in the world for me. She had an entire workshop in her basement and now that she is gone, I carry on the tradition all the time. As I was sewing the other day, I thought about what sewing hacks are really out there … and that led to this post! What other sewing hacks are out there that you have?
 
@@ -129,15 +129,15 @@ We all need this!
 - [diy moon](https://diy.allwomenstalk.com/gorgeous-moon-themed-diy-projects/)
 - [dua lipa body pillow](https://diy.allwomenstalk.com/diy-unique-and-quirky-cushions-to-make-for-your-home/)
 - [craftsy](https://diy.allwomenstalk.com/crafting-hacks-to-up-your-craftsy-game/)
-- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
-- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
 - [pottery barn puff](https://diy.allwomenstalk.com/gorgeous-pottery-barn-inspired-diy-projects-that-are-easy-to-do/)
 - [love knitting](https://lifestyle.allwomenstalk.com/knitting-infographics-all-knitting-girls-will-love/)
-- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
+- [gift ideas wood](https://diy.allwomenstalk.com/beautiful-housewarming-gifts-using-scrap-wood/)
 - [cool ideas for pallets](https://diy.allwomenstalk.com/amazing-things-you-can-make-out-of-pallets/)
+- [nautical painting ideas](https://diy.allwomenstalk.com/diy-anchor-home-decor-projects-to-give-your-space-a-whimsical-nautical-vibe/)
+- [tissue paper tulips](https://diy.allwomenstalk.com/celebrate-spring-with-these-diy-paper-flowers/)
 - [black and gold](https://diy.allwomenstalk.com/use-these-diy-ideas-to-transform-your-old-heels/)
-- [7 DIY Clothing Ideas ...](https://allwomenstalk.com/diy-clothing-ideas/)
-- [7 Tutorials on Making Your Own, Super Stylish DIY ...](https://fashion.allwomenstalk.com/tutorials-on-making-your-own-super-stylish-diy-accessories/)
+- [7 DIY Clothing Ideas](https://allwomenstalk.com/diy-clothing-ideas/)
+- [7 Tutorials on Making Your Own, Super Stylish DIY Accessories](https://fashion.allwomenstalk.com/tutorials-on-making-your-own-super-stylish-diy-accessories/)
 
 ## Site Information
 

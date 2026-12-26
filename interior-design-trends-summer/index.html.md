@@ -1,12 +1,12 @@
 ---
-title: "5 Best Interior Design Trends for Summer 2018 ..."
-description: "Wallpapers; Natures Inspiration; Bold and Beautiful; Colorful Kitchens; Rose Gold"
+title: "5 Best Interior Design Trends for Summer 2018"
+description: "Want to know about the interior design trends summer 2018 ? It is not just your body that needs to be summer ready."
 url: "https://diy.allwomenstalk.com/interior-design-trends-summer/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-04-16"
 ---
 
-# 5 Best Interior Design Trends for Summer 2018 ...
+# 5 Best Interior Design Trends for Summer 2018
 
 Want to know about the **interior design trends summer 2018**? It is not just your body that needs to be summer ready. Your home does too. This summer, colors are back and they are not just meant for the accents around the house but also for the main living areas around your dwelling. So are textures, wallpapers, floral hues and metallic finishes. Here are some **interior design trends summer 2018** you need to follow this summer.
 
@@ -32,18 +32,18 @@ Talking about metal, the flavor of metal for this summer is rose gold. You will 
 
 ## Related Posts
 
-- [Health and Wellness Trends That Will Be Big in 201...](https://health.allwomenstalk.com/health-and-wellness-trends-that-will-be-big-in/)
-- [The Interior Trends for 2019 You Need to Know ...](https://diy.allwomenstalk.com/the-interior-trends-for-you-need-to-know/)
-- [The Best Beauty Trend for Your Zodiac Sign in 2019...](https://beauty.allwomenstalk.com/the-best-beauty-trend-for-your-zodiac-sign-in/)
-- [Why Sustainable Fashion is the Future ...](https://fashion.allwomenstalk.com/why-sustainable-fashion-is-the-future/)
-- [The Hottest Colors for Spring Fashion 2019 ...](https://fashion.allwomenstalk.com/the-hottest-colors-for-spring-fashion/)
-- [Top Denim Trends to Follow This Spring ...](https://fashion.allwomenstalk.com/denim-trends-to-follow-this-spring/)
-- [2019 swimwear trends](https://fashion.allwomenstalk.com/the-hot-swimwear-trends-for/)
-- [Top Wellness Trends to Jump on Board of in 2019 .....](https://health.allwomenstalk.com/top-wellness-trends-to-jump-on-board-of-in/)
+- [Health and Wellness Trends That Will Be Big in 2019](https://health.allwomenstalk.com/health-and-wellness-trends-that-will-be-big-in/)
+- [The Interior Trends for 2019 You Need to Know](https://diy.allwomenstalk.com/the-interior-trends-for-you-need-to-know/)
+- [Top Wellness Trends to Jump on Board of in 2019](https://health.allwomenstalk.com/top-wellness-trends-to-jump-on-board-of-in/)
 - [wedding decoration trends of 2019](https://wedding.allwomenstalk.com/top-wedding-dress-trends-of-brides-to-be-need-to-follow/)
-- [The 5 Biggest Fashion Looks for Spring 2019 ...](https://fashion.allwomenstalk.com/the-biggest-fashion-looks-for-spring/)
-- [8 Affordable Spring Trends ...](https://fashion.allwomenstalk.com/affordable-spring-trends/)
-- [8 Hot Trends for the Spring 2011 ...](https://fashion.allwomenstalk.com/hot-trends-for-the-spring/)
+- [The Best Beauty Trend for Your Zodiac Sign in 2019](https://beauty.allwomenstalk.com/the-best-beauty-trend-for-your-zodiac-sign-in/)
+- [The 5 Biggest Fashion Looks for Spring 2019](https://fashion.allwomenstalk.com/the-biggest-fashion-looks-for-spring/)
+- [Why Sustainable Fashion is the Future](https://fashion.allwomenstalk.com/why-sustainable-fashion-is-the-future/)
+- [Top Denim Trends to Follow This Spring](https://fashion.allwomenstalk.com/denim-trends-to-follow-this-spring/)
+- [2019 swimwear trends](https://fashion.allwomenstalk.com/the-hot-swimwear-trends-for/)
+- [The Hottest Colors for Spring Fashion 2019](https://fashion.allwomenstalk.com/the-hottest-colors-for-spring-fashion/)
+- [8 Affordable Spring Trends](https://fashion.allwomenstalk.com/affordable-spring-trends/)
+- [8 Hot Trends for the Spring 2011](https://fashion.allwomenstalk.com/hot-trends-for-the-spring/)
 
 ## Site Information
 

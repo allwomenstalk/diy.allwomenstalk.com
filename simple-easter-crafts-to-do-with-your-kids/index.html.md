@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Easter Crafts to do with Your Kids ..."
-description: "Marbleized Paper Eggs; Cotton Ball Lamb; Tissue and Clothespin Butterflies; Yarn Eggs; Bunny Ears"
+title: "7 Simple Easter Crafts to do with Your Kids"
+description: "Simple Easter crafts are perfect for kids because they can finish a fun project without getting frustrated."
 url: "https://diy.allwomenstalk.com/simple-easter-crafts-to-do-with-your-kids/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-02-19"
 ---
 
-# 7 Simple Easter Crafts to do with Your Kids ...
+# 7 Simple Easter Crafts to do with Your Kids
 
 **Simple Easter crafts** are perfect for kids because they can finish a fun project without getting frustrated. I love to do a quick craft with my kids after school because it gives us a fun activity to share and look forward to. It’s also a great way to create some cute decorations to scatter throughout my home. I know I won’t win any awards from Architectural Digest, but my kids’ creations always make me smile. Here are a few **simple Easter crafts** that you can do in less than hour while also having some fun and creating memories with your little ones.
 
@@ -56,18 +56,18 @@ Do have a favorite Easter craft from your childhood? I love doing crafts with my
 
 ## Related Posts
 
-- [hand print crab](https://parenting.allwomenstalk.com/kids-crafts-to-keep-your-kids-entertained-for-hours/)
-- [25 Decorative DIY Coasters You'll Be Proud to Show...](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
-- [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
-- [7 Creative Easter Egg Projects the Artsy Girl Need...](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
-- [39 Stylish Examples of DIY Wall Art ...](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
 - [how to tuft a headboard](https://diy.allwomenstalk.com/diy-tips-on-how-to-make-a-tufted-headboard/)
-- [7 DIY Easter Projects That Are Fun and Festive ...](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
-- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
-- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
+- [7 Creative Easter Egg Projects the Artsy Girl Needs to Try](https://diy.allwomenstalk.com/creative-easter-egg-projects/)
+- [7 DIY Easter Projects That Are Fun and Festive](https://diy.allwomenstalk.com/diy-easter-projects-that-are-fun-and-festive/)
+- [spring diys](https://diy.allwomenstalk.com/fresh-diy-ideas-perfect-for-spring/)
 - [best crochet projects for beginners](https://diy.allwomenstalk.com/perfect-crochet-projects-for-beginners/)
-- [7 Great Halloween Crafts for Kids ...](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)
-- [7 Halloween Crafts to do with Your Child ...](https://allwomenstalk.com/7-halloween-crafts-to-do-with-your-child/)
+- [uses for ice cube trays](https://diy.allwomenstalk.com/great-unconventional-uses-for-an-ice-cube-tray/)
+- [hand print crab](https://parenting.allwomenstalk.com/kids-crafts-to-keep-your-kids-entertained-for-hours/)
+- [39 Stylish Examples of DIY Wall Art](https://interior.allwomenstalk.com/stylish-examples-of-diy-wall-art/)
+- [finger knitting bracelets](https://jewelry.allwomenstalk.com/easy-diy-jewelry-tutorials-for-accessories-unique-to-you/)
+- [25 Decorative DIY Coasters You'll Be Proud to Show off](https://diy.allwomenstalk.com/decorative-diy-coasters-youll-be-proud-to-show-off/)
+- [7 Great Halloween Crafts for Kids](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)
+- [7 Halloween Crafts to do with Your Child](https://allwomenstalk.com/7-halloween-crafts-to-do-with-your-child/)
 
 ## Site Information
 

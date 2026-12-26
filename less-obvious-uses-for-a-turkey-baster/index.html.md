@@ -1,12 +1,12 @@
 ---
-title: "7 Less Obvious Uses for a Turkey Baster ..."
-description: "Emergency Wine Stopper; Pan Filler; Jelly Delivery; Degrease Sauces and Stocks and Soups (and Anything else); Pancake Shaper"
+title: "7 Less Obvious Uses for a Turkey Baster"
+description: "I’m on a somewhat obsessive quest to find extra uses for everyday and not-so-everyday items and today’s subject is - wait for it - uses for a turkey…"
 url: "https://diy.allwomenstalk.com/less-obvious-uses-for-a-turkey-baster/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2022-07-29"
 ---
 
-# 7 Less Obvious Uses for a Turkey Baster ...
+# 7 Less Obvious Uses for a Turkey Baster
 
 I’m on a somewhat obsessive quest to find extra uses for everyday and not-so-everyday items and today’s subject is - wait for it - uses for a turkey baster. Now if you’re anything like me, your turkey baster comes out once a year – yours probably at Thanksgiving, mine on Christmas Day. After scrabbling around, you find it tucked at the back of the utensil drawer squashed behind your melon baller, cherry pitter, and butter curler. The bulb might be slightly squished, but hey it still does the job. So how about I tell you some less obvious uses for a turkey baster that will stop it being relegated to the realm of barely-used kitchen gadgets.
 
@@ -42,18 +42,18 @@ Hands up who has a new found respect for their turkey baster? And how many are n
 
 ## Related Posts
 
-- [cushaw soup](https://food.allwomenstalk.com/super-delicious-varieties-of-winter-squash/)
-- [what are the uses of cereals](https://food.allwomenstalk.com/genius-ways-to-use-cereal-when-you-cook/)
 - [types of sugar for baking](https://food.allwomenstalk.com/types-of-sugar-every-cook-should-know/)
-- [recipes using grapefruit juice](https://food.allwomenstalk.com/tart-and-tangy-grapefruit-recipes/)
-- [egg power sandwich pokemon](https://food.allwomenstalk.com/steps-for-getting-the-perfect-meatballs-every-time/)
 - [chowder types](https://food.allwomenstalk.com/ingredients-that-are-perfect-for-chowder/)
-- [what food is eaten on australia day?](https://food.allwomenstalk.com/recipes-to-celebrate-australia-day/)
-- [list of freezer meals](https://food.allwomenstalk.com/tasty-freezer-meals-for-your-busiest-night/)
 - [root vegetable season](https://food.allwomenstalk.com/seasonal-root-vegetable-recipes-youll-love/)
+- [egg power sandwich pokemon](https://food.allwomenstalk.com/steps-for-getting-the-perfect-meatballs-every-time/)
 - [quiche zum brunch](https://food.allwomenstalk.com/quiche-recipes-for-your-next-brunch-party/)
-- [7 Interesting Uses for Coffee ...](https://allwomenstalk.com/7-interesting-uses-for-coffee/)
-- [7 Tasty Things to Make with Pumpkin ...](https://allwomenstalk.com/7-tasty-things-to-make-with-pumpkin/)
+- [list of freezer meals](https://food.allwomenstalk.com/tasty-freezer-meals-for-your-busiest-night/)
+- [what are the uses of cereals](https://food.allwomenstalk.com/genius-ways-to-use-cereal-when-you-cook/)
+- [cushaw soup](https://food.allwomenstalk.com/super-delicious-varieties-of-winter-squash/)
+- [what food is eaten on australia day?](https://food.allwomenstalk.com/recipes-to-celebrate-australia-day/)
+- [recipes using grapefruit juice](https://food.allwomenstalk.com/tart-and-tangy-grapefruit-recipes/)
+- [7 Interesting Uses for Coffee](https://allwomenstalk.com/7-interesting-uses-for-coffee/)
+- [7 Tasty Things to Make with Pumpkin](https://allwomenstalk.com/7-tasty-things-to-make-with-pumpkin/)
 
 ## Site Information
 

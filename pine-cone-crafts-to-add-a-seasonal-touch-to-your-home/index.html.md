@@ -1,12 +1,12 @@
 ---
-title: "35 Pine Cone Crafts to Add a Seasonal Touch to Your Home ..."
-description: "Pine Cone Table Decorations; Snowy Chocolate Pine Cones; Homemade Pine Cone Bird Feeders; Handprint Turkey; Pine Porch Pots"
+title: "35 Pine Cone Crafts to Add a Seasonal Touch to Your Home"
+description: "Pine cone crafts are such a fun fall and winter activity."
 url: "https://diy.allwomenstalk.com/pine-cone-crafts-to-add-a-seasonal-touch-to-your-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 35 Pine Cone Crafts to Add a Seasonal Touch to Your Home ...
+# 35 Pine Cone Crafts to Add a Seasonal Touch to Your Home
 
 Pine cone crafts are such a fun fall and winter activity. If you're lucky enough to live near pine woods, there's an abundant supply and if not, you can buy packets of them in craft stores and online. Pine cones make a lovely addition to fall and winter homes in all sorts of ways. Buckle up, my friends, 'cos we're going on a ride through a pine cone crafts collection.
 
@@ -249,18 +249,18 @@ I'm all enthused now. Who's going pine cone collecting this weekend then?
 
 ## Related Posts
 
-- [trash to treasure crafts](https://diy.allwomenstalk.com/trash-to-treasure-projects-to-transform-junk-like-you-wont-believe/)
-- [how to decorate wooden snowflakes](https://diy.allwomenstalk.com/snowflake-crafts-to-make-this-winter-something-to-remember/)
-- [hanukkah diy crafts](https://diy.allwomenstalk.com/crafts-and-diy-decorations-for-hanukkah/)
-- [making table runners](https://diy.allwomenstalk.com/table-runners-you-can-make-yourself/)
-- [diy fabric crafts](https://diy.allwomenstalk.com/fabric-crafts-that-youll-love-sew-much/)
-- [cute diy decorations](https://diy.allwomenstalk.com/cute-diy-christmas-decorations-you-can-make-at-home/)
-- [soapstone coasters](https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/)
-- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
-- [itty bitty advent calendar](https://diy.allwomenstalk.com/ideas-for-your-advent-calendar-this-year/)
 - [folding paper napkin](https://food.allwomenstalk.com/tutorials-for-how-to-fold-napkins/)
-- [5 Great DIY Projects to Bring Spring to Your Home ...](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
-- [7 DIY Centerpieces for Your Home ...](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
+- [itty bitty advent calendar](https://diy.allwomenstalk.com/ideas-for-your-advent-calendar-this-year/)
+- [cute diy decorations](https://diy.allwomenstalk.com/cute-diy-christmas-decorations-you-can-make-at-home/)
+- [making table runners](https://diy.allwomenstalk.com/table-runners-you-can-make-yourself/)
+- [how to decorate wooden snowflakes](https://diy.allwomenstalk.com/snowflake-crafts-to-make-this-winter-something-to-remember/)
+- [soapstone coasters](https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/)
+- [trash to treasure crafts](https://diy.allwomenstalk.com/trash-to-treasure-projects-to-transform-junk-like-you-wont-believe/)
+- [diy fabric crafts](https://diy.allwomenstalk.com/fabric-crafts-that-youll-love-sew-much/)
+- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
+- [hanukkah diy crafts](https://diy.allwomenstalk.com/crafts-and-diy-decorations-for-hanukkah/)
+- [5 Great DIY Projects to Bring Spring to Your Home](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
+- [7 DIY Centerpieces for Your Home](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
 
 ## Site Information
 

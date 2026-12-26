@@ -1,12 +1,12 @@
 ---
-title: "10 Beautiful DIY Votive Candle Holders ..."
-description: "Laced Cement; Glitter; Glass Pebble; Apples; Film Negative"
+title: "10 Beautiful DIY Votive Candle Holders"
+description: "DIY Votive Candle Holders are fantastic projects for the weekend."
 url: "https://diy.allwomenstalk.com/beautiful-diy-votive-candle-holders/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 10 Beautiful DIY Votive Candle Holders ...
+# 10 Beautiful DIY Votive Candle Holders
 
 DIY Votive Candle Holders are fantastic projects for the weekend. If you want your Thanksgiving celebration next week to be extra special, I think you will want to make a few of these** DIY votive candle holders; **beautiful lighting is key to a lovely dinner party. Happy crafting!
 
@@ -86,18 +86,18 @@ Got other ideas for making cute **DIY votive candle holders**? We'd love to hear
 
 ## Related Posts
 
-- [valentines decorations diy](https://diy.allwomenstalk.com/incredible-diy-valentines-day-decorations/)
 - [thanksgiving diy wreath](https://diy.allwomenstalk.com/beautiful-diy-thanksgiving-wreaths/)
-- [present toppers christmas](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
-- [diy glitter nails](https://diy.allwomenstalk.com/glitter-diy-projects-to-add-sparkle-to-your-life/)
-- [gloves diy](https://diy.allwomenstalk.com/gorgeous-diy-gloves/)
 - [diy owl](https://diy.allwomenstalk.com/diy-owl-crafts-to-make/)
-- [diy favour boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
 - [diy candle projects](https://diy.allwomenstalk.com/gorgeous-diy-holiday-candle-projects/)
 - [cute hats](https://diy.allwomenstalk.com/cute-and-chic-diy-hats-and-caps-to-make/)
+- [valentines decorations diy](https://diy.allwomenstalk.com/incredible-diy-valentines-day-decorations/)
+- [present toppers christmas](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
+- [diy favour boxes](https://diy.allwomenstalk.com/delightful-diy-gift-boxes/)
+- [diy glitter nails](https://diy.allwomenstalk.com/glitter-diy-projects-to-add-sparkle-to-your-life/)
 - [ideas for crazy sock day at school](https://diy.allwomenstalk.com/insanely-adorable-diy-sock-toys/)
-- [7 Beautifully Charming DIY Wedding Centerpieces .....](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
-- [7 DIY Centerpieces for Your Home ...](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
+- [gloves diy](https://diy.allwomenstalk.com/gorgeous-diy-gloves/)
+- [7 Beautifully Charming DIY Wedding Centerpieces](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
+- [7 DIY Centerpieces for Your Home](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
 
 ## Site Information
 

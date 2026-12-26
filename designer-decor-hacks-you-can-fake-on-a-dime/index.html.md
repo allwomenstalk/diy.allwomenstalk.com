@@ -1,12 +1,12 @@
 ---
-title: "Designer Decor Hacks You Can Fake for Less for Girls on a Budget ..."
-description: "Add Pantry Shelves to a Blank Wall; Use an Ironing Board as a Table; Make Picture Frames out of Tape; Put up Some Paint Chips"
+title: "Designer Decor Hacks You Can Fake for Less for Girls on a Budget"
+description: "I love home décor. Homeownership has seriously inspired by nesting instincts."
 url: "https://diy.allwomenstalk.com/designer-decor-hacks-you-can-fake-on-a-dime/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2020-12-15"
 ---
 
-# Designer Decor Hacks You Can Fake for Less for Girls on a Budget ...
+# Designer Decor Hacks You Can Fake for Less for Girls on a Budget
 
 I love home décor. Homeownership has seriously inspired by nesting instincts. The problem is that décor is kind of expensive. You see all these gorgeous items from places like Anthropologie or even Bed Bath & Beyond and IKEA, and they're sooo expensive! I mean, they're expensive whether you've got a mortgage or just rent to worry about, which means that sometimes, you have to get a little clever. A little inventive. A little DIY-ish. You need to become besties with a variety of affordable home décor hacks – like these!
 
@@ -116,18 +116,18 @@ What's the best, cheapest home décor hack you've ever tried?
 
 ## Related Posts
 
-- [boys bedroom idea](https://diy.allwomenstalk.com/boys-bedroom-ideas/)
-- [my homier home](https://diy.allwomenstalk.com/ways-to-make-your-dorm-room-homier/)
-- [drab room](https://diy.allwomenstalk.com/brighten-your-home-for-under-50-for-girls-bored-of-drab/)
 - [office inspo](https://money.allwomenstalk.com/awesome-home-office-inspo-for-people-working-from-home/)
-- [harry potter lamp shades](https://teen.allwomenstalk.com/things-you-need-for-a-harry-potter-bedroom/)
-- [rose gold bedroom accessories](https://diy.allwomenstalk.com/rose-gold-decor-ideas/)
-- [boho chic room decor](https://diy.allwomenstalk.com/boho-chic-decor-ideas/)
-- [do i look better in warm or cool colors](https://fashion.allwomenstalk.com/warm-or-cool-learn-to-find-your-best-colors/)
 - [gypsy decorating style](https://diy.allwomenstalk.com/boho-chic-bedroom-deco-tips-for-girls-with-a-gypsy-soul/)
 - [devi designs t.j. maxx](https://lifestyle.allwomenstalk.com/cutest-affordable-easter-decor-to-get-your-home-instagram-ready/)
-- [35 Amazing DIY Home Decor Projects to Spruce up Yo...](https://diy.allwomenstalk.com/amazing-diy-home-decor-projects-to-spruce-up-your-space/)
-- [Kick-Ass Money Tips for Girls Who Want to Splurge ...](https://money.allwomenstalk.com/healthy-and-cost-effective-ways-to-splurge/)
+- [do i look better in warm or cool colors](https://fashion.allwomenstalk.com/warm-or-cool-learn-to-find-your-best-colors/)
+- [drab room](https://diy.allwomenstalk.com/brighten-your-home-for-under-50-for-girls-bored-of-drab/)
+- [boho chic room decor](https://diy.allwomenstalk.com/boho-chic-decor-ideas/)
+- [boys bedroom idea](https://diy.allwomenstalk.com/boys-bedroom-ideas/)
+- [rose gold bedroom accessories](https://diy.allwomenstalk.com/rose-gold-decor-ideas/)
+- [my homier home](https://diy.allwomenstalk.com/ways-to-make-your-dorm-room-homier/)
+- [harry potter lamp shades](https://teen.allwomenstalk.com/things-you-need-for-a-harry-potter-bedroom/)
+- [35 Amazing DIY Home Decor Projects to Spruce up Your Space](https://diy.allwomenstalk.com/amazing-diy-home-decor-projects-to-spruce-up-your-space/)
+- [Kick-Ass Money Tips for Girls Who Want to Splurge without Breaking the Bank](https://money.allwomenstalk.com/healthy-and-cost-effective-ways-to-splurge/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Video Tutorial for DIY Designed Coffee Cups ..."
-description: "Whether you are a stay-at-home Mom wanting to do something with the kids, a bored teenager wanting something creative to do, in the gift-giving spirit, have a…"
+title: "Video Tutorial for DIY Designed Coffee Cups"
+description: ", this is a really cute tutorial. Watch as a Mother learns by experience the best way to create DIY designed coffee cups."
 url: "https://diy.allwomenstalk.com/video-tutorial-for-diy-designed-coffee-cups/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# Video Tutorial for DIY Designed Coffee Cups ...
+# Video Tutorial for DIY Designed Coffee Cups
 
 Whether you are a stay-at-home Mom wanting to do something with the kids, a bored teenager wanting something creative to do, in the gift-giving spirit, have a bunch of plain coffee cups you'd like to give a makeover, etc., this is a really cute tutorial.
 
@@ -15,6 +15,7 @@ Watch as a Mother learns by experience the best way to create DIY designed coffe
 CafeMom Studios
 Published on Feb 28, 2014
 
+_
 Do not use regualar sharpies. Do not bake in the oven. As you now know, doing so does not turn out too good.
 
 She found out that porcelain sharpie markers work the best. Simply design and you have a creation!
@@ -23,24 +24,24 @@ Give to a relative or friend so that they can think of you every time that they 
 
 The following is the Amazon link to buy the sharpie pens:
 
-_amazon.com_
+amazon.com_
 
 Thank you for watching!
 
 ## Related Posts
 
+- [Video Tutorial for DIY Coffee Bean Crafts](https://diy.allwomenstalk.com/video-tutorial-for-diy-coffee-bean-crafts/)
+- [DIY Floating Storage for Organization That Doesn't Take up Tons of Space](https://diy.allwomenstalk.com/diy-floating-storage-for-organization-that-doesnt-take-up-tons-of-space/)
 - [diy coffee gift basket](https://diy.allwomenstalk.com/diy-coffee-gift-basket/)
-- [jar cups](https://diy.allwomenstalk.com/easy-diy-mason-jar-cups/)
-- [Video Tutorial for DIY Coffee Bean Crafts ...](https://diy.allwomenstalk.com/video-tutorial-for-diy-coffee-bean-crafts/)
 - [dollar store thanksgiving crafts](https://diy.allwomenstalk.com/thanksgiving-diy-crafts/)
-- [DIY Floating Storage for Organization That Doesn't...](https://diy.allwomenstalk.com/diy-floating-storage-for-organization-that-doesnt-take-up-tons-of-space/)
 - [loreal paris color stylo smoky garnet](https://diy.allwomenstalk.com/diy-t-shirt-pillows-for-a-fun-craft/)
-- [This DIY Gift Idea is Pure Genius ...](https://diy.allwomenstalk.com/this-diy-gift-idea-is-pure-genius/)
-- [DIY Coffee Cup Goodie Gift Idea ...](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift-idea/)
-- [Make Your Own Custom Water Bottle Labels ...](https://diy.allwomenstalk.com/make-your-own-custom-water-bottle-labels/)
-- [DIY Kitchen Magnets ...](https://diy.allwomenstalk.com/diy-kitchen-magnets/)
-- [Video Tutorial for Diy Dessert Cups 🥄 ...](https://diy.allwomenstalk.com/tutorial-for-diy-dessert-cups/)
-- [Video Tutorial for Personalized Wine Glasses ...](https://diy.allwomenstalk.com/tutorial-for-personalized-wine-glasses/)
+- [DIY Coffee Cup Goodie Gift Idea](https://diy.allwomenstalk.com/diy-coffee-cup-goodie-gift-idea/)
+- [jar cups](https://diy.allwomenstalk.com/easy-diy-mason-jar-cups/)
+- [This DIY Gift Idea is Pure Genius](https://diy.allwomenstalk.com/this-diy-gift-idea-is-pure-genius/)
+- [DIY Kitchen Magnets](https://diy.allwomenstalk.com/diy-kitchen-magnets/)
+- [Make Your Own Custom Water Bottle Labels](https://diy.allwomenstalk.com/make-your-own-custom-water-bottle-labels/)
+- [Video Tutorial for Diy Dessert Cups 🥄](https://diy.allwomenstalk.com/tutorial-for-diy-dessert-cups/)
+- [Video Tutorial for Personalized Wine Glasses](https://diy.allwomenstalk.com/tutorial-for-personalized-wine-glasses/)
 
 ## Site Information
 

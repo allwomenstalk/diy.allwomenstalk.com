@@ -1,12 +1,12 @@
 ---
-title: "35 Ways to Recycle Old CDs ..."
-description: "CD Mosaic Mirror; Mosaic Tile Birdbath; CD Art; Mosaic Address Plaque; Votive"
+title: "35 Ways to Recycle Old CDs"
+description: "The digital revolution hasn't quite yet killed off the CD."
 url: "https://diy.allwomenstalk.com/ways-to-recycle-old-cds/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 35 Ways to Recycle Old CDs ...
+# 35 Ways to Recycle Old CDs
 
 The digital revolution hasn't quite yet killed off the CD. No matter how great it is to instantly download tunes, there's nothing quite like the art of an album sleeve, being able to read all the info and of course, having the lyrics so you can sing along. If however, you have digitalized everything, you might have a pile of old CDs and no know what to do with them. Enter me, stage left, with a few ideas.
 
@@ -259,18 +259,18 @@ I’m precious about my CDs and won’t be getting rid of them! I still have all
 
 ## Related Posts
 
-- [storage bins dollar general](https://diy.allwomenstalk.com/a-trip-to-the-dollar-store-and-you-can-get-your-whole-house-organized/)
-- [lazy life hacks](https://lifestyle.allwomenstalk.com/life-hacks-you-must-know-if-youre-lazy/)
 - [cat isn't using litter box](https://lifestyle.allwomenstalk.com/tips-to-try-if-your-cat-isnt-using-his-litter-box/)
+- [how to fix a zipper on a wallet](https://diy.allwomenstalk.com/things-that-will-unstick-a-stuck-zipper/)
+- [drawer organization ideas](https://diy.allwomenstalk.com/easy-examples-of-drawer-organization-that-will-make-your-life-easier/)
+- [the desk apprentice rotating desk organizer](https://lifestyle.allwomenstalk.com/desk-organizers-to-keep-your-stuff-in-order/)
+- [storage bins dollar general](https://diy.allwomenstalk.com/a-trip-to-the-dollar-store-and-you-can-get-your-whole-house-organized/)
 - [sea turtle soap dispenser](https://beauty.allwomenstalk.com/soap-dispensers-to-clean-up-your-act/)
 - [uses of kitchen scissors](https://food.allwomenstalk.com/great-uses-for-kitchen-shears/)
 - [weekend cleaning service](https://diy.allwomenstalk.com/ways-to-not-spend-the-whole-weekend-cleaning-when-you-work-all-week/)
 - [lint roller use](https://diy.allwomenstalk.com/great-ways-to-use-lint-rollers-around-the-house/)
-- [how to fix a zipper on a wallet](https://diy.allwomenstalk.com/things-that-will-unstick-a-stuck-zipper/)
-- [drawer organization ideas](https://diy.allwomenstalk.com/easy-examples-of-drawer-organization-that-will-make-your-life-easier/)
-- [the desk apprentice rotating desk organizer](https://lifestyle.allwomenstalk.com/desk-organizers-to-keep-your-stuff-in-order/)
-- [7 Ways to Be Eco-friendly ...](https://lifestyle.allwomenstalk.com/ways-to-be-eco-friendly/)
-- [8 Ways to Pass on Old Books ...](https://allwomenstalk.com/8-ways-to-pass-on-old-books/)
+- [lazy life hacks](https://lifestyle.allwomenstalk.com/life-hacks-you-must-know-if-youre-lazy/)
+- [7 Ways to Be Eco-friendly](https://lifestyle.allwomenstalk.com/ways-to-be-eco-friendly/)
+- [8 Ways to Pass on Old Books](https://allwomenstalk.com/8-ways-to-pass-on-old-books/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "39 Genius DIY Cork Projects That Will Make You Wish You Drank More Wine"
-description: "Wine Cork Necklace Rack; Cork Pumpkin; Cork Trivet; Cork Art; Cork Tray"
+description: "With the holiday season right around the corner, you know the wine will be flowing a bit more freely—making now the absolute best time to explore…"
 url: "https://diy.allwomenstalk.com/cork-crafts-that-will-make-you-wish-you-drank-more-wine/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2026-07-21"
 ---
 
 # 39 Genius DIY Cork Projects That Will Make You Wish You Drank More Wine
@@ -307,18 +307,18 @@ Cork crafts look like a lot of fun and you can produce some interesting items. S
 
 ## Related Posts
 
-- [annie lawless diet](https://food.allwomenstalk.com/days-worth-of-fresh-smoothie-recipes-to-help-kick-off-the-year-right/)
-- [mom alcohol drink](https://food.allwomenstalk.com/fruity-cocktails-to-make-any-day-feel-like-summertime/)
-- [low sugar holiday drink](https://food.allwomenstalk.com/healthy-holiday-drinks-that-wont-pack-on-pounds/)
-- [advantages and disadvantages of moet](https://food.allwomenstalk.com/champagne-labels-every-fizz-lover-should-know/)
+- [what is a nog](https://food.allwomenstalk.com/cheers-its-national-egg-nog-day/)
 - [festive mocktail recipes](https://food.allwomenstalk.com/fabulous-festive-cocktails-and-mocktails/)
+- [low sugar holiday drink](https://food.allwomenstalk.com/healthy-holiday-drinks-that-wont-pack-on-pounds/)
+- [mom alcohol drink](https://food.allwomenstalk.com/fruity-cocktails-to-make-any-day-feel-like-summertime/)
+- [annie lawless diet](https://food.allwomenstalk.com/days-worth-of-fresh-smoothie-recipes-to-help-kick-off-the-year-right/)
+- [advantages and disadvantages of moet](https://food.allwomenstalk.com/champagne-labels-every-fizz-lover-should-know/)
 - [twilight bubble tea](https://food.allwomenstalk.com/oh-joy-marvelous-tea-recipes-for-all-seasons/)
 - [parfait ingredients](https://food.allwomenstalk.com/yogurt-parfaits-to-make-your-morning-special/)
-- [valentines drinks names](https://food.allwomenstalk.com/valentines-day-cocktails-for-all-ages/)
 - [guinness mousse](https://food.allwomenstalk.com/you-have-to-see-how-many-ways-you-can-eat-guinness-for-st-patricks-day/)
-- [what is a nog](https://food.allwomenstalk.com/cheers-its-national-egg-nog-day/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [valentines drinks names](https://food.allwomenstalk.com/valentines-day-cocktails-for-all-ages/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Handy Household Hints from Your Grandparents ..."
-description: "Make a Pen Work; Threading a Needle; Loosening a Ring; Coffee Stains; Newspaper"
+title: "7 Handy Household Hints from Your Grandparents"
+description: "There are some brilliant household hints from your grandparents. The older generation know a thing or two when it comes to practical little tips."
 url: "https://diy.allwomenstalk.com/handy-household-hints-from-your-grandparents/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Handy Household Hints from Your Grandparents ...
+# 7 Handy Household Hints from Your Grandparents
 
 There are some brilliant household hints from your grandparents. The older generation know a thing or two when it comes to practical little tips. They didn't have modern conveniences at their disposal, and had to find ways of making what they did have last as long as possible. Try these household hints from your grandparents to solve any little problems in the home.
 
@@ -42,18 +42,18 @@ Older generations knew some very useful tips, so make use of them yourself. They
 
 ## Related Posts
 
-- [9 Effortless Ways to Go Green and Help the Environ...](https://lifestyle.allwomenstalk.com/effortless-ways-to-go-green-and-help-the-environment/)
-- [7 Easy Ways to Produce Less Garbage ...](https://lifestyle.allwomenstalk.com/easy-ways-to-produce-less-garbage/)
-- [11 Alternative Ways to Use Dryer Sheets ...](https://diy.allwomenstalk.com/alternative-ways-to-use-dryer-sheets/)
-- [11 Everyday Items You Need to Clean Now ...](https://diy.allwomenstalk.com/everyday-items-you-need-to-clean-now/)
-- [7 DIY Cleaning Products That Will save You Money ....](https://diy.allwomenstalk.com/diy-cleaning-products-that-will-save-you-money/)
-- [7 Household Items That Are Hazardous Waste ...](https://lifestyle.allwomenstalk.com/household-items-that-are-hazardous-waste/)
-- [7 Steps to Help You Have an Organized Laundry Room...](https://diy.allwomenstalk.com/steps-to-help-you-have-an-organized-laundry-room/)
+- [9 Effortless Ways to Go Green and Help the Environment](https://lifestyle.allwomenstalk.com/effortless-ways-to-go-green-and-help-the-environment/)
+- [7 Easy Ways to Produce Less Garbage](https://lifestyle.allwomenstalk.com/easy-ways-to-produce-less-garbage/)
+- [11 Everyday Items You Need to Clean Now](https://diy.allwomenstalk.com/everyday-items-you-need-to-clean-now/)
+- [7 Household Items That Are Hazardous Waste](https://lifestyle.allwomenstalk.com/household-items-that-are-hazardous-waste/)
+- [11 Alternative Ways to Use Dryer Sheets](https://diy.allwomenstalk.com/alternative-ways-to-use-dryer-sheets/)
+- [Expert Steps to Cleaning Your Computer Keyboard like a Pro](https://diy.allwomenstalk.com/steps-to-cleaning-your-computer-keyboard/)
+- [7 Steps to Help You Have an Organized Laundry Room](https://diy.allwomenstalk.com/steps-to-help-you-have-an-organized-laundry-room/)
 - [hacks to get paint out of carpet](https://diy.allwomenstalk.com/cleaning-hacks-that-cost-a-few-pennies/)
-- [7 Effortless Ways to Take Care of Your Knives so T...](https://food.allwomenstalk.com/effortless-ways-to-take-care-of-your-knives-so-they-last-forever/)
-- [Expert Steps to Cleaning Your Computer Keyboard li...](https://diy.allwomenstalk.com/steps-to-cleaning-your-computer-keyboard/)
-- [8 Great Tips for Stay-at-Home Moms ...](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
-- [5 Green Thumb Tips ...](https://gardening.allwomenstalk.com/5-green-thumb-tips/)
+- [7 DIY Cleaning Products That Will save You Money](https://diy.allwomenstalk.com/diy-cleaning-products-that-will-save-you-money/)
+- [7 Effortless Ways to Take Care of Your Knives so They Last Forever](https://food.allwomenstalk.com/effortless-ways-to-take-care-of-your-knives-so-they-last-forever/)
+- [8 Great Tips for Stay-at-Home Moms](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
+- [5 Green Thumb Tips](https://gardening.allwomenstalk.com/5-green-thumb-tips/)
 
 ## Site Information
 

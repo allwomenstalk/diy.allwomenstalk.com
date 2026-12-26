@@ -1,12 +1,12 @@
 ---
-title: "9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas ..."
-description: "Cone Shaped Bags; Unsweetened Cocoa Powder; Dry Milk; Sweetener; Chocolate Chips"
+title: "9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas"
+description: "If you’ve ever seen those cute, dry, pre-made cocoa mixes that people give as gifts, I’d like to share with you how to make your own DIY cocoa mix."
 url: "https://diy.allwomenstalk.com/diy-cocoa-mix-ingredients-to-keep-you-warm-this-christmas/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas ...
+# 9 DIY Cocoa Mix Ingredients to Keep You Warm This Christmas
 
 If you’ve ever seen those cute, dry, pre-made cocoa mixes that people give as gifts, I’d like to share with you how to make your own DIY cocoa mix. I like to give these as gifts, but you can also just keep the mix at home for anytime you want a hot cocoa drink. These mixes do make fun gifts to hand out during Christmas, or the winter in general. These DIY cocoa mix gifts are really easy to make and you can customize them however you want. Grab some creativity, and make a list of these ingredients. Then, just head to the store, get your supplies and package these cocoa mixes up for someone special. All they’ll have to do is add water to make it when they’re ready to drink it up!
 
@@ -68,18 +68,18 @@ If you have a fun recipe for your own hot chocolate mix, feel free to share whic
 
 ## Related Posts
 
-- [7 Tips for Delicious Home-Made Hot Chocolate ...](https://cooking.allwomenstalk.com/tips-for-delicious-home-made-hot-chocolate/)
-- [10 Quick Ways to Jazz up Hot Chocolate ...](https://cooking.allwomenstalk.com/quick-ways-to-jazz-up-hot-chocolate/)
-- [7 Best Hot Chocolate Recipes ...](https://cooking.allwomenstalk.com/best-hot-chocolate-recipes/)
-- [5 Holiday Cocktails That Will Keep You Cozy ...](https://lifestyle.allwomenstalk.com/holiday-cocktails-that-will-keep-you-cozy/)
-- [7 Tips for Making Hot Chocolate ...](https://allwomenstalk.com/7-tips-for-making-hot-chocolate/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [10 Cozy Drinks for Chilly Weather ...](https://eatial.com/cozy-drinks-for-chilly-weather/)
-- [8 Fun & Warm Drinks to Make This Winter ...](https://food.allwomenstalk.com/fun-warm-drinks-to-make-this-winter/)
-- [10 Moan-inducing Winter Dessert Recipes to Make .....](https://food.allwomenstalk.com/moan-inducing-winter-dessert-recipes-to-make/)
-- [9 Decadent Chocolate Recipes ...](https://food.allwomenstalk.com/decadent-chocolate-recipes/)
-- [8 Easy Steps to Make Hot Chocolate ...](https://food.allwomenstalk.com/easy-steps-to-make-hot-chocolate/)
-- [9 Fun Chocolate Drink Recipes to Give a Try ...](https://food.allwomenstalk.com/fun-chocolate-drink-recipes-to-give-a-try/)
+- [7 Tips for Delicious Home-Made Hot Chocolate](https://cooking.allwomenstalk.com/tips-for-delicious-home-made-hot-chocolate/)
+- [10 Quick Ways to Jazz up Hot Chocolate](https://cooking.allwomenstalk.com/quick-ways-to-jazz-up-hot-chocolate/)
+- [7 Best Hot Chocolate Recipes](https://cooking.allwomenstalk.com/best-hot-chocolate-recipes/)
+- [5 Holiday Cocktails That Will Keep You Cozy](https://lifestyle.allwomenstalk.com/holiday-cocktails-that-will-keep-you-cozy/)
+- [7 Tips for Making Hot Chocolate](https://allwomenstalk.com/7-tips-for-making-hot-chocolate/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [10 Cozy Drinks for Chilly Weather](https://eatial.com/cozy-drinks-for-chilly-weather/)
+- [8 Fun & Warm Drinks to Make This Winter](https://food.allwomenstalk.com/fun-warm-drinks-to-make-this-winter/)
+- [10 Moan-inducing Winter Dessert Recipes to Make](https://food.allwomenstalk.com/moan-inducing-winter-dessert-recipes-to-make/)
+- [9 Decadent Chocolate Recipes](https://food.allwomenstalk.com/decadent-chocolate-recipes/)
+- [8 Easy Steps to Make Hot Chocolate](https://food.allwomenstalk.com/easy-steps-to-make-hot-chocolate/)
+- [9 Fun Chocolate Drink Recipes to Give a Try](https://food.allwomenstalk.com/fun-chocolate-drink-recipes-to-give-a-try/)
 
 ## Site Information
 

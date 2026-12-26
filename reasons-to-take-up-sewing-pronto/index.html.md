@@ -1,12 +1,12 @@
 ---
-title: "Proof You Need to Take up Sewing Pronto ..."
-description: "Fabulous Fashions; Therapy with Thimbles; Unleash Your Creativity; Simple (Well, Sort of); Unique"
+title: "Proof You Need to Take up Sewing Pronto"
+description: "I have to say, as much as my mother used to try and encourage me to take up sewing when I was younger, I was reluctant to do so, but I have now realized…"
 url: "https://diy.allwomenstalk.com/reasons-to-take-up-sewing-pronto/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Proof You Need to Take up Sewing Pronto ...
+# Proof You Need to Take up Sewing Pronto
 
 I have to say, as much as my mother used to try and encourage me to take up sewing when I was younger, I was reluctant to do so, but I have now realized there really are many reasons to take up sewing pronto. Now that I have started to sew, my mother loves to whisper "I told you so" under her breath, but that's what mothers do I suppose! She was right though and I wish I had taken it up earlier, but I won't tell her that and hey, I'm sitting comfortably at Sewing Central now so here are my reasons to take up sewing.
 
@@ -42,18 +42,18 @@ How about you, has anyone else caught the sewing bug? I think I may be hooked!
 
 ## Related Posts
 
-- [9 Geometrical Patterned Outfits ...](https://fashion.allwomenstalk.com/geometrical-patterned-outfits/)
-- [fashion checklist](https://streetstyle.allwomenstalk.com/style-101-heres-your-fall-shopping-checklist/)
-- [bf closet](https://streetstyle.allwomenstalk.com/pieces-to-snag-from-your-bfs-closet-for-a-cool-look/)
-- [7 Comfortably Stylish Outfits for Long Haul Trips ...](https://travel.allwomenstalk.com/comfortably-stylish-outfits-for-long-haul-trips/)
-- [23 Fantastic Bathrobes to Wear around the House .....](https://fashion.allwomenstalk.com/fantastic-bathrobes-to-wear-around-the-house/)
-- [7 Adorable High-waisted Outfits to Recreate This F...](https://streetstyle.allwomenstalk.com/adorable-high-waisted-outfits-to-recreate-this-fall/)
-- [lacy skirts](https://streetstyle.allwomenstalk.com/trend-alert-white-lace-skirts/)
-- [Lillian Eve Brings Fierce, Five-Free Colors for Fa...](https://nails.allwomenstalk.com/lillian-eve-brings-fierce-five-free-colors-for-fall/)
 - [good shoes for festivals](https://fashion.allwomenstalk.com/festival-fashion-must-haves/)
-- [Instantly Add Spice to Even the Most Basic Outfits...](https://fashion.allwomenstalk.com/ways-to-spice-up-a-basic-outfit/)
-- [Don't Screw around, do It Yourself ...](https://celebs.allwomenstalk.com/dont-screw-around-do-it-yourself/)
-- [10 Staple Fashion Tips Every Woman Must Know ...](https://fashion.allwomenstalk.com/staple-fashion-tips-every-woman-must-know/)
+- [lacy skirts](https://streetstyle.allwomenstalk.com/trend-alert-white-lace-skirts/)
+- [bf closet](https://streetstyle.allwomenstalk.com/pieces-to-snag-from-your-bfs-closet-for-a-cool-look/)
+- [fashion checklist](https://streetstyle.allwomenstalk.com/style-101-heres-your-fall-shopping-checklist/)
+- [7 Adorable High-waisted Outfits to Recreate This Fall](https://streetstyle.allwomenstalk.com/adorable-high-waisted-outfits-to-recreate-this-fall/)
+- [9 Geometrical Patterned Outfits](https://fashion.allwomenstalk.com/geometrical-patterned-outfits/)
+- [7 Comfortably Stylish Outfits for Long Haul Trips](https://travel.allwomenstalk.com/comfortably-stylish-outfits-for-long-haul-trips/)
+- [Instantly Add Spice to Even the Most Basic Outfits](https://fashion.allwomenstalk.com/ways-to-spice-up-a-basic-outfit/)
+- [Lillian Eve Brings Fierce, Five-Free Colors for Fall](https://nails.allwomenstalk.com/lillian-eve-brings-fierce-five-free-colors-for-fall/)
+- [23 Fantastic Bathrobes to Wear around the House](https://fashion.allwomenstalk.com/fantastic-bathrobes-to-wear-around-the-house/)
+- [Don't Screw around, do It Yourself](https://celebs.allwomenstalk.com/dont-screw-around-do-it-yourself/)
+- [10 Staple Fashion Tips Every Woman Must Know](https://fashion.allwomenstalk.com/staple-fashion-tips-every-woman-must-know/)
 
 ## Site Information
 

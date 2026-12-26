@@ -1,9 +1,9 @@
 ---
 title: "7 Creative and Easy DIY Things to Make with Sea Shells"
-description: "Candles; Light; Pillows; Soap Dish; Jewelry"
+description: "There are plenty of decorative things to make with sea shells."
 url: "https://diy.allwomenstalk.com/crafty-things-to-make-with-sea-shells/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2026-05-26"
 ---
 
 # 7 Creative and Easy DIY Things to Make with Sea Shells
@@ -68,18 +68,18 @@ Next time you visit the beach, don’t forget to collect enough shells for all o
 
 ## Related Posts
 
-- [6 Crafty Ideas to Share with the Kids ...](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
-- [7 Perfect Crafts for Teens ...](https://allwomenstalk.com/7-perfect-crafts-for-teens/)
-- [7 Craft Ideas for Little Kids ...](https://allwomenstalk.com/7-craft-ideas-for-little-kids/)
-- [9 Charming Craft Projects for a Beach Holiday ...](https://lifestyle.allwomenstalk.com/charming-craft-projects-for-a-beach-holiday/)
-- [9 Pretty Nautical Style Pieces to DIY ...](https://lifestyle.allwomenstalk.com/pretty-nautical-style-pieces-to-diy/)
-- [10 Sweet DIY Sea Glass Crafts ...](https://lifestyle.allwomenstalk.com/sweet-diy-sea-glass-crafts/)
-- [7 Recycled Craft Ideas ...](https://diy.allwomenstalk.com/recycled-craft-ideas/)
-- [7 Easter Craft Ideas ...](https://lifestyle.allwomenstalk.com/easter-craft-ideas/)
-- [7 Fashion Crafts for Teens ...](https://diy.allwomenstalk.com/fashion-crafts-for-teens/)
+- [6 Crafty Ideas to Share with the Kids](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [7 Perfect Crafts for Teens](https://allwomenstalk.com/7-perfect-crafts-for-teens/)
+- [7 Craft Ideas for Little Kids](https://allwomenstalk.com/7-craft-ideas-for-little-kids/)
+- [9 Charming Craft Projects for a Beach Holiday](https://lifestyle.allwomenstalk.com/charming-craft-projects-for-a-beach-holiday/)
+- [9 Pretty Nautical Style Pieces to DIY](https://lifestyle.allwomenstalk.com/pretty-nautical-style-pieces-to-diy/)
+- [10 Sweet DIY Sea Glass Crafts](https://lifestyle.allwomenstalk.com/sweet-diy-sea-glass-crafts/)
+- [7 Recycled Craft Ideas](https://diy.allwomenstalk.com/recycled-craft-ideas/)
+- [7 Easter Craft Ideas](https://lifestyle.allwomenstalk.com/easter-craft-ideas/)
+- [7 Fashion Crafts for Teens](https://diy.allwomenstalk.com/fashion-crafts-for-teens/)
 
 ## Site Information
 

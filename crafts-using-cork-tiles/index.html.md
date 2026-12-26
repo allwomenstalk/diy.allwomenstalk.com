@@ -1,12 +1,12 @@
 ---
-title: "16 Crafts Using Cork Tiles ..."
-description: "DIY Cork Board Map; Turn the Back of an Old Chair into Corkboards; Personalized Mod Podge Coasters; DIY Memo Board; Inspiration Board"
+title: "16 Crafts Using Cork Tiles"
+description: "Cork tiles are so easy to find at crafts stores and there are loads of fun things you can do with them."
 url: "https://diy.allwomenstalk.com/crafts-using-cork-tiles/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 16 Crafts Using Cork Tiles ...
+# 16 Crafts Using Cork Tiles
 
 Cork tiles are so easy to find at crafts stores and there are loads of fun things you can do with them. There are literally hundreds of wine bottle cork projects, but if you're looking for something a little bit different, I think you'll find it here. With so many choices, the only trouble will be which project you want to do first. Get ready to be inspired. And as always, feel free to let me know how it goes.
 
@@ -124,18 +124,18 @@ What other cork tile crafts can you add to this list? Do you see a craft you wan
 
 ## Related Posts
 
-- [felt pin cushion](https://diy.allwomenstalk.com/stuck-for-places-to-put-your-pins-try-these-diy-pincushions/)
 - [what can you do with mod podge](https://diy.allwomenstalk.com/crafts-to-show-your-love-for-mod-podge/)
-- [sewing machine covers in shape of a caravan](https://diy.allwomenstalk.com/fun-and-fancy-sewing-machine-covers/)
-- [fringe shirt diy](https://diy.allwomenstalk.com/dazzling-diy-fringe-accessories-to-try-your-hand-at/)
 - [what to do with old crochet tablecloths](https://diy.allwomenstalk.com/youll-be-charmed-when-you-see-what-you-can-make-with-doilies/)
-- [cute bookmark diy](https://diy.allwomenstalk.com/save-my-page-cute-diy-bookmarks-to-make-use/)
 - [altoids box crafts](https://diy.allwomenstalk.com/oh-wow-look-at-all-the-things-you-can-make-with-altoids-tins/)
-- [diy bookbag](https://diy.allwomenstalk.com/stylishly-cute-diy-backpacks-that-you-can-make-yourself/)
-- [diy tire furniture](https://diy.allwomenstalk.com/some-of-the-best-repurpose-projects-i-have-seen-things-to-do-with-old-tires/)
 - [horseshoe heart art](https://diy.allwomenstalk.com/horseshoe-crafts-to-try-your-luck-with/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [8 Gorgeous Arts and Crafts Supplies ...](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
+- [diy tire furniture](https://diy.allwomenstalk.com/some-of-the-best-repurpose-projects-i-have-seen-things-to-do-with-old-tires/)
+- [cute bookmark diy](https://diy.allwomenstalk.com/save-my-page-cute-diy-bookmarks-to-make-use/)
+- [sewing machine covers in shape of a caravan](https://diy.allwomenstalk.com/fun-and-fancy-sewing-machine-covers/)
+- [felt pin cushion](https://diy.allwomenstalk.com/stuck-for-places-to-put-your-pins-try-these-diy-pincushions/)
+- [diy bookbag](https://diy.allwomenstalk.com/stylishly-cute-diy-backpacks-that-you-can-make-yourself/)
+- [fringe shirt diy](https://diy.allwomenstalk.com/dazzling-diy-fringe-accessories-to-try-your-hand-at/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [8 Gorgeous Arts and Crafts Supplies](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
 
 ## Site Information
 

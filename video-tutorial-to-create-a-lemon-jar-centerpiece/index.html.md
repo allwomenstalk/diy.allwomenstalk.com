@@ -1,12 +1,12 @@
 ---
-title: "Video Tutorial to Create a Lemon Jar Centerpiece ..."
-description: "Although the YouTube video suggests for a centerpiece, I think the DIY lemon jar is attractive for any room in the house! Then, the video suggests using real…"
+title: "Video Tutorial to Create a Lemon Jar Centerpiece"
+description: "Although the YouTube video suggests for a centerpiece, I think the DIY lemon jar is attractive for any room in the house!"
 url: "https://diy.allwomenstalk.com/video-tutorial-to-create-a-lemon-jar-centerpiece/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-10-19"
 ---
 
-# Video Tutorial to Create a Lemon Jar Centerpiece ...
+# Video Tutorial to Create a Lemon Jar Centerpiece
 
 Although the YouTube video suggests for a centerpiece, I think the DIY lemon jar is attractive for any room in the house!
 
@@ -20,18 +20,18 @@ I hope you like!
 
 ## Related Posts
 
-- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
 - [diy christmas mugs](https://diy.allwomenstalk.com/diy-christmas-gift-mugs-on-the-cheap/)
-- [unbelievably gorgeous](https://diy.allwomenstalk.com/unbelievably-gorgeous-diy-flower-wreath/)
 - [whimsical snowman](https://diy.allwomenstalk.com/how-to-make-a-cute-snowman-wreath/)
-- [diy tree bookshelf](https://diy.allwomenstalk.com/perfect-diy-tutorial-for-a-bookshelf-using-dollar-store-kitchen-supplies/)
 - [diy christmas candy jar ideas](https://diy.allwomenstalk.com/how-to-make-a-festive-christmas-candy-jar/)
+- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
 - [diy designer books](https://diy.allwomenstalk.com/designer-magazine-bookmarks-you-can-make-for-a-quick-diy-project/)
-- [crate bench](https://diy.allwomenstalk.com/diy-furniture-making-a-crate-bench-on-a-budget/)
 - [cupcake wrapper wreath](https://diy.allwomenstalk.com/adorable-diy-cupcake-liner-wreath/)
 - [wreath bags](https://diy.allwomenstalk.com/easy-plastic-sandwich-bag-wreath-tutorial/)
-- [7 Beautifully Charming DIY Wedding Centerpieces .....](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
-- [7 DIY Centerpieces for Your Home ...](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
+- [unbelievably gorgeous](https://diy.allwomenstalk.com/unbelievably-gorgeous-diy-flower-wreath/)
+- [crate bench](https://diy.allwomenstalk.com/diy-furniture-making-a-crate-bench-on-a-budget/)
+- [diy tree bookshelf](https://diy.allwomenstalk.com/perfect-diy-tutorial-for-a-bookshelf-using-dollar-store-kitchen-supplies/)
+- [7 Beautifully Charming DIY Wedding Centerpieces](https://wedding.allwomenstalk.com/beautifully-charming-diy-wedding-centerpieces/)
+- [7 DIY Centerpieces for Your Home](https://lifestyle.allwomenstalk.com/diy-centerpieces-for-your-home/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Make Your Dorm Room Seem Bigger ..."
-description: "Use Natural Light; Or Any Light at All; Keep the Walls Clean; Build up; Mirrors"
+title: "7 Ways to Make Your Dorm Room Seem Bigger"
+description: "Let's face it, all college students could take advantage of these ways to make your dorm room seem bigger."
 url: "https://diy.allwomenstalk.com/ways-to-make-your-dorm-room-seem-bigger/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Make Your Dorm Room Seem Bigger ...
+# 7 Ways to Make Your Dorm Room Seem Bigger
 
 Let's face it, all college students could take advantage of these ways to make your dorm room seem bigger. Even if you have a large room by dorm standards, you probably still feel cramped into a closet sized room. With these ways to make your dorm room seem bigger, you can turn your space into your own personal college palace.
 
@@ -42,18 +42,18 @@ It will take some time and decoration skills to make your dorm room finally seem
 
 ## Related Posts
 
-- [office fall decorations](https://lifestyle.allwomenstalk.com/fabulous-fall-decorating-ideas-for-your-home/)
-- [how to decorate my room as a student](https://diy.allwomenstalk.com/easy-ways-to-decorate-your-student-room/)
 - [spectacular homes](https://lifestyle.allwomenstalk.com/spectacular-houses-youd-love-to-live-in/)
-- [alex pardee backpack](https://lifestyle.allwomenstalk.com/fabulous-and-colorful-art-prints-to-brighten-your-walls/)
-- [pink play houses](https://parenting.allwomenstalk.com/unbelievable-play-houses-that-youll-want-to-live-in/)
-- [inviting home](https://lifestyle.allwomenstalk.com/super-ways-to-make-your-home-inviting/)
-- [what are relaxing colors](https://lifestyle.allwomenstalk.com/most-relaxing-paint-colors-for-your-bedroom/)
 - [baroque furniture black](https://lifestyle.allwomenstalk.com/pieces-of-baroque-furniture-to-add-to-your-home/)
-- [target owl pillow](https://lifestyle.allwomenstalk.com/adorable-owl-housewares-for-a-ridiculously-cute-home/)
 - [bold color furniture](https://diy.allwomenstalk.com/cute-ways-to-add-mood-boosting-bold-colors-to-your-home/)
-- [7 Tips to Make an Apartment Look Bigger ...](https://allwomenstalk.com/7-tips-to-make-an-apartment-look-bigger/)
-- [7 Ways to Give Any Room a Quick Makeover ...](https://diy.allwomenstalk.com/ways-to-give-any-room-a-quick-makeover/)
+- [how to decorate my room as a student](https://diy.allwomenstalk.com/easy-ways-to-decorate-your-student-room/)
+- [inviting home](https://lifestyle.allwomenstalk.com/super-ways-to-make-your-home-inviting/)
+- [office fall decorations](https://lifestyle.allwomenstalk.com/fabulous-fall-decorating-ideas-for-your-home/)
+- [target owl pillow](https://lifestyle.allwomenstalk.com/adorable-owl-housewares-for-a-ridiculously-cute-home/)
+- [alex pardee backpack](https://lifestyle.allwomenstalk.com/fabulous-and-colorful-art-prints-to-brighten-your-walls/)
+- [what are relaxing colors](https://lifestyle.allwomenstalk.com/most-relaxing-paint-colors-for-your-bedroom/)
+- [pink play houses](https://parenting.allwomenstalk.com/unbelievable-play-houses-that-youll-want-to-live-in/)
+- [7 Tips to Make an Apartment Look Bigger](https://allwomenstalk.com/7-tips-to-make-an-apartment-look-bigger/)
+- [7 Ways to Give Any Room a Quick Makeover](https://diy.allwomenstalk.com/ways-to-give-any-room-a-quick-makeover/)
 
 ## Site Information
 

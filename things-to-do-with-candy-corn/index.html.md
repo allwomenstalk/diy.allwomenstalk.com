@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do with Candy Corn ..."
-description: "Gift It; Make a Cute Craft; Use It as a Fall Centerpiece; Decorate Cupcakes with It; Make a Fun Fall Garland"
+title: "7 Things to do with Candy Corn"
+description: "Here are 7 cool things to do with candy corn in honor of Thanksgiving being right around the corner!"
 url: "https://diy.allwomenstalk.com/things-to-do-with-candy-corn/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2021-11-15"
 ---
 
-# 7 Things to do with Candy Corn ...
+# 7 Things to do with Candy Corn
 
 Here are 7 cool things to do with candy corn in honor of Thanksgiving being right around the corner! Nothing says “fall” or “Thanksgiving” quite like candy corn does! It’s so bright and colorful, and there are so many inventive and creative ways to use it! Some of the things to do with candy corn are actually more fun than eating it, if you can believe that! So please see my list below for 7 things to do with candy corn, and then jump in on these fabulous ideas and get started!
 
@@ -56,18 +56,18 @@ I hope this list of ideas for things to do with candy corn has been inspiring! I
 
 ## Related Posts
 
-- [7 Scrumptious Pumpkin Recipes ...](https://cooking.allwomenstalk.com/scrumptious-pumpkin-recipes/)
-- [7 Amazingly Delicious Things You Can do with Marsh...](https://food.allwomenstalk.com/amazingly-delicious-things-you-can-do-with-marshmallows/)
-- [5 Ideas on Carving Pumpkins ...](https://gardening.allwomenstalk.com/5-ideas-on-carving-pumpkins/)
-- [7 Tasty Things to Make with Pumpkin ...](https://allwomenstalk.com/7-tasty-things-to-make-with-pumpkin/)
-- [7 Tasty Uses for Candy Canes ...](https://allwomenstalk.com/7-tasty-uses-for-candy-canes/)
-- [9 Delicious Fall Treats to Make ...](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
-- [7 Interesting Uses for Kool Aid ...](https://diy.allwomenstalk.com/interesting-uses-for-kool-aid/)
-- [7 Awesome Things to do with Weird Vegetables ...](https://food.allwomenstalk.com/awesome-things-to-do-with-weird-vegetables/)
-- [7 Ways to Decorate Pumpkins for a Creative Hallowe...](https://diy.allwomenstalk.com/ways-to-decorate-pumpkins-for-a-creative-halloween/)
-- [7 Creepy Snacks to Serve at Your Halloween Party ....](https://food.allwomenstalk.com/creepy-snacks-to-serve-at-your-halloween-party/)
-- [7 Things to Make with Canned Pumpkin This Fall and...](https://food.allwomenstalk.com/things-to-make-with-canned-pumpkin-this-fall-and-winter/)
-- [7 Things to Add to Your Cornbread Tonight ...](https://food.allwomenstalk.com/things-to-add-to-your-cornbread-tonight/)
+- [7 Scrumptious Pumpkin Recipes](https://cooking.allwomenstalk.com/scrumptious-pumpkin-recipes/)
+- [7 Amazingly Delicious Things You Can do with Marshmallows](https://food.allwomenstalk.com/amazingly-delicious-things-you-can-do-with-marshmallows/)
+- [5 Ideas on Carving Pumpkins](https://gardening.allwomenstalk.com/5-ideas-on-carving-pumpkins/)
+- [7 Tasty Things to Make with Pumpkin](https://allwomenstalk.com/7-tasty-things-to-make-with-pumpkin/)
+- [7 Tasty Uses for Candy Canes](https://allwomenstalk.com/7-tasty-uses-for-candy-canes/)
+- [9 Delicious Fall Treats to Make](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
+- [7 Interesting Uses for Kool Aid](https://diy.allwomenstalk.com/interesting-uses-for-kool-aid/)
+- [7 Awesome Things to do with Weird Vegetables](https://food.allwomenstalk.com/awesome-things-to-do-with-weird-vegetables/)
+- [7 Ways to Decorate Pumpkins for a Creative Halloween](https://diy.allwomenstalk.com/ways-to-decorate-pumpkins-for-a-creative-halloween/)
+- [7 Creepy Snacks to Serve at Your Halloween Party](https://food.allwomenstalk.com/creepy-snacks-to-serve-at-your-halloween-party/)
+- [7 Things to Make with Canned Pumpkin This Fall and Winter](https://food.allwomenstalk.com/things-to-make-with-canned-pumpkin-this-fall-and-winter/)
+- [7 Things to Add to Your Cornbread Tonight](https://food.allwomenstalk.com/things-to-add-to-your-cornbread-tonight/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "28 Awesome Sets of Coasters You Can Make at Home ..."
-description: "Christmas Trees; Reversible Wood Coasters with Soapstone Chalk; Colorful Sleeves Using Felt; Nintendo and Ninja Turtles; Anatomical"
+title: "28 Awesome Sets of Coasters You Can Make at Home"
+description: "I'm sort of picky about my furniture so coasters are something I have all over the place. I don't want rings on my good wood or my counter tops."
 url: "https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/"
 category: "diy"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 28 Awesome Sets of Coasters You Can Make at Home ...
+# 28 Awesome Sets of Coasters You Can Make at Home
 
 I'm sort of picky about my furniture so coasters are something I have all over the place. I don't want rings on my good wood or my counter tops. Plus, coasters are fun [coffee table decor](https://diy.allwomenstalk.com/coffee-table-decor-ideas-that-dont-require-a-home-stylist/) when they aren't in use. Turns out making coasters is pretty easy to do and they make great gifts as well. Check out all of these great choices and let me know which ones you decide to put together.
 
@@ -206,18 +206,18 @@ Do you use coasters in your home? What do they look like?
 
 ## Related Posts
 
-- [alternative for christmas tree](https://diy.allwomenstalk.com/very-cool-very-trendy-very-creative-alternative-christmas-trees/)
-- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
-- [diy fabric crafts](https://diy.allwomenstalk.com/fabric-crafts-that-youll-love-sew-much/)
-- [coolcrafts](https://diy.allwomenstalk.com/suddenly-cool-crafts-youll-want-to-learn-now/)
-- [snowman out of tomato cage](https://diy.allwomenstalk.com/snowman-crafts-that-dont-need-snow/)
-- [quilted potholders patterns](https://diy.allwomenstalk.com/diy-pot-holders-to-brighten-up-your-kitchen/)
 - [trash to treasure crafts](https://diy.allwomenstalk.com/trash-to-treasure-projects-to-transform-junk-like-you-wont-believe/)
+- [diy fabric crafts](https://diy.allwomenstalk.com/fabric-crafts-that-youll-love-sew-much/)
+- [styrofoam christmas tree craft ideas](https://diy.allwomenstalk.com/diy-christmas-trees-of-all-sorts/)
 - [hanukkah diy crafts](https://diy.allwomenstalk.com/crafts-and-diy-decorations-for-hanukkah/)
 - [winter mason jar crafts](https://diy.allwomenstalk.com/really-cool-things-to-do-with-mason-jars-this-winter/)
+- [snowman out of tomato cage](https://diy.allwomenstalk.com/snowman-crafts-that-dont-need-snow/)
+- [coolcrafts](https://diy.allwomenstalk.com/suddenly-cool-crafts-youll-want-to-learn-now/)
+- [alternative for christmas tree](https://diy.allwomenstalk.com/very-cool-very-trendy-very-creative-alternative-christmas-trees/)
+- [quilted potholders patterns](https://diy.allwomenstalk.com/diy-pot-holders-to-brighten-up-your-kitchen/)
 - [homemade coasters](https://diy.allwomenstalk.com/diy-coasters-that-will-give-you-the-crafting-bug/)
-- [8 Beach-Themed Projects for the Home ...](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
-- [11 Cute and Creative DIY Cup Cozies ...](https://diy.allwomenstalk.com/cute-and-creative-diy-cup-cozies/)
+- [8 Beach-Themed Projects for the Home](https://allwomenstalk.com/beach-themed-projects-for-the-home/)
+- [11 Cute and Creative DIY Cup Cozies](https://diy.allwomenstalk.com/cute-and-creative-diy-cup-cozies/)
 
 ## Site Information
 
